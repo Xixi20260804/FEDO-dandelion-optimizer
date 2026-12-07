@@ -356,3 +356,7 @@ added the licence of the results, the archive metadata and a text comparison of 
 | `README.md` | lines 3-5: repository address, archive and licences; contents tree: `LICENSE-DATA.md`, `.zenodo.json`; section 8: article DOI wording; section 9: two status items (DO comparison, this release); section 10: the two licences |
 | `THIRD_PARTY_NOTICES.md` | introduction names both licences; DO row: File Exchange release 1.0.5 compared, licence BSD-3-Clause; new section 4 with the licence notice of the DO code |
 | `SHA256SUMS.txt` | regenerated |
+
+After the release was archived (Zenodo DOI 10.5281/zenodo.24910686), the default branch received the DOI in
+`README.md` (lines 4-5) and `CITATION.cff` (`doi`, `identifiers`), this paragraph and a regenerated
+`SHA256SUMS.txt`; no other file differs from the tag v1.0.0.

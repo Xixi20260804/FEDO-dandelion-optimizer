@@ -1,7 +1,8 @@
 # Code and data for: Diagnosing and Repairing the Flight of the Dandelion Optimizer, with Synthetic Planning Models for Forestry Postgraduates
 
 Junke Pan, Pinhan Ren and Xinyu Cai. *Biomimetics* (MDPI), 2026. DOI of the article: to be added on publication.
-Repository: https://github.com/Xixi20260804/FEDO-dandelion-optimizer (release v1.0.0 archived on Zenodo).
+Repository: https://github.com/Xixi20260804/FEDO-dandelion-optimizer. Release v1.0.0, the version used for the
+paper, is archived on Zenodo: https://doi.org/10.5281/zenodo.24910686 (all versions: 10.5281/zenodo.24910685).
 Licences: code MIT (`LICENSE`); results CC BY 4.0 (`LICENSE-DATA.md`); section 10.
 
 This repository holds the code, the per-run records and the read-outs behind the paper: the Python
