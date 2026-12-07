@@ -47,7 +47,7 @@ revision/
                                analyse_r5.py, analyse_r5_runs.py, analyse_r6.py, analyse_r7.py, analyse_r7a.py),
                                E15 instances and references (e15prob.py, e15_identity.py, e15_exact.py)
     revalgs/fedo_rev.py        FEDO with the two parts of PRK as separate switches (factorial variants, HTG-only)
-    blind/                     blind second reading of mDO and RWDO (Section S1.3)
+    blind/                     second reading of mDO and RWDO (Section S1.3)
     portcheck/                 port check of DO, RBMO and CPO against literal transcriptions (Section S1.2)
     tests_rev/                 self-tests, CEC2014 implementation check, smoke tests
     derived/                   small helpers that compute numbers quoted in the text (list: derived/INDEX.md)
@@ -64,7 +64,7 @@ Where to find each part:
 | Part | Location |
 |---|---|
 | FEDO | `code/fedo/algorithms/fedo_final.py`; `revision/code/revalgs/fedo_rev.py` (PRK split into rewrite and mask; factorial variants; HTG-only); `code/fedo/algorithms/fedo.py` (development version, Section S2) |
-| Competitors | `code/fedo/algorithms/{do,gwo,woa,hho,coa,sboa,bka,rbmo,cpo,mdo,rwdo,lshade,jso,cmaes}.py`; blind second readings `revision/code/blind/{mdo_blind,rwdo_blind}.py` |
+| Competitors | `code/fedo/algorithms/{do,gwo,woa,hho,coa,sboa,bka,rbmo,cpo,mdo,rwdo,lshade,jso,cmaes}.py`; second reading of mDO and RWDO `revision/code/blind/{mdo_blind,rwdo_blind}.py` (Section S1.3) |
 | Benchmarks | CEC2017: `code/fedo/cec2017.py`, checks in `code/tests/{test_cec2017,cec2017_c_port,validate_official_dll}.py`; CEC2014: opfunu 1.0.1 in `code/tests/dev_cec2014.py`, official code through `revision/code/revprob.py`; origin tests: `code/experiments/diag_shift.py`, `revision/code/revprob.py` |
 | Applications | `code/fedo/problems/{dps,vgpm,baselines,_kernels}.py`; `revision/code/{exact_dps,vgpm_exact,exact_runs}.py` (MILP, bounds, local search); `revision/code/{link_rev,link_rev_x}.py` (linked assessment); `revision/code/e15prob.py` (E15: generator parameters and coefficients as arguments) |
 | Experiments | `code/experiments/{run_bench,diag_instrument,diag_shift}.py`, `chain_*.sh`, `run_fullbudget_hd.ps1`; `revision/code/{blocks,revrun,revprob,exact_runs,link_rev,link_rev_x,timing_rev,prop1_positions,e15_identity,e15_exact}.py`, `launch*.ps1` |
@@ -77,6 +77,11 @@ Module docstrings and comments keep the folder names of the working copies: `_wo
 `rev1/draft/tmp` is `revision/code/derived/` (the stored outputs of those helpers are in
 `revision/results/summary/derived/`). The port specifications that some docstrings cite
 (`specs/*.md`) are not part of this release. See `docs/RELEASE_CHANGES.md`.
+
+The second reading of mDO and RWDO (Section S1.3) keeps its working name "blind" in the names of its folders
+(`revision/code/blind/`, `revision/results/blind/`), files and configurations and in its docstrings and read-out.
+It was written with AI assistance and reviewed by the authors, without access to the first implementation
+(`code/fedo/algorithms/{mdo,rwdo}.py`); Section S1.3 lists what it was written from.
 
 ## 2. Installation
 
@@ -128,7 +133,7 @@ from the same build. Build notes: `code/tests/cec17_official_build/BUILD.txt`,
 
 - Submission scripts: from `code/`, with `PYTHONPATH=.` (PowerShell `$env:PYTHONPATH = "."`, bash `export PYTHONPATH=.`).
 - Revision scripts: from `revision/code/` (they put `../../code` on `sys.path` themselves through `revprob.py`).
-- Blind reading and port checks: from the repository root with `PYTHONPATH=code`.
+- Second reading (`revision/code/blind/`) and port checks: from the repository root with `PYTHONPATH=code`.
 - PowerShell launchers use `$env:FEDO_PYTHON` as interpreter if set, else `python`; the bash chains use `$PY`,
   else `python`.
 
@@ -148,14 +153,14 @@ submission) and `revision/code/prop1_positions.py`. The campaign runners (`run_b
 | Table | Command | Read-out | Raw results |
 |---|---|---|---|
 | 1 (published DO variants) | none (literature) | - | - |
-| 2 (origin sensitivity, 13 algorithms and 5 variants) | R: `python analyse_rev.py origin`; R: `python derived/table2_variant_medians.py` (variant medians to 3 significant digits, prints) | `report_rev_origin.md`, `facts_rev_origin.json` | `results/diag_shift/*`, `revision/results/E2a/*`, `revision/results/E2b/*` |
+| 2 (origin sensitivity, 13 algorithms and six variants) | R: `python analyse_rev.py origin`; R: `python derived/table2_variant_medians.py` (medians of the other five variants to 3 significant digits, prints); M+H: R: `python analyse_r5_runs.py` | `report_rev_origin.md`, `facts_rev_origin.json`; M+H: `report_rev_r5_runs.md` (section 1), `facts_rev_r5_runs.json` | `results/diag_shift/*`, `revision/results/E2a/*`, `revision/results/E2b/*`; M+H: `revision/results/E13a/*`, `revision/results/E13b/*` |
 | 3 (parameter settings) | none (defaults in `code/fedo/algorithms/*.py`) | - | - |
 | 4 (parameter sensitivity ranks) | S: `python experiments/analyze.py`, then `python experiments/facts.py` | `sensitivity.json`, `tables.json["sensitivity"]` | `results/sensitivity/*`, `results/cec2017/fedo_final` |
 | 5 (16-variant factorial ablation) | R: `python analyse_rev.py fac origin e3`; R: `python derived/C_friedman16_precise.py`, `python derived/C_factorial_extra.py` (print) | `report_rev_fac_origin_e3.md` (E1), `facts_rev_fac_origin_e3.json` | `results/cec2017/{fedo_final,do}`, `results/ablation/*`, `revision/results/E1/*` |
 | 6 (Friedman ranks and mean run time, FEDO and nine swarm algorithms) | S: `python experiments/analyze.py`, `python experiments/facts.py` | `main.json`, `tables.json["friedman_main"]` | `results/cec2017/<10 algorithms>`; run time = stored `seconds` |
 | 7 (signed-rank, Holm, effect sizes vs the swarm algorithms) | R: `python analyse_rev.py tables` | `report_rev_tables.md` ("Table 6 set"), `facts_rev_tables.json` | `results/cec2017/<10 algorithms>` |
 | 8 (evolutionary baselines and DO variants) | as Table 7 | "Table 9 set" of the same report | `results/cec2017/{fedo_final,do,mdo,rwdo,lshade,jso,cmaes}` |
-| 9 (full budget, eleven algorithms, 30 runs) | as Table 7 | "Full budget" of the same report | `results/fullbudget/*` (runs 1-10), `revision/results/E5/*` |
+| 9 (full budget, twelve algorithms, 30 runs) | R: `python analyse_r5_runs.py` (the eleven algorithms without M+H: as Table 7) | `report_rev_r5_runs.md` (section 3, Table 9 with M+H as the twelfth algorithm), `facts_rev_r5_runs.json`; without M+H: "Full budget" of `report_rev_tables.md` | `results/fullbudget/*` (runs 1-10), `revision/results/E5/*`; M+H: `revision/results/E13e/*` |
 | 10 (DPS activities) | none (constants in `code/fedo/problems/dps.py`) | - | - |
 | 11 (DPS instances) | S: `python experiments/facts.py` | `tables.json["dps_instances"]` | generated from seeds 101-104 |
 | 12 (DPS, 14 optimisers and references) | R: `python analyse_rev.py apps`; R: `python derived/E_ranks.py` (mean ranks, prints) | `report_rev_apps.md`, `facts_rev_apps.json` | `results/apps/*`, `revision/results/E4a/*`, `revision/results/exact/named/*` |
@@ -163,7 +168,7 @@ submission) and `revision/code/prop1_positions.py`. The campaign runners (`run_b
 | 14 (VGPM, cold start) | as Table 12 | as Table 12 | as Table 12 |
 | 15 (VGPM, warm start) | R: `python analyse_rev.py apps` (warm-start section) | `report_rev_apps.md` | `results/apps_seeded/*`, `revision/results/E4b/*` |
 | 16 (menus, lists, random instances, weights) | R: `python analyse_rev.py menus random`; R: `python derived/f1_compute.py`, `python derived/f1_compute2.py` | `report_rev_menus_random.md`, `facts_rev_menus_random.json`, `summary/derived/f1_compute*.txt` | `revision/results/{E6,E7a,E7b}/*`, `revision/results/exact/{menus,random,weights}/*` |
-| 17 (linked assessment, six cohorts) | R: `python analyse_rev.py link`; R: `python derived/f2_compute.py` | `report_rev_link.md`, `facts_rev_link.json`, `summary/derived/f2_compute.txt` | `revision/results/E8/*` (scheduling runs), `revision/results/E8_link/link_records.json` |
+| 17 (linked assessment, six cohorts) | R: `python analyse_rev.py link`; R: `python derived/f2_compute.py`; SBOA and CPO: R: `python analyse_r5_runs.py` | `report_rev_link.md`, `facts_rev_link.json`, `summary/derived/f2_compute.txt`; SBOA and CPO: `report_rev_r5_runs.md` (section 5, Table 17 with all six optimisers), `facts_rev_r5_runs.json` | `revision/results/E8/*` (scheduling runs of FEDO, L-SHADE, jSO and CMA-ES), `revision/results/E8_link/link_records.json`; SBOA and CPO: `revision/results/E8x/*`, `revision/results/E8_link/link_records_x.json` |
 
 The tables of the paper give the values of these read-outs, rounded.
 
@@ -214,7 +219,7 @@ and S34 against the stored records (section 5.5).
 |---|---|---|
 | S1.1 CEC2017 implementation | first, from the root: `python tools/fetch_cec2017_official.py` (section 3; both checks need it: `test_cec2017.py` parses the official `cec17_test_func.cpp` for its table check, `validate_official_dll.py` loads `cec17.dll`; `--no-build` is enough for the first); then S: `python tests/test_cec2017.py --json ../results/cec2017_validation.json --official-dir "../third_party/cec2017/x/codes/C version/input_data"` (its printed output is stored as `results/cec2017_validation.txt`); S: `python tests/validate_official_dll.py` | `results/cec2017_validation.{json,txt}`, `results/cec2017_official_check.json` |
 | S1.2 port checks | root, `PYTHONPATH=code`: `python revision/code/portcheck/run_portcheck.py --algs do rbmo` and `python revision/code/portcheck/run_portcheck.py --algs cpo` (they write `out/results_do_rbmo.json` and `out/results_cpo.json`, the two files `summarize.py` reads; their printed output is stored as `out/log_do_rbmo.txt` and `out/log_cpo.txt`), then `mutants.py`, `draw_stats.py`, `demo_cpo_nmin120.py`, `summarize.py` in the same folder; S: `python tests/check_literal_gwo_woa_hho.py`, `python tests/equivalence_coa_sboa_bka.py` | `revision/code/portcheck/out/*` (the two S checks print their results; no stored output) |
-| S1.3 blind second reading of mDO and RWDO | root, `PYTHONPATH=code`: `python revision/code/blind/run_blind_compare.py --group main` (also `sens`, `paper`, `rwsoft`, `full`); `python revision/code/blind/analyse_blind.py > revision/results/blind/summary.md`; `python revision/code/blind/check_rwdo_identity.py` | `revision/results/blind/**`, `results/cec2017/*` |
+| S1.3 second reading of mDO and RWDO | root, `PYTHONPATH=code`: `python revision/code/blind/run_blind_compare.py --group main` (also `sens`, `paper`, `rwsoft`, `full`); `python revision/code/blind/analyse_blind.py > revision/results/blind/summary.md`; `python revision/code/blind/check_rwdo_identity.py` | `revision/results/blind/**`, `results/cec2017/*` |
 | S2 development runs, CEC2014 | S: `python tests/dev_cec2014.py D runs spec ...`, `python tests/dev_apps.py runs spec ...`; R (after `tools/fetch_cec2014_official.py`, section 3): `python tests_rev/validate_cec2014.py`; R: `python derived/H2_cec14_summary.py` (reads the stored check); R (after the fetch script): `launch_e12.ps1`, then `python analyse_rev.py e12`; R: `python analyse_r6.py` (item 3: exact Friedman p-values of Table S7) | `results/dev/*` (summaries per function, not per run), `revision/results/cec2014_check/*`, `revision/results/E12/*`, `report_rev_e12.md` |
 | S3 origin tests | R: `python analyse_rev.py origin`, `python prop1_positions.py` | `E2a`, `E2b`, `results/diag_shift` |
 | S4 factorial ablation, FEDO vs HTG-only | R: `python analyse_rev.py fac origin e3`, `derived/C_*.py`; R: `python analyse_r7a.py` (item 2: FEDO vs HTG-only at D = 100, Tables S14 and S15) | `E1`, `results/ablation`, `results/cec2017`, `E5`, `E4a` |
@@ -358,7 +363,7 @@ parallel worker processes; the worker count is the one in the stored command whe
 | E8x linked assessment (`log_link_x.txt`) | 360 plans | 8 | about 2 min |
 | E15 (`log_e15.txt`, `log_e15_steps.txt`) | 648 / 6,480 | 6 | about 57 min |
 | E15 references (`log_e15_ref.txt`) | 108 cells | 6 | 7.0 min for 107 cells; one cell crashed (section 5.5) |
-| Blind reading, group `full` (`revision/results/blind/log_full.txt`) | 10,440 runs | - | about 50 min |
+| Second reading of mDO and RWDO, group `full` (`revision/results/blind/log_full.txt`) | 10,440 runs | - | about 50 min |
 
 Single runs: the mean time per CEC2017 run (30,000 FEs, campaign conditions) is between 0.31 s (jSO) and
 6.52 s (CPO); FEDO 0.92 s, DO 0.69 s (`results/summary/facts.md`). `tests/equivalence_coa_sboa_bka.py` takes
@@ -438,7 +443,7 @@ Every campaign cell (algorithm, problem, dimension) is one NumPy `.npz` file of 
 | `curves` | (runs, 100) | best-so-far error at 100 equally spaced FE checkpoints (k x budget/100) |
 | `seconds` | (runs,) | wall-clock time of the run inside its worker process |
 | `best_x` | (runs, D) | best solution of each run; application cells of the revision runner only |
-| `fes` | (runs,) | FEs used; blind-reading cells only |
+| `fes` | (runs,) | FEs used; cells of the second reading (`revision/results/blind/`) only |
 
 Paths:
 - `results/cec2017/<algorithm>/F<f>_D<D>.npz`: 15 algorithms, F1 and F3-F30, D = 10, 30, 50, 100, 30 runs, 30,000 FEs.

@@ -456,4 +456,9 @@ this file (introduction, sections 1, 4 and 5, this section), `revision/code/deri
 
 After the release was archived (Zenodo DOI 10.5281/zenodo.24913159), the default branch received the DOI in
 `README.md` (lines 4-6) and `CITATION.cff` (`doi` and a first entry under `identifiers`), this paragraph and a
-regenerated `SHA256SUMS.txt`; no other file differs from the tag v1.1.0.
+regenerated `SHA256SUMS.txt`; no other file differs from the tag v1.1.0. Later documentation corrections on the
+default branch changed `README.md` and `docs/REPRODUCE.md` only (besides this sentence and a regenerated
+`SHA256SUMS.txt`): the second reading of mDO and RWDO (Section S1.3) is no longer called blind, with a note on its
+folder and file names (README, section 1; REPRODUCE, step 11), and the rows of Tables 2, 9 and 17 in section 5.1 give the six variants and twelve algorithms of the
+paper and name the records and read-outs of M+H (E13a, E13b, E13e) and of SBOA and CPO in the linked assessment
+(E8x, `link_records_x.json`), with `report_rev_r5_runs.md`; the archived release v1.1.0 keeps the earlier wording.

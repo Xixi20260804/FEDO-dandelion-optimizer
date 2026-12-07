@@ -67,7 +67,7 @@ PowerShell launchers use `$env:FEDO_PYTHON` if set, else `python`; bash chains u
     `python analyse_r5.py`, `python analyse_r6.py`, `python analyse_r7.py` (E15), `python analyse_r7a.py`; the
     helpers `python derived/<name>.py` (`derived/INDEX.md`);
     Figure 6: `python ../figures/make_fig6.py`.
-11. From the repository root with `PYTHONPATH=code`: blind second reading
+11. From the repository root with `PYTHONPATH=code`: second reading of mDO and RWDO (folder `revision/code/blind/`)
     (`python revision/code/blind/run_blind_compare.py --group main|sens|paper|rwsoft|full`,
     `python revision/code/blind/analyse_blind.py > revision/results/blind/summary.md`,
     `python revision/code/blind/check_rwdo_identity.py`) and port check
