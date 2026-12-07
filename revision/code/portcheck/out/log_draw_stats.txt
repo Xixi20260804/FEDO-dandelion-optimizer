@@ -1,0 +1,16 @@
+﻿== do: 8842 generator calls, FEs=30000
+  normal(loc=0.0, scale=0.696575)          n=   899100  min=-3.392 max=3.279 mean=0.0007 std=0.6972
+  normal(loc=0.0, scale=1.000000)          n=   899100  min=-4.592 max=5.059 mean=-0.0004 std=0.9993
+  random                                   n=   885468  min=8.945e-07 max=1 mean=0.5001 std=0.2887
+  standard_normal                          n=  1754199  min=-4.94 max=5.872 mean=-0.0000 std=0.9999
+== rbmo: 6495 generator calls, FEs=30000
+  integers(lo=0, hi_excl=30)               n=    15000  values 0..29, 30 distinct, min/max share 0.0299/0.0356
+  integers(lo=10, hi_excl=31)              n=    29970  values 10..30, 21 distinct, min/max share 0.0454/0.0502
+  integers(lo=2, hi_excl=6)                n=    29970  values 2..5, 4 distinct, min/max share 0.2462/0.2563
+  random                                   n=  1844070  min=2.655e-06 max=1 mean=0.4999 std=0.2885
+  standard_normal                          n=   449100  min=-4.599 max=5.206 mean=-0.0018 std=1.0005
+== cpo: 15511 generator calls, FEs=30000
+  integers(lo=0, hi_excl=29)               n=    89871  values 0..28, 29 distinct, min/max share 0.0332/0.0360
+  integers(lo=0, hi_excl=30)               n=       90  values 0..28, 29 distinct, min/max share 0.0111/0.0556
+  random                                   n=  2970647  min=1.5e-06 max=1 mean=0.4999 std=0.2886
+  standard_normal                          n=    29987  min=-4.105 max=4.005 mean=-0.0049 std=1.0004

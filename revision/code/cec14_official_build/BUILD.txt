@@ -1,0 +1,16 @@
+Build of the official CEC2014 C code as an independent reference (Windows, 2026-12-06).
+
+Source  : third_party/cec2014/cec14-c-code.zip (not redistributed: tools/fetch_cec2014_official.py
+          downloads it, writes the patched copy and input_data/ into this folder and builds cec14.dll);
+          the copy used for the reported runs was downloaded 2026-12-06 from
+          https://raw.githubusercontent.com/P-N-Suganthan/CEC2014/master/cec14-c-code.zip
+          (repository P-N-Suganthan/CEC2014, the organisers' repository; 2,803,145 bytes,
+          SHA-256 1A210560398CA7A50BE6ADF1E5E90602222519EF23B6E31ABA8847E109761876).
+Patch   : '%Lf' -> '%lf' in fscanf only (5 places; the variables are double, as in the CEC2017 build).
+Wrapper : cec14_dll.cpp defines the globals of the official main.cpp and exports
+          cec14(x, f, nx, mx, func_num) -> cec14_test_func(x, f, nx, mx, func_num).
+Compiler: zig 0.16.0 (pip package ziglang), clang C++ front end, target x86_64-windows-gnu
+Command : python -m ziglang c++ -shared -O2 -mcpu=baseline -ffp-contract=off -fno-fast-math -w -o cec14.dll cec14_dll.cpp
+Data    : input_data/ = the official input_data of the zip (360 files), copied unchanged.
+Use     : python -I ../tests_rev/validate_cec2014.py  (the DLL opens input_data/ relative to the working
+          directory, so the script chdirs into this folder before the first call).

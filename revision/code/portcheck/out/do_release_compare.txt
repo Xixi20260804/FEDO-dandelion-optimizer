@@ -1,0 +1,8 @@
+============================================================ DO.m
+mirror bytes 3890 LF git-blob f50b2d81 | 1.0.5 bytes 4011 CRLF git-blob d420e8a0
+identical after line-ending normalisation: True
+identical after also stripping trailing whitespace per line: True
+============================================================ initialization.m
+mirror bytes 464 LF git-blob 85b2b4d4 | 1.0.5 bytes 480 CRLF git-blob e8f9f3e4
+identical after line-ending normalisation: True
+identical after also stripping trailing whitespace per line: True

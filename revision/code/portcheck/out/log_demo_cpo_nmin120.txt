@@ -1,0 +1,2 @@
+﻿N_min=120: IndexError after 99 main-loop FEs (t=98, Pop_size of the failing sweep > 30): index 30 is out of bounds for axis 0 with size 30
+N_min=28: finished, main-loop FEs=2971, Pop_size values seen=[29, 30], best=541.03

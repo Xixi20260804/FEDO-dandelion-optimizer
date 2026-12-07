@@ -1,0 +1,15 @@
+Build of the official CEC2017 C code as an independent reference (Windows, 2026-10-14).
+
+Source  : ../data/cec2017_official/cec17_test_func.cpp (official, commit 2c54cad, see PROVENANCE.txt;
+          not redistributed: tools/fetch_cec2017_official.py downloads it, writes the patched copy and
+          input_data/ into this folder and builds cec17.dll)
+Patch   : '%Lf' -> '%lf' in fscanf only (the variables are double; this is the form of the official
+          Matlab-mex version; under a GNU long-double ABI '%Lf' would overrun the buffers).
+Wrapper : cec17_dll.cpp defines the globals of the official main.cpp and exports
+          cec17(x, f, nx, mx, func_num) -> cec17_test_func(x, f, nx, mx, func_num).
+Compiler: zig 0.16.0 (pip package ziglang), clang C++ front end, target x86_64-windows-gnu
+Command : python -m ziglang c++ -shared -O2 -mcpu=baseline -ffp-contract=off -fno-fast-math -w -o cec17.dll cec17_dll.cpp
+Data    : input_data/ = opfunu 1.0.1 cec_based/data_2017 (328 files; numbers identical to the official
+          input_data, see ../data/cec2017_official/input_data_manifest.json).
+Use     : python tests/validate_official_dll.py  (the DLL opens input_data/ relative to the working
+          directory, so the script chdirs into this folder before the first call).

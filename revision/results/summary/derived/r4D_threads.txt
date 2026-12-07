@@ -1,0 +1,26 @@
+﻿# r4D_threads_exact.py default / one
+default  cmaes   F19 D=100 run 1: new 471450.36172092945 stored 471450.36172092945 E10 924995.7731203621 == stored: True; == E10: False
+default  cmaes   F1 D=100 run 3: new 814.5662372413084 stored 814.5662372413084 E10 613.4726514047392 == stored: True; == E10: False
+default  cmaes   F6 D=100 run 2: new 2.6834540848105917 stored 2.6834540848105917 E10 2.1910314030662903 == stored: True; == E10: False
+default  lshade  F14 D=100 run 2: new 393674.51698305376 stored 393674.51698305376 E10 497974.673213373 == stored: True; == E10: False
+default  lshade  F20 D=100 run 3: new 5340.347580016147 stored 5340.347580016147 E10 5352.732395337075 == stored: True; == E10: False
+default  cmaes   F1 D=30 run 1: new 1e-08 stored 1e-08 E10 1e-08 == stored: True; == E10: True
+one      cmaes   F19 D=100 run 1: new 924995.7731203621 stored 471450.36172092945 E10 924995.7731203621 == stored: False; == E10: True
+one      cmaes   F1 D=100 run 3: new 613.4726514047392 stored 814.5662372413084 E10 613.4726514047392 == stored: False; == E10: True
+one      cmaes   F6 D=100 run 2: new 2.1910314030662903 stored 2.6834540848105917 E10 2.1910314030662903 == stored: False; == E10: True
+one      lshade  F14 D=100 run 2: new 497974.673213373 stored 393674.51698305376 E10 497974.673213373 == stored: False; == E10: True
+one      lshade  F20 D=100 run 3: new 5352.732395337075 stored 5340.347580016147 E10 5352.732395337075 == stored: False; == E10: True
+one      cmaes   F1 D=30 run 1: new 1e-08 stored 1e-08 E10 1e-08 == stored: True; == E10: True
+# r4D_threads_tiny.py default / one
+default  lshade  F1 D=100 run 1: new 1816551715.9569452 stored 1816551715.9569452 E10 1816551715.9569454 == stored: True; == E10: False
+default  lshade  F1 D=100 run 2: new 1804064439.8807518 stored 1804064439.8807518 E10 1804064439.8807547 == stored: True; == E10: False
+default  jso     F1 D=100 run 1: new 1151420547.3216975 stored 1151420547.3216975 E10 1151420547.3216667 == stored: True; == E10: False
+default  jso     F1 D=100 run 2: new 1377929915.5123546 stored 1377929915.5123546 E10 1377929915.5123599 == stored: True; == E10: False
+default  cmaes   F4 D=100 run 1: new 221.5226479467242 stored 221.5226479467242 E10 221.5226479605517 == stored: True; == E10: False
+default  cmaes   F4 D=100 run 2: new 221.69866343349895 stored 221.69866343349895 E10 221.69866341748764 == stored: True; == E10: False
+one      lshade  F1 D=100 run 1: new 1816551715.9569454 stored 1816551715.9569452 E10 1816551715.9569454 == stored: False; == E10: True
+one      lshade  F1 D=100 run 2: new 1804064439.8807547 stored 1804064439.8807518 E10 1804064439.8807547 == stored: False; == E10: True
+one      jso     F1 D=100 run 1: new 1151420547.3216667 stored 1151420547.3216975 E10 1151420547.3216667 == stored: False; == E10: True
+one      jso     F1 D=100 run 2: new 1377929915.5123599 stored 1377929915.5123546 E10 1377929915.5123599 == stored: False; == E10: True
+one      cmaes   F4 D=100 run 1: new 221.5226479605517 stored 221.5226479467242 E10 221.5226479605517 == stored: False; == E10: True
+one      cmaes   F4 D=100 run 2: new 221.69866341748764 stored 221.69866343349895 E10 221.69866341748764 == stored: False; == E10: True

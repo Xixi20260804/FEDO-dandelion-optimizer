@@ -1,0 +1,5 @@
+# Store every file byte for byte (no end-of-line conversion on commit or checkout), so that the hashes in
+# SHA256SUMS.txt hold for a fresh clone on every platform. Some files use CRLF, most LF; both are kept.
+* -text
+*.npz binary
+*.npy binary

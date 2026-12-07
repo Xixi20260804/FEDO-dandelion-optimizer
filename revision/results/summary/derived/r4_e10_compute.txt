@@ -1,0 +1,101 @@
+﻿(1) warm start: gain per second with E10 times
+VGPM-1 rule 1.0544208152946122
+  FEDO      gain +0.010020  s/run E10 0.439 (campaign 0.727)  gain/s E10 +2.282e-02 (campaign +1.379e-02)
+  DO        gain +0.017585  s/run E10 0.399 (campaign 0.504)  gain/s E10 +4.404e-02 (campaign +3.490e-02)
+  GWO       gain +0.011749  s/run E10 0.286 (campaign 0.370)  gain/s E10 +4.114e-02 (campaign +3.176e-02)
+  WOA       gain +0.015163  s/run E10 0.339 (campaign 0.457)  gain/s E10 +4.473e-02 (campaign +3.318e-02)
+  HHO       gain +0.013024  s/run E10 2.103 (campaign 2.727)  gain/s E10 +6.192e-03 (campaign +4.776e-03)
+  COA       gain +0.018269  s/run E10 1.386 (campaign 1.723)  gain/s E10 +1.318e-02 (campaign +1.060e-02)
+  SBOA      gain +0.016028  s/run E10 0.888 (campaign 1.595)  gain/s E10 +1.805e-02 (campaign +1.005e-02)
+  BKA       gain +0.018148  s/run E10 4.127 (campaign 5.603)  gain/s E10 +4.397e-03 (campaign +3.239e-03)
+  RBMO      gain +0.016312  s/run E10 0.630 (campaign 0.907)  gain/s E10 +2.589e-02 (campaign +1.799e-02)
+  CPO       gain +0.015524  s/run E10 5.000 (campaign 6.446)  gain/s E10 +3.105e-03 (campaign +2.408e-03)
+  L-SHADE   gain +0.014339  s/run E10 0.204 (campaign 0.268)  gain/s E10 +7.014e-02 (campaign +5.351e-02)
+  jSO       gain +0.005593  s/run E10 0.207 (campaign 0.315)  gain/s E10 +2.700e-02 (campaign +1.775e-02)
+  CMA-ES    gain +0.008268  s/run E10 4.127 (campaign 7.176)  gain/s E10 +2.004e-03 (campaign +1.152e-03)
+  HTG-only  gain +0.005980  s/run E10 0.493 (campaign 0.932)  gain/s E10 +1.213e-02 (campaign +6.419e-03)
+  claim FEDO < DO per second: True (2.282e-02 vs 4.404e-02)
+  order by gain/s (E10): ['L-SHADE', 'WOA', 'DO', 'GWO', 'jSO', 'RBMO', 'FEDO', 'SBOA', 'COA', 'HTG-only', 'HHO', 'BKA', 'CPO', 'CMA-ES']
+VGPM-2 rule 1.0929265864373368
+  FEDO      gain +0.001749  s/run E10 0.652 (campaign 0.760)  gain/s E10 +2.680e-03 (campaign +2.300e-03)
+  DO        gain +0.011293  s/run E10 0.554 (campaign 0.704)  gain/s E10 +2.040e-02 (campaign +1.604e-02)
+  GWO       gain +0.008227  s/run E10 0.385 (campaign 0.501)  gain/s E10 +2.136e-02 (campaign +1.643e-02)
+  WOA       gain +0.008172  s/run E10 0.437 (campaign 0.565)  gain/s E10 +1.871e-02 (campaign +1.446e-02)
+  HHO       gain +0.005159  s/run E10 2.259 (campaign 2.927)  gain/s E10 +2.283e-03 (campaign +1.763e-03)
+  COA       gain +0.010916  s/run E10 1.420 (campaign 2.146)  gain/s E10 +7.688e-03 (campaign +5.086e-03)
+  SBOA      gain +0.011174  s/run E10 1.024 (campaign 2.343)  gain/s E10 +1.091e-02 (campaign +4.769e-03)
+  BKA       gain +0.009906  s/run E10 4.219 (campaign 5.883)  gain/s E10 +2.348e-03 (campaign +1.684e-03)
+  RBMO      gain +0.010949  s/run E10 0.742 (campaign 1.030)  gain/s E10 +1.475e-02 (campaign +1.063e-02)
+  CPO       gain +0.008860  s/run E10 5.021 (campaign 6.523)  gain/s E10 +1.765e-03 (campaign +1.358e-03)
+  L-SHADE   gain +0.006878  s/run E10 0.258 (campaign 0.404)  gain/s E10 +2.664e-02 (campaign +1.703e-02)
+  jSO       gain +0.001532  s/run E10 0.279 (campaign 0.423)  gain/s E10 +5.494e-03 (campaign +3.620e-03)
+  CMA-ES    gain -0.000970  s/run E10 4.773 (campaign 8.173)  gain/s E10 -2.033e-04 (campaign -1.187e-04)
+  HTG-only  gain +0.000330  s/run E10 0.617 (campaign 1.275)  gain/s E10 +5.351e-04 (campaign +2.588e-04)
+  claim FEDO < DO per second: True (2.680e-03 vs 2.040e-02)
+  order by gain/s (E10): ['L-SHADE', 'GWO', 'DO', 'WOA', 'RBMO', 'SBOA', 'COA', 'jSO', 'FEDO', 'BKA', 'HHO', 'CPO', 'HTG-only', 'CMA-ES']
+VGPM-3 rule 1.094674434881103
+  FEDO      gain +0.000936  s/run E10 0.958 (campaign 1.167)  gain/s E10 +9.772e-04 (campaign +8.020e-04)
+  DO        gain +0.017824  s/run E10 0.904 (campaign 1.112)  gain/s E10 +1.972e-02 (campaign +1.603e-02)
+  GWO       gain +0.015544  s/run E10 0.581 (campaign 0.792)  gain/s E10 +2.676e-02 (campaign +1.962e-02)
+  WOA       gain +0.014813  s/run E10 0.609 (campaign 0.801)  gain/s E10 +2.433e-02 (campaign +1.848e-02)
+  HHO       gain +0.011491  s/run E10 2.416 (campaign 3.205)  gain/s E10 +4.757e-03 (campaign +3.585e-03)
+  COA       gain +0.017788  s/run E10 1.596 (campaign 3.076)  gain/s E10 +1.115e-02 (campaign +5.783e-03)
+  SBOA      gain +0.017819  s/run E10 1.261 (campaign 3.013)  gain/s E10 +1.413e-02 (campaign +5.915e-03)
+  BKA       gain +0.017812  s/run E10 4.668 (campaign 6.127)  gain/s E10 +3.816e-03 (campaign +2.907e-03)
+  RBMO      gain +0.017635  s/run E10 0.965 (campaign 1.277)  gain/s E10 +1.828e-02 (campaign +1.381e-02)
+  CPO       gain +0.014672  s/run E10 5.343 (campaign 6.963)  gain/s E10 +2.746e-03 (campaign +2.107e-03)
+  L-SHADE   gain +0.008985  s/run E10 0.665 (campaign 1.503)  gain/s E10 +1.351e-02 (campaign +5.977e-03)
+  jSO       gain +0.001888  s/run E10 0.522 (campaign 1.090)  gain/s E10 +3.616e-03 (campaign +1.732e-03)
+  CMA-ES    gain -0.022714  s/run E10 5.541 (campaign 9.649)  gain/s E10 -4.099e-03 (campaign -2.354e-03)
+  HTG-only  gain +0.000570  s/run E10 0.995 (campaign 1.916)  gain/s E10 +5.730e-04 (campaign +2.975e-04)
+  claim FEDO < DO per second: True (9.772e-04 vs 1.972e-02)
+  order by gain/s (E10): ['GWO', 'WOA', 'DO', 'RBMO', 'SBOA', 'L-SHADE', 'COA', 'HHO', 'BKA', 'jSO', 'CPO', 'FEDO', 'HTG-only', 'CMA-ES']
+VGPM-4 rule 1.1016290918848297
+  FEDO      gain +0.000000  s/run E10 1.376 (campaign 1.778)  gain/s E10 +3.228e-16 (campaign +0.000e+00)
+  DO        gain +0.003087  s/run E10 1.406 (campaign 1.711)  gain/s E10 +2.196e-03 (campaign +1.804e-03)
+  GWO       gain +0.001809  s/run E10 0.972 (campaign 1.326)  gain/s E10 +1.862e-03 (campaign +1.365e-03)
+  WOA       gain +0.000923  s/run E10 0.861 (campaign 1.123)  gain/s E10 +1.073e-03 (campaign +8.221e-04)
+  HHO       gain +0.000552  s/run E10 3.054 (campaign 3.910)  gain/s E10 +1.806e-04 (campaign +1.411e-04)
+  COA       gain +0.002660  s/run E10 1.987 (campaign 3.187)  gain/s E10 +1.339e-03 (campaign +8.347e-04)
+  SBOA      gain +0.003446  s/run E10 1.596 (campaign 3.151)  gain/s E10 +2.159e-03 (campaign +1.094e-03)
+  BKA       gain +0.001670  s/run E10 5.619 (campaign 6.885)  gain/s E10 +2.972e-04 (campaign +2.426e-04)
+  RBMO      gain +0.003075  s/run E10 1.191 (campaign 1.585)  gain/s E10 +2.582e-03 (campaign +1.940e-03)
+  CPO       gain +0.001229  s/run E10 6.399 (campaign 7.827)  gain/s E10 +1.921e-04 (campaign +1.570e-04)
+  L-SHADE   gain +0.000035  s/run E10 1.342 (campaign 3.568)  gain/s E10 +2.580e-05 (campaign +9.704e-06)
+  jSO       gain +0.000014  s/run E10 1.239 (campaign 2.993)  gain/s E10 +1.093e-05 (campaign +4.523e-06)
+  CMA-ES    gain -0.021697  s/run E10 7.858 (campaign 14.171)  gain/s E10 -2.761e-03 (campaign -1.531e-03)
+  HTG-only  gain +0.000006  s/run E10 1.516 (campaign 2.961)  gain/s E10 +3.802e-06 (campaign +1.947e-06)
+  claim FEDO < DO per second: True (3.228e-16 vs 2.196e-03)
+  order by gain/s (E10): ['RBMO', 'DO', 'SBOA', 'GWO', 'COA', 'WOA', 'BKA', 'CPO', 'HHO', 'L-SHADE', 'jSO', 'HTG-only', 'FEDO', 'CMA-ES']
+
+(2) single-process times per run (E10, mean of 3 runs)
+FEDO {'DPS-1': 0.72, 'DPS-2': 0.93, 'DPS-3': 1.37, 'DPS-4': 2.02, 'VGPM-1': 0.47, 'VGPM-2': 0.63, 'VGPM-3': 0.97, 'VGPM-4': 1.42, 'VGPM-1-seeded': 0.44, 'VGPM-2-seeded': 0.65, 'VGPM-3-seeded': 0.96, 'VGPM-4-seeded': 1.38}
+FEDO DPS range 0.72 to 2.02 s; VGPM cold range 0.47 to 1.42 s
+DPS-1 fastest L-SHADE 0.43, slowest CPO 10.13
+DPS-2 fastest jSO 0.55, slowest CPO 10.66
+DPS-3 fastest GWO 1.16, slowest CPO 10.83
+DPS-4 fastest GWO 1.52, slowest CPO 11.65
+VGPM-1 fastest L-SHADE 0.18, slowest CPO 5.10
+VGPM-2 fastest L-SHADE 0.25, slowest CPO 5.39
+VGPM-3 fastest jSO 0.52, slowest CMA-ES 5.52
+VGPM-4 fastest WOA 0.85, slowest CMA-ES 7.75
+
+(3) exact methods (E10) and ratios to one FEDO run on the same instance
+DPS-1 FEDO 0.72 s; menu MILP 0.59 s (linear_status 0, lb 0.984105, ub 0.984107, ratio 0.8); full MILP 170.1 s (lb 0.986422, ub 0.986424, ratio 237.1)
+   rules: {'coordinated_greedy': 0.011, 'menu_first_come': 0.44, 'self_selected': 0.006, 'uniform_curriculum': 0.0} menus built 0.013 s
+DPS-2 FEDO 0.93 s; menu MILP 1.16 s (linear_status 2, lb 0.819090, ub 0.819090, ratio 1.2); full MILP 734.5 s (lb 0.950239, ub 0.950239, ratio 790.3)
+   rules: {'coordinated_greedy': 0.011, 'menu_first_come': 0.0, 'self_selected': 0.011, 'uniform_curriculum': 0.0} menus built 0.017 s
+DPS-3 FEDO 1.37 s; menu MILP 33.30 s (linear_status 0, lb 0.949738, ub 0.949740, ratio 24.3)
+   rules: {'coordinated_greedy': 0.027, 'menu_first_come': 0.0, 'self_selected': 0.027, 'uniform_curriculum': 0.0} menus built 0.041 s
+DPS-4 FEDO 2.02 s; menu MILP 60.56 s (linear_status 0, lb 0.975941, ub 0.975943, ratio 30.0)
+   rules: {'coordinated_greedy': 0.038, 'menu_first_come': 0.0, 'self_selected': 0.041, 'uniform_curriculum': 0.001} menus built 0.058 s
+VGPM-1 FEDO 0.47 s; local search 0.01 s (J 1.0747, ratio 0.01); MILP 31.3 s (lb 1.074915 ub 1.074917, ratio 66.2) lists built 0.0017 s
+VGPM-2 FEDO 0.63 s; local search 0.06 s (J 1.1069, ratio 0.10) lists built 0.0018 s
+VGPM-3 FEDO 0.97 s; local search 1.52 s (J 1.1183, ratio 1.56) lists built 0.0033 s
+VGPM-4 FEDO 1.42 s; local search 29.23 s (J 1.1237, ratio 20.64) lists built 0.0073 s
+
+(4) values equal to the campaign (objective):
+DPS-1 campaign refs keys ['best_rule', 'best_rule_name', 'rules', 'menu', 'full', 'menu_build_seconds']
+DPS-2 campaign refs keys ['best_rule', 'best_rule_name', 'rules', 'menu', 'full', 'menu_build_seconds']
+DPS-3 campaign refs keys ['best_rule', 'best_rule_name', 'rules', 'menu', 'full', 'menu_build_seconds']
+DPS-4 campaign refs keys ['best_rule', 'best_rule_name', 'rules', 'menu', 'full', 'menu_build_seconds']

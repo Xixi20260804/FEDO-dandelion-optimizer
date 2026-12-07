@@ -1,0 +1,36 @@
+580 cells, 17400 runs to do
+500/17400 runs, 0.5 min elapsed, eta 17.2 min
+1000/17400 runs, 1.4 min elapsed, eta 22.4 min
+1500/17400 runs, 1.8 min elapsed, eta 18.8 min
+2000/17400 runs, 5.6 min elapsed, eta 43.4 min
+2500/17400 runs, 13.0 min elapsed, eta 77.3 min
+3000/17400 runs, 15.0 min elapsed, eta 71.9 min
+3500/17400 runs, 15.8 min elapsed, eta 62.7 min
+4000/17400 runs, 16.5 min elapsed, eta 55.2 min
+4500/17400 runs, 17.3 min elapsed, eta 49.7 min
+5000/17400 runs, 17.6 min elapsed, eta 43.5 min
+5500/17400 runs, 17.8 min elapsed, eta 38.5 min
+6000/17400 runs, 18.1 min elapsed, eta 34.3 min
+6500/17400 runs, 23.3 min elapsed, eta 39.1 min
+7000/17400 runs, 29.8 min elapsed, eta 44.2 min
+7500/17400 runs, 30.1 min elapsed, eta 39.7 min
+8000/17400 runs, 30.6 min elapsed, eta 36.0 min
+8500/17400 runs, 31.2 min elapsed, eta 32.6 min
+9000/17400 runs, 31.6 min elapsed, eta 29.5 min
+9500/17400 runs, 31.8 min elapsed, eta 26.5 min
+10000/17400 runs, 32.0 min elapsed, eta 23.7 min
+10500/17400 runs, 32.9 min elapsed, eta 21.6 min
+11000/17400 runs, 37.5 min elapsed, eta 21.8 min
+11500/17400 runs, 40.9 min elapsed, eta 21.0 min
+12000/17400 runs, 41.3 min elapsed, eta 18.6 min
+12500/17400 runs, 41.7 min elapsed, eta 16.3 min
+13000/17400 runs, 42.3 min elapsed, eta 14.3 min
+13500/17400 runs, 42.6 min elapsed, eta 12.3 min
+14000/17400 runs, 42.9 min elapsed, eta 10.4 min
+14500/17400 runs, 43.2 min elapsed, eta 8.6 min
+15000/17400 runs, 45.2 min elapsed, eta 7.2 min
+15500/17400 runs, 50.0 min elapsed, eta 6.1 min
+16000/17400 runs, 51.9 min elapsed, eta 4.5 min
+16500/17400 runs, 52.3 min elapsed, eta 2.9 min
+17000/17400 runs, 52.6 min elapsed, eta 1.2 min
+finished

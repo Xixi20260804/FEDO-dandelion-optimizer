@@ -1,0 +1,9 @@
+﻿paper: 720 runs to do
+100/720 runs, 1.1 min, eta 6.8 min
+200/720 runs, 1.5 min, eta 3.8 min
+300/720 runs, 1.8 min, eta 2.6 min
+400/720 runs, 2.4 min, eta 1.9 min
+500/720 runs, 2.7 min, eta 1.2 min
+600/720 runs, 3.3 min, eta 0.7 min
+700/720 runs, 3.8 min, eta 0.1 min
+paper: finished in 3.9 min

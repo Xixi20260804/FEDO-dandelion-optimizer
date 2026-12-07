@@ -1,0 +1,13 @@
+Official CEC 2017 bound-constrained benchmark code (reference copy for audit; NOT used at run time).
+
+Source repository : https://github.com/P-N-Suganthan/CEC2017-BoundContrained
+Commit            : 2c54cad22f015e803edb09ea86d4c961f5bab644
+Archive           : codes.rar  (sha256 4fd2ac6913db34c61821476deb402e17e1a5c26a1ab016f71da5c9011317be89)
+Files copied      : codes/C version/cec17_test_func.cpp  (sha256 4899e92cd40dd25b2f1a0afc317c6ded21cd88e30c8e612af98938dd5cf7e83a)
+                    codes/C version/main.cpp, codes/C version/readme.txt (-> readme_C_version.txt)
+Author            : Noor H. Awad, "Last update on 29_6_2017" (readme)
+Matlab mex version: codes/Matlab/cec17_func.cpp (sha256 fcd96a87...b1b) is functionally identical to the
+                    C version (diff: mex wrapper, %lf instead of %Lf, comments only).
+input_data        : summarised in input_data_manifest.json (canonical hashes of the parsed numbers);
+                    opfunu 1.0.1 data_2017/ is numerically identical (tests/test_cec2017.py --check-data).
+Downloaded        : 2026-10-12

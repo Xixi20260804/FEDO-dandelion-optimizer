@@ -1,0 +1,173 @@
+apps full MILP hits DPS-2: [('/apps/cold/DPS-2/refs/full/lb', 0.9502385207305527)]
+apps full MILP hits DPS-3: [('/apps/cold/DPS-3/refs/full/lb', 0.9497383412742237)]
+E6 DPS menus: cases 8, FEDO first 8, FEDO mean rank 1.00, best ref above every optimiser 8, gap FEDO->ref min 0.40% max 2.63% ; best optimiser counts {'FEDO': 8}
+    DPS-2_L6: FEDO 0.9332 rank 1 ref 0.9502 gap 1.80% maxopt 0.9332
+    DPS-2_L12: FEDO 0.9379 rank 1 ref 0.9502 gap 1.30% maxopt 0.9379
+    DPS-2_L24: FEDO 0.9387 rank 1 ref 0.9502 gap 1.22% maxopt 0.9387
+    DPS-2_L48: FEDO 0.9311 rank 1 ref 0.9502 gap 2.01% maxopt 0.9311
+    DPS-3_L6: FEDO 0.9460 rank 1 ref 0.9497 gap 0.40% maxopt 0.9460
+    DPS-3_L12: FEDO 0.9415 rank 1 ref 0.9497 gap 0.87% maxopt 0.9415
+    DPS-3_L24: FEDO 0.9373 rank 1 ref 0.9497 gap 1.31% maxopt 0.9373
+    DPS-3_L48: FEDO 0.9247 rank 1 ref 0.9497 gap 2.63% maxopt 0.9247
+E6 VGPM lists: cases 8, FEDO first 6, FEDO mean rank 1.25, best ref above every optimiser 8, gap FEDO->ref min 0.88% max 5.48% ; best optimiser counts {'HTG-only': 1, 'FEDO': 6, 'CMA-ES': 1}
+    VGPM-2_L5: FEDO 1.0972 rank 2 ref 1.1069 gap 0.88% maxopt 1.0973
+    VGPM-2_L10: FEDO 1.0889 rank 1 ref 1.1069 gap 1.63% maxopt 1.0889
+    VGPM-2_L20: FEDO 1.0813 rank 1 ref 1.1069 gap 2.32% maxopt 1.0813
+    VGPM-2_L40: FEDO 1.0628 rank 1 ref 1.1069 gap 3.99% maxopt 1.0628
+    VGPM-3_L5: FEDO 1.0724 rank 1 ref 1.1183 gap 4.11% maxopt 1.0724
+    VGPM-3_L10: FEDO 1.0679 rank 1 ref 1.1183 gap 4.51% maxopt 1.0679
+    VGPM-3_L20: FEDO 1.0571 rank 1 ref 1.1183 gap 5.48% maxopt 1.0571
+    VGPM-3_L40: FEDO 1.0612 rank 2 ref 1.1183 gap 5.11% maxopt 1.0709
+    DPS-2_L6: menu inf=True lb=0.8009 opt=False 1.1 s; build 0.029
+    DPS-2_L12: menu inf=True lb=0.8191 opt=False 2.6 s; build 0.027
+    DPS-2_L24: menu inf=False lb=0.9491 opt=True 11.1 s; build 0.057
+    DPS-2_L48: menu inf=False lb=0.9502 opt=True 86.7 s; build 0.037
+    DPS-3_L6: menu inf=False lb=0.9495 opt=True 26.5 s; build 0.196
+    DPS-3_L12: menu inf=False lb=0.9497 opt=True 42.8 s; build 0.204
+    DPS-3_L24: menu inf=False lb=0.9497 opt=True 60.9 s; build 0.220
+    DPS-3_L48: menu inf=False lb=0.9497 opt=True 221.9 s; build 0.045
+    VGPM-2_L5: forced_out 10 rule_restr 1.0797 ls_restr 1.0864 milp_restr inf=True lb=1.0864 rule_unr 1.0929 out_unr {'best_fit': 13, 'hardship_premium': 16} ls_unr 1.1069 (0.13 s) milp_unr 1.1069 ub 1.1300 opt False 900 s; build 0.0031
+    VGPM-2_L10: forced_out 5 rule_restr 1.0415 ls_restr 1.0425 milp_restr inf=True lb=1.0425 rule_unr 1.0929 out_unr {'best_fit': 9, 'hardship_premium': 14} ls_unr 1.1069 (0.11 s) milp_unr 1.1069 ub 1.1300 opt False 900 s; build 0.0064
+    VGPM-2_L20: forced_out 0 rule_restr 1.0929 ls_restr 1.1069 milp_restr inf=False lb=1.1069 rule_unr 1.0929 out_unr {'best_fit': 0, 'hardship_premium': 0} ls_unr 1.1069 (0.11 s) milp_unr 1.1069 ub 1.1300 opt False 900 s; build 0.0033
+    VGPM-2_L40: forced_out 0 rule_restr 1.0929 ls_restr 1.1069 milp_restr inf=False lb=1.1069 rule_unr 1.0929 out_unr {'best_fit': 0, 'hardship_premium': 0} ls_unr 1.1069 (0.13 s) milp_unr 1.1069 ub 1.1300 opt False 900 s; build 0.0036
+    VGPM-3_L5: forced_out 29 rule_restr 1.0727 ls_restr 1.0727 milp_restr inf=True lb=1.0727 rule_unr 1.0947 out_unr {'best_fit': 44, 'hardship_premium': 60} ls_unr 1.1183 (5.83 s) milp_unr 1.1183 ub 1.1344 opt False 900 s; build 0.0065
+    VGPM-3_L10: forced_out 19 rule_restr 1.0670 ls_restr 1.0670 milp_restr inf=True lb=1.0670 rule_unr 1.0947 out_unr {'best_fit': 31, 'hardship_premium': 50} ls_unr 1.1183 (4.23 s) milp_unr 1.1183 ub 1.1344 opt False 900 s; build 0.0062
+    VGPM-3_L20: forced_out 15 rule_restr 1.0680 ls_restr 1.0690 milp_restr inf=True lb=1.0690 rule_unr 1.0947 out_unr {'best_fit': 16, 'hardship_premium': 32} ls_unr 1.1183 (2.29 s) milp_unr 1.1183 ub 1.1344 opt False 901 s; build 0.0424
+    VGPM-3_L40: forced_out 0 rule_restr 1.0846 ls_restr 1.1178 milp_restr inf=False lb=1.1180 rule_unr 1.0947 out_unr {'best_fit': 2, 'hardship_premium': 7} ls_unr 1.1183 (4.63 s) milp_unr 1.1183 ub 1.1344 opt False 900 s; build 0.0061
+E7a random DPS: cases 20, FEDO first 10, FEDO mean rank 2.05, best ref above every optimiser 20, gap FEDO->ref min 0.16% max 1.57% ; best optimiser counts {'L-SHADE': 4, 'CPO': 2, 'CMA-ES': 4, 'FEDO': 10}
+    DPSr1-1101: FEDO 0.9704 rank 5 ref 0.9743 gap 0.41% maxopt 0.9732
+    DPSr1-1102: FEDO 0.9691 rank 3 ref 0.9733 gap 0.42% maxopt 0.9720
+    DPSr1-1103: FEDO 0.9477 rank 3 ref 0.9492 gap 0.16% maxopt 0.9488
+    DPSr1-1104: FEDO 0.9959 rank 4 ref 1.0004 gap 0.45% maxopt 0.9987
+    DPSr1-1105: FEDO 0.9710 rank 5 ref 0.9741 gap 0.32% maxopt 0.9733
+    DPSr2-1201: FEDO 0.9568 rank 3 ref 0.9663 gap 0.98% maxopt 0.9570
+    DPSr2-1202: FEDO 0.9476 rank 2 ref 0.952 gap 0.47% maxopt 0.9476
+    DPSr2-1203: FEDO 0.9282 rank 1 ref 0.9356 gap 0.80% maxopt 0.9282
+    DPSr2-1204: FEDO 0.9653 rank 1 ref 0.972 gap 0.69% maxopt 0.9653
+    DPSr2-1205: FEDO 0.9806 rank 1 ref 0.9893 gap 0.87% maxopt 0.9806
+    DPSr3-1301: FEDO 0.9393 rank 1 ref 0.9458 gap 0.69% maxopt 0.9393
+    DPSr3-1302: FEDO 0.9596 rank 1 ref 0.9685 gap 0.92% maxopt 0.9596
+    DPSr3-1303: FEDO 0.9422 rank 1 ref 0.9527 gap 1.11% maxopt 0.9422
+    DPSr3-1304: FEDO 0.9480 rank 1 ref 0.9575 gap 0.99% maxopt 0.9480
+    DPSr3-1305: FEDO 0.9437 rank 1 ref 0.951 gap 0.77% maxopt 0.9437
+    DPSr4-1401: FEDO 0.9361 rank 2 ref 0.95 gap 1.46% maxopt 0.9366
+    DPSr4-1402: FEDO 0.9590 rank 1 ref 0.9725 gap 1.38% maxopt 0.9590
+    DPSr4-1403: FEDO 0.9730 rank 2 ref 0.9886 gap 1.57% maxopt 0.9736
+    DPSr4-1404: FEDO 0.9609 rank 2 ref 0.9761 gap 1.56% maxopt 0.9623
+    DPSr4-1405: FEDO 0.9444 rank 1 ref 0.9575 gap 1.37% maxopt 0.9444
+   size 1: FEDO first 0; ranks [5, 3, 3, 4, 5]
+   size 2: FEDO first 3; ranks [3, 2, 1, 1, 1]
+   size 3: FEDO first 5; ranks [1, 1, 1, 1, 1]
+   size 4: FEDO first 2; ranks [2, 1, 2, 2, 1]
+E7a random VGPM: cases 20, FEDO first 15, FEDO mean rank 1.80, best ref above every optimiser 20, gap FEDO->ref min 1.18% max 4.82% ; best optimiser counts {'L-SHADE': 5, 'FEDO': 15}
+    VGPMr1-2101: FEDO 1.0405 rank 3 ref 1.0543 gap 1.31% maxopt 1.0450
+    VGPMr1-2102: FEDO 1.0743 rank 3 ref 1.0874 gap 1.21% maxopt 1.0769
+    VGPMr1-2103: FEDO 1.0675 rank 6 ref 1.083 gap 1.43% maxopt 1.0767
+    VGPMr1-2104: FEDO 1.0472 rank 5 ref 1.066 gap 1.76% maxopt 1.0512
+    VGPMr1-2105: FEDO 1.0543 rank 4 ref 1.0671 gap 1.20% maxopt 1.0558
+    VGPMr2-2201: FEDO 1.0805 rank 1 ref 1.1073 gap 2.42% maxopt 1.0805
+    VGPMr2-2202: FEDO 1.0783 rank 1 ref 1.0993 gap 1.91% maxopt 1.0783
+    VGPMr2-2203: FEDO 1.0424 rank 1 ref 1.0877 gap 4.16% maxopt 1.0424
+    VGPMr2-2204: FEDO 1.0848 rank 1 ref 1.0977 gap 1.18% maxopt 1.0848
+    VGPMr2-2205: FEDO 1.0561 rank 1 ref 1.0828 gap 2.47% maxopt 1.0561
+    VGPMr3-2301: FEDO 1.0712 rank 1 ref 1.1254 gap 4.82% maxopt 1.0712
+    VGPMr3-2302: FEDO 1.0764 rank 1 ref 1.1119 gap 3.20% maxopt 1.0764
+    VGPMr3-2303: FEDO 1.0840 rank 1 ref 1.1165 gap 2.91% maxopt 1.0840
+    VGPMr3-2304: FEDO 1.0763 rank 1 ref 1.104 gap 2.51% maxopt 1.0763
+    VGPMr3-2305: FEDO 1.0861 rank 1 ref 1.1223 gap 3.23% maxopt 1.0861
+    VGPMr4-2401: FEDO 1.0729 rank 1 ref 1.116 gap 3.86% maxopt 1.0729
+    VGPMr4-2402: FEDO 1.0787 rank 1 ref 1.1271 gap 4.29% maxopt 1.0787
+    VGPMr4-2403: FEDO 1.0779 rank 1 ref 1.1265 gap 4.32% maxopt 1.0779
+    VGPMr4-2404: FEDO 1.0930 rank 1 ref 1.1136 gap 1.86% maxopt 1.0930
+    VGPMr4-2405: FEDO 1.0814 rank 1 ref 1.1306 gap 4.35% maxopt 1.0814
+   size 1: FEDO first 0; ranks [3, 3, 6, 5, 4]
+   size 2: FEDO first 5; ranks [1, 1, 1, 1, 1]
+   size 3: FEDO first 5; ranks [1, 1, 1, 1, 1]
+   size 4: FEDO first 5; ranks [1, 1, 1, 1, 1]
+    DPSr1-1101: menu 0.9742 opt True 0.7 s; full 0.9743 ub 0.9743 opt True 184 s; rule coordinated_greedy 0.9328
+    DPSr1-1102: menu 0.9733 opt True 0.9 s; full 0.9733 ub 0.9733 opt True 204 s; rule self_selected 0.9260
+    DPSr1-1103: menu 0.9492 opt True 3.4 s; full 0.9492 ub 0.9492 opt True 213 s; rule menu_first_come 0.9454
+    DPSr1-1104: menu 0.9993 opt True 1.1 s; full 1.0004 ub 1.0004 opt True 233 s; rule coordinated_greedy 0.9571
+    DPSr1-1105: menu 0.9741 opt True 0.7 s; full 0.9741 ub 0.9741 opt True 192 s; rule coordinated_greedy 0.9298
+    DPSr2-1201: menu 0.9655 opt True 5.5 s; full 0.9663 ub 0.9919 opt False 914 s; rule self_selected 0.9181
+    DPSr2-1202: menu 0.9520 opt True 5.9 s; full 0.9520 ub 0.9788 opt False 912 s; rule menu_first_come 0.9202
+    DPSr2-1203: menu 0.9354 opt True 4.2 s; full 0.9356 ub 0.9659 opt False 910 s; rule coordinated_greedy 0.9029
+    DPSr2-1204: menu 0.9715 opt True 3.6 s; full 0.9720 ub 0.9981 opt False 913 s; rule coordinated_greedy 0.9292
+    DPSr2-1205: menu 0.9893 opt True 3.3 s; full 0.9893 ub 0.9893 opt True 890 s; rule coordinated_greedy 0.9516
+    DPSr3-1301: menu 0.9458 opt True 40.9 s; full 0.9458 ub 0.9714 opt False 901 s; rule coordinated_greedy 0.8958
+    DPSr3-1302: menu 0.9684 opt True 35.7 s; full 0.9685 ub 0.9937 opt False 942 s; rule self_selected 0.9278
+    DPSr3-1303: menu 0.9526 opt True 37.4 s; full 0.9527 ub 0.9756 opt False 1024 s; rule coordinated_greedy 0.9132
+    DPSr3-1304: menu 0.9573 opt True 137.5 s; full 0.9575 ub 0.9829 opt False 1007 s; rule self_selected 0.9172
+    DPSr3-1305: menu 0.9510 opt True 128.2 s; full 0.9510 ub 0.9775 opt False 900 s; rule coordinated_greedy 0.9101
+    DPSr4-1401: menu 0.9498 opt True 88.6 s; full 0.9500 ub 0.9767 opt False 1037 s; rule self_selected 0.9102
+    DPSr4-1402: menu 0.9723 opt True 174.0 s; full 0.9725 ub 0.9968 opt False 1053 s; rule coordinated_greedy 0.9297
+    DPSr4-1403: menu 0.9880 opt True 210.8 s; full 0.9886 ub 1.0115 opt False 1106 s; rule coordinated_greedy 0.9449
+    DPSr4-1404: menu 0.9761 opt True 205.9 s; full 0.9761 ub 0.9996 opt False 1101 s; rule coordinated_greedy 0.9326
+    DPSr4-1405: menu 0.9575 opt True 151.2 s; full 0.9575 ub 0.9857 opt False 1181 s; rule coordinated_greedy 0.9127
+    VGPMr1-2101: LS 1.0537 (0.01 s) MILP 1.0543 ub 1.0543 opt True 21 s; rule 1.0492; best-fit 1.0222; simple UB 1.0640
+    VGPMr1-2102: LS 1.0796 (0.00 s) MILP 1.0874 ub 1.0874 opt True 201 s; rule 1.0796; best-fit 1.0306; simple UB 1.1163
+    VGPMr1-2103: LS 1.0830 (0.03 s) MILP 1.0830 ub 1.0830 opt True 49 s; rule 1.0714; best-fit 1.0455; simple UB 1.1173
+    VGPMr1-2104: LS 1.0655 (0.01 s) MILP 1.0660 ub 1.0660 opt True 725 s; rule 1.0544; best-fit 1.0075; simple UB 1.0961
+    VGPMr1-2105: LS 1.0612 (0.01 s) MILP 1.0671 ub 1.0671 opt True 119 s; rule 1.0504; best-fit 1.0504; simple UB 1.1014
+    VGPMr2-2201: LS 1.1050 (0.09 s) MILP 1.1073 ub 1.1271 opt False 900 s; rule 1.0729; best-fit 1.0412; simple UB 1.1271
+    VGPMr2-2202: LS 1.0984 (0.09 s) MILP 1.0993 ub 1.1197 opt False 900 s; rule 1.0752; best-fit 1.0296; simple UB 1.1197
+    VGPMr2-2203: LS 1.0871 (0.10 s) MILP 1.0877 ub 1.1065 opt False 901 s; rule 1.0591; best-fit 1.0350; simple UB 1.1065
+    VGPMr2-2204: LS 1.0962 (0.06 s) MILP 1.0977 ub 1.1230 opt False 900 s; rule 1.0802; best-fit 1.0727; simple UB 1.1230
+    VGPMr2-2205: LS 1.0815 (0.14 s) MILP 1.0828 ub 1.1061 opt False 900 s; rule 1.0547; best-fit 1.0509; simple UB 1.1061
+    VGPMr3-2301: LS 1.1254 (4.88 s) MILP 1.1254 ub 1.1368 opt False 918 s; rule 1.0930; best-fit 1.0687; simple UB 1.1368
+    VGPMr3-2302: LS 1.1105 (7.71 s) MILP 1.1119 ub 1.1265 opt False 900 s; rule 1.0886; best-fit 1.0124; simple UB 1.1265
+    VGPMr3-2303: LS 1.1152 (4.52 s) MILP 1.1165 ub 1.1337 opt False 900 s; rule 1.0998; best-fit 1.0754; simple UB 1.1337
+    VGPMr3-2304: LS 1.1040 (3.45 s) MILP 1.1040 ub 1.1198 opt False 930 s; rule 1.0802; best-fit 1.0573; simple UB 1.1198
+    VGPMr3-2305: LS 1.1223 (6.93 s) MILP 1.1223 ub 1.1419 opt False 945 s; rule 1.1001; best-fit 1.0803; simple UB 1.1419
+    VGPMr4-2401: LS 1.1160 (46.52 s) MILP 1.1160 ub 1.1271 opt False 1011 s; rule 1.0923; best-fit 1.0744; simple UB 1.1271
+    VGPMr4-2402: LS 1.1271 (16.93 s) MILP 1.1271 ub 1.1397 opt False 1040 s; rule 1.0988; best-fit 1.0855; simple UB 1.1397
+    VGPMr4-2403: LS 1.1265 (56.05 s) MILP 1.1265 ub 1.1359 opt False 999 s; rule 1.0921; best-fit 1.0845; simple UB 1.1359
+    VGPMr4-2404: LS 1.1136 (27.32 s) MILP 1.1136 ub 1.1278 opt False 908 s; rule 1.0925; best-fit 1.0395; simple UB 1.1278
+    VGPMr4-2405: LS 1.1306 (35.75 s) MILP 1.1306 ub 1.1407 opt False 901 s; rule 1.0956; best-fit 1.0773; simple UB 1.1407
+E7b weights DPS: cases 24, FEDO first 18, FEDO mean rank 1.25, best ref above every optimiser 21, gap FEDO->ref min -4.16% max 2.19% ; best optimiser counts {'FEDO': 18, 'CMA-ES': 6}
+    DPSr3-1301_lv0.15_lg0.25: FEDO 0.9140 rank 1 ref 0.9187 gap 0.51% maxopt 0.9140
+    DPSr3-1301_lv0.15_lg0.5: FEDO 0.9010 rank 1 ref 0.906 gap 0.55% maxopt 0.9010
+    DPSr3-1301_lv0.15_lg1: FEDO 0.8750 rank 1 ref 0.8809 gap 0.66% maxopt 0.8750
+    DPSr3-1301_lv0.3_lg0.25: FEDO 0.9520 rank 1 ref 0.9585 gap 0.68% maxopt 0.9520
+    DPSr3-1301_lv0.3_lg1: FEDO 0.9130 rank 1 ref 0.9209 gap 0.86% maxopt 0.9130
+    DPSr3-1301_lv0.6_lg0.25: FEDO 1.0188 rank 1 ref 0.9883 gap -3.09% maxopt 1.0188
+    DPSr3-1301_lv0.6_lg0.5: FEDO 1.0063 rank 1 ref 0.9707 gap -3.67% maxopt 1.0063
+    DPSr3-1301_lv0.6_lg1: FEDO 0.9744 rank 2 ref 0.9355 gap -4.16% maxopt 0.9747
+    DPSr3-1302_lv0.15_lg0.25: FEDO 0.9331 rank 1 ref 0.9401 gap 0.74% maxopt 0.9331
+    DPSr3-1302_lv0.15_lg0.5: FEDO 0.9204 rank 1 ref 0.9277 gap 0.78% maxopt 0.9204
+    DPSr3-1302_lv0.15_lg1: FEDO 0.8965 rank 1 ref 0.903 gap 0.72% maxopt 0.8965
+    DPSr3-1302_lv0.3_lg0.25: FEDO 0.9721 rank 1 ref 0.9809 gap 0.90% maxopt 0.9721
+    DPSr3-1302_lv0.3_lg1: FEDO 0.9334 rank 1 ref 0.9437 gap 1.10% maxopt 0.9334
+    DPSr3-1302_lv0.6_lg0.25: FEDO 1.0061 rank 2 ref 1.0217 gap 1.52% maxopt 1.0107
+    DPSr3-1302_lv0.6_lg0.5: FEDO 0.9930 rank 1 ref 1.0069 gap 1.37% maxopt 0.9930
+    DPSr3-1302_lv0.6_lg1: FEDO 0.9595 rank 2 ref 0.9776 gap 1.85% maxopt 0.9619
+    DPSr3-1303_lv0.15_lg0.25: FEDO 0.9134 rank 1 ref 0.9202 gap 0.74% maxopt 0.9134
+    DPSr3-1303_lv0.15_lg0.5: FEDO 0.9017 rank 1 ref 0.9086 gap 0.76% maxopt 0.9017
+    DPSr3-1303_lv0.15_lg1: FEDO 0.8792 rank 1 ref 0.886 gap 0.77% maxopt 0.8792
+    DPSr3-1303_lv0.3_lg0.25: FEDO 0.9536 rank 1 ref 0.9639 gap 1.07% maxopt 0.9536
+    DPSr3-1303_lv0.3_lg1: FEDO 0.9183 rank 1 ref 0.9304 gap 1.30% maxopt 0.9183
+    DPSr3-1303_lv0.6_lg0.25: FEDO 0.9972 rank 2 ref 1.0113 gap 1.40% maxopt 0.9991
+    DPSr3-1303_lv0.6_lg0.5: FEDO 0.9803 rank 2 ref 0.9979 gap 1.76% maxopt 0.9865
+    DPSr3-1303_lv0.6_lg1: FEDO 0.9497 rank 2 ref 0.971 gap 2.19% maxopt 0.9574
+   lv0.15: n 9 FEDO first 9; ref above all 9; menu infeasible 0
+   lv0.3: n 6 FEDO first 6; ref above all 6; menu infeasible 0
+   lv0.6: n 9 FEDO first 3; ref above all 6; menu infeasible 9
+E7b weights VGPM: cases 18, FEDO first 18, FEDO mean rank 1.00, best ref above every optimiser 18, gap FEDO->ref min 0.65% max 5.86% ; best optimiser counts {'FEDO': 18}
+    VGPMr3-2301_w_v0.25: FEDO 0.9550 rank 1 ref 1.0144 gap 5.86% maxopt 0.9550
+    VGPMr3-2301_w_v1: FEDO 1.3132 rank 1 ref 1.3483 gap 2.61% maxopt 1.3132
+    VGPMr3-2301_w_u0.25: FEDO 0.8923 rank 1 ref 0.9205 gap 3.07% maxopt 0.8923
+    VGPMr3-2301_w_u1: FEDO 1.4722 rank 1 ref 1.5374 gap 4.24% maxopt 1.4722
+    VGPMr3-2301_w_e0.25: FEDO 0.8448 rank 1 ref 0.8797 gap 3.97% maxopt 0.8448
+    VGPMr3-2301_w_e1: FEDO 1.5215 rank 1 ref 1.6153 gap 5.80% maxopt 1.5215
+    VGPMr3-2302_w_v0.25: FEDO 0.9538 rank 1 ref 1.0004 gap 4.66% maxopt 0.9538
+    VGPMr3-2302_w_v1: FEDO 1.3028 rank 1 ref 1.32 gap 1.31% maxopt 1.3028
+    VGPMr3-2302_w_u0.25: FEDO 0.8896 rank 1 ref 0.8955 gap 0.65% maxopt 0.8896
+    VGPMr3-2302_w_u1: FEDO 1.4497 rank 1 ref 1.5141 gap 4.25% maxopt 1.4497
+    VGPMr3-2302_w_e0.25: FEDO 0.8421 rank 1 ref 0.8677 gap 2.95% maxopt 0.8421
+    VGPMr3-2302_w_e1: FEDO 1.5557 rank 1 ref 1.5976 gap 2.63% maxopt 1.5557
+    VGPMr3-2303_w_v0.25: FEDO 0.9743 rank 1 ref 1.0068 gap 3.23% maxopt 0.9743
+    VGPMr3-2303_w_v1: FEDO 1.3070 rank 1 ref 1.339 gap 2.39% maxopt 1.3070
+    VGPMr3-2303_w_u0.25: FEDO 0.8905 rank 1 ref 0.9118 gap 2.33% maxopt 0.8905
+    VGPMr3-2303_w_u1: FEDO 1.4866 rank 1 ref 1.5299 gap 2.83% maxopt 1.4866
+    VGPMr3-2303_w_e0.25: FEDO 0.8494 rank 1 ref 0.8745 gap 2.87% maxopt 0.8494
+    VGPMr3-2303_w_e1: FEDO 1.5540 rank 1 ref 1.6009 gap 2.93% maxopt 1.5540

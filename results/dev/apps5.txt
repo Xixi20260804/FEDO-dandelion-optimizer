@@ -1,0 +1,2 @@
+        fedo:seedbank=False:weather=informed_inv:cr=0.7 DPS-dev: 0.8505+-0.0039 VGPM-dev: 1.0866+-0.0016
+       fedo:seedbank=False:weather=informed_inv:cr=rand DPS-dev: 0.8489+-0.0084 VGPM-dev: 1.0860+-0.0024

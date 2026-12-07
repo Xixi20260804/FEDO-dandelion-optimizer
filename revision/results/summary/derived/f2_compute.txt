@@ -1,0 +1,110 @@
+## 1. rank-sum p (unadjusted -> Holm over 3 comparisons per cohort and matching method); direction = sign(FEDO mean - other mean)
+DPS-3 hp L-SHADE: p=0.012 pH=0.023 d=+0.0020 jSO: p=0.00028 pH=0.00085 d=+0.0026 CMA-ES: p=0.92 pH=0.92 d=+0.0000
+DPS-3 ls L-SHADE: p=0.0014 pH=0.0027 d=+0.0010 jSO: p=4.4e-07 pH=1.3e-06 d=+0.0018 CMA-ES: p=0.94 pH=0.94 d=-0.0001
+DPS-3 fedo L-SHADE: p=0.0004 pH=0.0011 d=+0.0025 jSO: p=0.00036 pH=0.0011 d=+0.0022 CMA-ES: p=0.46 pH=0.46 d=+0.0004
+DPSr3-1301 hp L-SHADE: p=0.00012 pH=0.00023 d=+0.0025 jSO: p=2.8e-08 pH=8.5e-08 d=+0.0037 CMA-ES: p=0.0053 pH=0.0053 d=+0.0011
+DPSr3-1301 ls L-SHADE: p=0.00018 pH=0.00036 d=+0.0009 jSO: p=2e-09 pH=6.1e-09 d=+0.0016 CMA-ES: p=0.59 pH=0.59 d=+0.0001
+DPSr3-1301 fedo L-SHADE: p=0.75 pH=1 d=+0.0004 jSO: p=0.25 pH=0.74 d=+0.0009 CMA-ES: p=0.73 pH=1 d=+0.0003
+DPSr3-1302 hp L-SHADE: p=0.0073 pH=0.015 d=+0.0020 jSO: p=0.0012 pH=0.0035 d=+0.0029 CMA-ES: p=0.39 pH=0.39 d=+0.0006
+DPSr3-1302 ls L-SHADE: p=0.00062 pH=0.0012 d=+0.0009 jSO: p=9.1e-08 pH=2.7e-07 d=+0.0017 CMA-ES: p=0.92 pH=0.92 d=-0.0004
+DPSr3-1302 fedo L-SHADE: p=0.00062 pH=0.0012 d=+0.0020 jSO: p=0.00014 pH=0.00042 d=+0.0024 CMA-ES: p=0.96 pH=0.96 d=-0.0002
+DPSr3-1303 hp L-SHADE: p=0.8 pH=0.8 d=-0.0002 jSO: p=0.11 pH=0.34 d=+0.0010 CMA-ES: p=0.33 pH=0.65 d=+0.0005
+DPSr3-1303 ls L-SHADE: p=0.014 pH=0.028 d=+0.0008 jSO: p=1.3e-08 pH=3.9e-08 d=+0.0022 CMA-ES: p=0.21 pH=0.21 d=+0.0003
+DPSr3-1303 fedo L-SHADE: p=0.03 pH=0.061 d=+0.0015 jSO: p=1.2e-06 pH=3.6e-06 d=+0.0030 CMA-ES: p=0.89 pH=0.89 d=+0.0001
+DPSr3-1304 hp L-SHADE: p=0.62 pH=1 d=-0.0007 jSO: p=0.81 pH=1 d=-0.0000 CMA-ES: p=0.3 pH=0.91 d=-0.0006
+DPSr3-1304 ls L-SHADE: p=4.6e-05 pH=9.3e-05 d=+0.0016 jSO: p=2e-05 pH=6e-05 d=+0.0017 CMA-ES: p=0.054 pH=0.054 d=+0.0007
+DPSr3-1304 fedo L-SHADE: p=0.31 pH=0.62 d=+0.0006 jSO: p=0.016 pH=0.047 d=+0.0021 CMA-ES: p=0.98 pH=0.98 d=-0.0001
+DPSr3-1305 hp L-SHADE: p=9.2e-05 pH=0.00018 d=+0.0011 jSO: p=9.5e-06 pH=2.9e-05 d=+0.0016 CMA-ES: p=0.48 pH=0.48 d=-0.0001
+DPSr3-1305 ls L-SHADE: p=8.2e-07 pH=1.7e-06 d=+0.0013 jSO: p=5.6e-07 pH=1.7e-06 d=+0.0017 CMA-ES: p=0.13 pH=0.13 d=+0.0003
+DPSr3-1305 fedo L-SHADE: p=0.0018 pH=0.0053 d=+0.0014 jSO: p=0.0051 pH=0.01 d=+0.0013 CMA-ES: p=0.47 pH=0.47 d=+0.0002
+count of cohorts with FEDO plans significantly higher (Holm<0.05): {'hp': {'L-SHADE': 4, 'jSO': 4, 'CMA-ES': 1}, 'ls': {'L-SHADE': 6, 'jSO': 6, 'CMA-ES': 0}, 'fedo': {'L-SHADE': 3, 'jSO': 5, 'CMA-ES': 0}}
+max Holm p: {'hp': {'L-SHADE': 1.0, 'jSO': 1.0, 'CMA-ES': 0.9234}, 'ls': {'L-SHADE': 0.0277, 'jSO': 0.0001, 'CMA-ES': 0.9352}, 'fedo': {'L-SHADE': 1.0, 'jSO': 0.7374, 'CMA-ES': 1.0}}
+min Holm p: {'hp': {'L-SHADE': '0.00018', 'jSO': '8.5e-08', 'CMA-ES': '0.0053'}, 'ls': {'L-SHADE': '1.7e-06', 'jSO': '6.1e-09', 'CMA-ES': '0.054'}, 'fedo': {'L-SHADE': '0.0011', 'jSO': '3.6e-06', 'CMA-ES': '0.46'}}
+ls unadjusted max p L-SHADE/jSO: 0.013831619802975413  min p CMA-ES: 0.05368525328679823
+## 2. orders by mean J_sched and mean J_ls among the four optimisers
+DPS-3 sched: ['FEDO', 'CMA-ES', 'L-SHADE', 'jSO'] ls: ['CMA-ES', 'FEDO', 'L-SHADE', 'jSO'] hp: ['FEDO', 'CMA-ES', 'L-SHADE', 'jSO'] fedo: ['FEDO', 'CMA-ES', 'jSO', 'L-SHADE']
+DPSr3-1301 sched: ['FEDO', 'CMA-ES', 'L-SHADE', 'jSO'] ls: ['FEDO', 'CMA-ES', 'L-SHADE', 'jSO'] hp: ['FEDO', 'CMA-ES', 'L-SHADE', 'jSO'] fedo: ['FEDO', 'CMA-ES', 'L-SHADE', 'jSO']
+DPSr3-1302 sched: ['FEDO', 'CMA-ES', 'L-SHADE', 'jSO'] ls: ['CMA-ES', 'FEDO', 'L-SHADE', 'jSO'] hp: ['FEDO', 'CMA-ES', 'L-SHADE', 'jSO'] fedo: ['CMA-ES', 'FEDO', 'L-SHADE', 'jSO']
+DPSr3-1303 sched: ['FEDO', 'CMA-ES', 'L-SHADE', 'jSO'] ls: ['FEDO', 'CMA-ES', 'L-SHADE', 'jSO'] hp: ['L-SHADE', 'FEDO', 'CMA-ES', 'jSO'] fedo: ['FEDO', 'CMA-ES', 'L-SHADE', 'jSO']
+DPSr3-1304 sched: ['FEDO', 'CMA-ES', 'L-SHADE', 'jSO'] ls: ['FEDO', 'CMA-ES', 'L-SHADE', 'jSO'] hp: ['L-SHADE', 'CMA-ES', 'jSO', 'FEDO'] fedo: ['CMA-ES', 'FEDO', 'L-SHADE', 'jSO']
+DPSr3-1305 sched: ['FEDO', 'CMA-ES', 'L-SHADE', 'jSO'] ls: ['FEDO', 'CMA-ES', 'L-SHADE', 'jSO'] hp: ['CMA-ES', 'FEDO', 'L-SHADE', 'jSO'] fedo: ['FEDO', 'CMA-ES', 'jSO', 'L-SHADE']
+## 3. spreads under ls
+DPS-3 spread opt means 0.0019; MILP best - best opt mean +0.0017; best opt mean - uniform 0.0635; lowest opt mean - uniform 0.0616
+DPSr3-1301 spread opt means 0.0016; MILP best - best opt mean +0.0013; best opt mean - uniform 0.0698; lowest opt mean - uniform 0.0682
+DPSr3-1302 spread opt means 0.0021; MILP best - best opt mean +0.0007; best opt mean - uniform 0.0744; lowest opt mean - uniform 0.0723
+DPSr3-1303 spread opt means 0.0022; MILP best - best opt mean +0.0027; best opt mean - uniform 0.0576; lowest opt mean - uniform 0.0554
+DPSr3-1304 spread opt means 0.0017; MILP best - best opt mean +0.0015; best opt mean - uniform 0.0655; lowest opt mean - uniform 0.0637
+DPSr3-1305 spread opt means 0.0017; MILP best - best opt mean +0.0020; best opt mean - uniform 0.0683; lowest opt mean - uniform 0.0666
+range spread 0.0016-0.0022; MILP above best opt mean 0.0007-0.0027; uniform below lowest opt mean 0.0554-0.0723; below highest 0.0576-0.0744
+DPS-3 sched spread among opt means 0.0122; SDs [0.0016, 0.0012, 0.0013, 0.0011]; ls SDs [0.0012, 0.0013, 0.0011, 0.0009]
+DPSr3-1301 sched spread among opt means 0.0122; SDs [0.0012, 0.001, 0.001, 0.0013]; ls SDs [0.0007, 0.001, 0.0008, 0.0009]
+DPSr3-1302 sched spread among opt means 0.0181; SDs [0.0016, 0.0011, 0.0029, 0.0017]; ls SDs [0.0027, 0.0027, 0.0027, 0.0009]
+DPSr3-1303 sched spread among opt means 0.0233; SDs [0.0016, 0.0024, 0.0042, 0.0015]; ls SDs [0.0011, 0.0012, 0.001, 0.0009]
+DPSr3-1304 sched spread among opt means 0.0128; SDs [0.0014, 0.001, 0.0017, 0.0016]; ls SDs [0.0012, 0.0015, 0.0015, 0.0014]
+DPSr3-1305 sched spread among opt means 0.0134; SDs [0.0011, 0.0011, 0.0014, 0.0016]; ls SDs [0.0008, 0.001, 0.0011, 0.001]
+## 4. Spearman rho sched vs ls
+min -0.21 max 0.58; n<0: 7 of 24
+## 5. highest matched J by source (means for optimisers, single plans otherwise)
+hp DPS-3 top: milp_full 1.1921  milp_menu 1.1921 milp_full 1.1921
+hp DPSr3-1301 top: FEDO 1.1875  milp_menu 1.1871 milp_full 1.1871
+hp DPSr3-1302 top: milp_menu 1.1669  milp_menu 1.1669 milp_full 1.1668
+hp DPSr3-1303 top: milp_full 1.1687  milp_menu 1.1684 milp_full 1.1687
+hp DPSr3-1304 top: milp_menu 1.1827  milp_menu 1.1827 milp_full 1.1805
+hp DPSr3-1305 top: milp_full 1.1904  milp_menu 1.1904 milp_full 1.1904
+ls DPS-3 top: milp_full 1.2075  milp_menu 1.2075 milp_full 1.2075
+ls DPSr3-1301 top: milp_full 1.2128  milp_menu 1.2128 milp_full 1.2128
+ls DPSr3-1302 top: milp_menu 1.1868  milp_menu 1.1868 milp_full 1.1864
+ls DPSr3-1303 top: milp_full 1.1926  milp_menu 1.1924 milp_full 1.1926
+ls DPSr3-1304 top: milp_menu 1.2189  milp_menu 1.2189 milp_full 1.2175
+ls DPSr3-1305 top: milp_full 1.1963  milp_menu 1.1963 milp_full 1.1963
+fedo DPS-3 top: milp_menu 1.1973  milp_menu 1.1973 milp_full 1.1910
+fedo DPSr3-1301 top: milp_full 1.1995  milp_menu 1.1947 milp_full 1.1995
+fedo DPSr3-1302 top: milp_menu 1.1561  milp_menu 1.1561 milp_full 1.1558
+fedo DPSr3-1303 top: milp_full 1.1532  milp_menu 1.1526 milp_full 1.1532
+fedo DPSr3-1304 top: milp_menu 1.2071  milp_menu 1.2071 milp_full 1.2033
+fedo DPSr3-1305 top: milp_full 1.1848  milp_menu 1.1835 milp_full 1.1848
+## 6. best-of-30 plans
+hp DPS-3 FEDO 1.1867 L-SHADE 1.1866 jSO 1.1852 CMA-ES 1.1861 | top FEDO | MILP best 1.1921
+hp DPSr3-1301 FEDO 1.1869 L-SHADE 1.1837 jSO 1.1848 CMA-ES 1.1871 | top CMA-ES | MILP best 1.1871
+hp DPSr3-1302 FEDO 1.1644 L-SHADE 1.1611 jSO 1.1638 CMA-ES 1.1643 | top FEDO | MILP best 1.1669
+hp DPSr3-1303 FEDO 1.1664 L-SHADE 1.1663 jSO 1.1637 CMA-ES 1.1619 | top FEDO | MILP best 1.1687
+hp DPSr3-1304 FEDO 1.1844 L-SHADE 1.1802 jSO 1.1796 CMA-ES 1.1757 | top FEDO | MILP best 1.1827
+hp DPSr3-1305 FEDO 1.1887 L-SHADE 1.1861 jSO 1.1884 CMA-ES 1.1873 | top FEDO | MILP best 1.1904
+hp wins among optimisers' best plans: {'FEDO': 5, 'L-SHADE': 0, 'jSO': 0, 'CMA-ES': 1} ; MILP plan above all four best plans in 5 of 6 
+ls DPS-3 FEDO 1.2049 L-SHADE 1.2054 jSO 1.2044 CMA-ES 1.2066 | top CMA-ES | MILP best 1.2075
+    best-of-30 below own mean: DPS-3 FEDO 1.2049 < 1.2058
+ls DPSr3-1301 FEDO 1.2110 L-SHADE 1.2097 jSO 1.2108 CMA-ES 1.2104 | top FEDO | MILP best 1.2128
+    best-of-30 below own mean: DPSr3-1301 FEDO 1.2110 < 1.2115
+    best-of-30 below own mean: DPSr3-1301 L-SHADE 1.2097 < 1.2106
+    best-of-30 below own mean: DPSr3-1301 CMA-ES 1.2104 < 1.2115
+ls DPSr3-1302 FEDO 1.1863 L-SHADE 1.1849 jSO 1.1845 CMA-ES 1.1846 | top FEDO | MILP best 1.1868
+    best-of-30 below own mean: DPSr3-1302 CMA-ES 1.1846 < 1.1861
+ls DPSr3-1303 FEDO 1.1906 L-SHADE 1.1893 jSO 1.1893 CMA-ES 1.1893 | top FEDO | MILP best 1.1926
+    best-of-30 below own mean: DPSr3-1303 CMA-ES 1.1893 < 1.1897
+ls DPSr3-1304 FEDO 1.2182 L-SHADE 1.2174 jSO 1.2159 CMA-ES 1.2186 | top CMA-ES | MILP best 1.2189
+ls DPSr3-1305 FEDO 1.1956 L-SHADE 1.1919 jSO 1.1947 CMA-ES 1.1949 | top FEDO | MILP best 1.1963
+    best-of-30 below own mean: DPSr3-1305 L-SHADE 1.1919 < 1.1929
+ls wins among optimisers' best plans: {'FEDO': 4, 'L-SHADE': 0, 'jSO': 0, 'CMA-ES': 2} ; MILP plan above all four best plans in 6 of 6 ; best plan below own mean in 7 of 24
+fedo DPS-3 FEDO 1.1943 L-SHADE 1.1925 jSO 1.1953 CMA-ES 1.1929 | top jSO | MILP best 1.1973
+fedo DPSr3-1301 FEDO 1.1958 L-SHADE 1.1909 jSO 1.1943 CMA-ES 1.1936 | top FEDO | MILP best 1.1995
+fedo DPSr3-1302 FEDO 1.1536 L-SHADE 1.1556 jSO 1.1527 CMA-ES 1.1531 | top L-SHADE | MILP best 1.1561
+fedo DPSr3-1303 FEDO 1.1469 L-SHADE 1.1486 jSO 1.1482 CMA-ES 1.1506 | top CMA-ES | MILP best 1.1532
+fedo DPSr3-1304 FEDO 1.2098 L-SHADE 1.2009 jSO 1.2019 CMA-ES 1.2052 | top FEDO | MILP best 1.2071
+fedo DPSr3-1305 FEDO 1.1829 L-SHADE 1.1778 jSO 1.1803 CMA-ES 1.1832 | top CMA-ES | MILP best 1.1848
+fedo wins among optimisers' best plans: {'FEDO': 2, 'L-SHADE': 1, 'jSO': 1, 'CMA-ES': 2} ; MILP plan above all four best plans in 5 of 6 
+## 7. best rule by scheduling J (among the four rules)
+DPS-3 coordinated_greedy Jsched 0.9065 ls 1.2001 hp 1.1829  | all rules ls: {'coordinated_greedy': 1.2001, 'menu_first_come': 1.2028, 'self_selected': 1.2033, 'uniform_curriculum': 1.1423}
+DPSr3-1301 coordinated_greedy Jsched 0.8958 ls 1.2032 hp 1.1773  | all rules ls: {'coordinated_greedy': 1.2032, 'menu_first_come': 1.208, 'self_selected': 1.2073, 'uniform_curriculum': 1.1418}
+DPSr3-1302 self_selected Jsched 0.9278 ls 1.1824 hp 1.1573  | all rules ls: {'coordinated_greedy': 1.1807, 'menu_first_come': 1.1793, 'self_selected': 1.1824, 'uniform_curriculum': 1.1117}
+DPSr3-1303 coordinated_greedy Jsched 0.9132 ls 1.1853 hp 1.1604  | all rules ls: {'coordinated_greedy': 1.1853, 'menu_first_come': 1.1835, 'self_selected': 1.1845, 'uniform_curriculum': 1.1323}
+DPSr3-1304 self_selected Jsched 0.9172 ls 1.2120 hp 1.1712  | all rules ls: {'coordinated_greedy': 1.2104, 'menu_first_come': 1.2131, 'self_selected': 1.212, 'uniform_curriculum': 1.152}
+DPSr3-1305 coordinated_greedy Jsched 0.9101 ls 1.1890 hp 1.1825  | all rules ls: {'coordinated_greedy': 1.189, 'menu_first_come': 1.1857, 'self_selected': 1.1924, 'uniform_curriculum': 1.126}
+## 8. matching methods per source (means): ls highest? fedo vs hp
+DPS-3 FEDO plans: hp 1.1880 ls 1.2058 fedo 1.1936
+DPSr3-1301 FEDO plans: hp 1.1875 ls 1.2115 fedo 1.1962
+DPSr3-1302 FEDO plans: hp 1.1647 ls 1.1857 fedo 1.1542
+DPSr3-1303 FEDO plans: hp 1.1648 ls 1.1899 fedo 1.1501
+DPSr3-1304 FEDO plans: hp 1.1771 ls 1.2174 fedo 1.2038
+DPSr3-1305 FEDO plans: hp 1.1871 ls 1.1943 fedo 1.1811
+ls highest for every source and cohort: True
+cohorts where FEDO matching mean > hp: {'FEDO': 3, 'L-SHADE': 3, 'jSO': 3, 'CMA-ES': 3, 'coordinated_greedy': 2, 'menu_first_come': 3, 'milp_full': 2, 'milp_menu': 3, 'self_selected': 3, 'uniform_curriculum': 2}

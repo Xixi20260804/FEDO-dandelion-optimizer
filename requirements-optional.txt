@@ -1,0 +1,6 @@
+# Optional packages. Install with:  pip install -r requirements-optional.txt
+ziglang==0.16.0        # tools/fetch_cec20*_official.py: build the official CEC C code (Windows x86-64)
+# Windows without the Microsoft Visual C++ Redistributable only: numba needs msvcp140.dll. Either install the
+# redistributable, or set FEDO_DLL_DIR to a folder that contains msvcp140.dll, or install PyMuPDF, whose
+# package folder ships a copy that code/fedo/problems/_kernels.py finds (PyMuPDF is licensed under AGPL-3.0).
+# pymupdf==1.28.2

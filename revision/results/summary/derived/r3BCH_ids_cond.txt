@@ -1,0 +1,12 @@
+﻿Source 1, unrounded effects (facts_rev_fac_origin_e3.json):
+  D=10   E_I = +1.1983  E_RxI = -0.5603  ->  IDS with R: +0.6379  without R: +1.7586
+  D=30   E_I = +0.6897  E_RxI = -0.7414  ->  IDS with R: -0.0517  without R: +1.4310
+  D=50   E_I = +0.3103  E_RxI = -1.1638  ->  IDS with R: -0.8534  without R: +1.4741
+  D=100  E_I = -0.0172  E_RxI = -1.3017  ->  IDS with R: -1.3190  without R: +1.2845
+  pooled E_I = +0.5453  E_RxI = -0.9418  ->  IDS with R: -0.3966  without R: +1.4871
+Source 2, two-decimal ranks of the 16 variants (report_rev_fac_origin_e3.md, E1 = Table 5):
+  D=10   IDS with R: +0.637  without R: +1.757
+  D=30   IDS with R: -0.053  without R: +1.432
+  D=50   IDS with R: -0.853  without R: +1.472
+  D=100  IDS with R: -1.320  without R: +1.283
+  Pooled IDS with R: -0.395  without R: +1.488

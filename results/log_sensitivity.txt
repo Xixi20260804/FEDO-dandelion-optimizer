@@ -1,0 +1,22 @@
+348 cells, 10440 runs to do
+500/10440 runs, 1.4 min elapsed, eta 28.6 min
+1000/10440 runs, 3.5 min elapsed, eta 33.1 min
+1500/10440 runs, 5.1 min elapsed, eta 30.4 min
+2000/10440 runs, 7.1 min elapsed, eta 29.9 min
+2500/10440 runs, 9.0 min elapsed, eta 28.6 min
+3000/10440 runs, 10.7 min elapsed, eta 26.5 min
+3500/10440 runs, 12.9 min elapsed, eta 25.6 min
+4000/10440 runs, 14.4 min elapsed, eta 23.2 min
+4500/10440 runs, 16.5 min elapsed, eta 21.8 min
+5000/10440 runs, 18.1 min elapsed, eta 19.7 min
+5500/10440 runs, 19.7 min elapsed, eta 17.7 min
+6000/10440 runs, 20.8 min elapsed, eta 15.4 min
+6500/10440 runs, 21.8 min elapsed, eta 13.2 min
+7000/10440 runs, 23.0 min elapsed, eta 11.3 min
+7500/10440 runs, 23.9 min elapsed, eta 9.4 min
+8000/10440 runs, 25.1 min elapsed, eta 7.7 min
+8500/10440 runs, 26.1 min elapsed, eta 6.0 min
+9000/10440 runs, 27.2 min elapsed, eta 4.3 min
+9500/10440 runs, 28.3 min elapsed, eta 2.8 min
+10000/10440 runs, 29.3 min elapsed, eta 1.3 min
+finished

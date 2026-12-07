@@ -1,0 +1,21 @@
+{
+  "title": "Code and data for: Diagnosing and Repairing the Flight of the Dandelion Optimizer, with Synthetic Planning Models for Forestry Postgraduates",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {"name": "Pan, Junke"},
+    {"name": "Ren, Pinhan"},
+    {"name": "Cai, Xinyu"}
+  ],
+  "description": "<p>Code, per-run records and read-outs behind the article <em>Diagnosing and Repairing the Flight of the Dandelion Optimizer, with Synthetic Planning Models for Forestry Postgraduates</em> (Biomimetics, 2026): the Python implementation of FEDO (the repaired Dandelion Optimizer), its component variants and the fourteen algorithms it is compared with; the NumPy port of the CEC2017 suite with its checks; the two synthetic planning models (development-pathway scheduling and value-oriented graduate-position matching) with their instance generators and reference methods; the raw results of the runs; and the scripts that regenerate the tables, figures and numbers of the article. The application instances are synthetic; no individual student data were used. The official CEC2017 and CEC2014 C code is not included; fetch scripts download it from the organisers' repositories.</p><p>Licences: code, scripts and documentation under the MIT licence; results (folders results/ and revision/results/) under CC BY 4.0.</p>",
+  "license": "mit",
+  "keywords": [
+    "Dandelion Optimizer",
+    "metaheuristic",
+    "CEC2017",
+    "CEC2014",
+    "development-pathway scheduling",
+    "graduate-position matching"
+  ],
+  "notes": "The results in the folders results/ and revision/results/ are licensed under CC BY 4.0 (LICENSE-DATA.md); the code under the MIT licence (LICENSE)."
+}

@@ -1,0 +1,111 @@
+## Seed check (E8 scheduling runs)
+DPS-3: FEDO runs 1-30 n=30 seeds==app_seed: True; L-SHADE runs 1-30 n=30 seeds==app_seed: True; jSO runs 1-30 n=30 seeds==app_seed: True; CMA-ES runs 1-30 n=30 seeds==app_seed: True (npz keys ['best_x', 'curves', 'errors', 'runs', 'seconds', 'seeds'])
+DPSr3-1301: FEDO runs 1-30 n=30 seeds==app_seed: True; L-SHADE runs 1-30 n=30 seeds==app_seed: True; jSO runs 1-30 n=30 seeds==app_seed: True; CMA-ES runs 1-30 n=30 seeds==app_seed: True (npz keys ['best_x', 'curves', 'errors', 'runs', 'seconds', 'seeds'])
+DPSr3-1302: FEDO runs 1-30 n=30 seeds==app_seed: True; L-SHADE runs 1-30 n=30 seeds==app_seed: True; jSO runs 1-30 n=30 seeds==app_seed: True; CMA-ES runs 1-30 n=30 seeds==app_seed: True (npz keys ['best_x', 'curves', 'errors', 'runs', 'seconds', 'seeds'])
+DPSr3-1303: FEDO runs 1-30 n=30 seeds==app_seed: True; L-SHADE runs 1-30 n=30 seeds==app_seed: True; jSO runs 1-30 n=30 seeds==app_seed: True; CMA-ES runs 1-30 n=30 seeds==app_seed: True (npz keys ['best_x', 'curves', 'errors', 'runs', 'seconds', 'seeds'])
+DPSr3-1304: FEDO runs 1-30 n=30 seeds==app_seed: True; L-SHADE runs 1-30 n=30 seeds==app_seed: True; jSO runs 1-30 n=30 seeds==app_seed: True; CMA-ES runs 1-30 n=30 seeds==app_seed: True (npz keys ['best_x', 'curves', 'errors', 'runs', 'seconds', 'seeds'])
+DPSr3-1305: FEDO runs 1-30 n=30 seeds==app_seed: True; L-SHADE runs 1-30 n=30 seeds==app_seed: True; jSO runs 1-30 n=30 seeds==app_seed: True; CMA-ES runs 1-30 n=30 seeds==app_seed: True (npz keys ['best_x', 'curves', 'errors', 'runs', 'seconds', 'seeds'])
+
+## FEDO plans against each other optimiser's plans (run-matched); SR = signed-rank, RS = rank-sum
+cohort | matching | other | mean FEDO - other | SR p | SR pHolm | SR dir | RS p | RS pHolm
+DPS-3 | premium rule | L-SHADE | +0.00197 | 0.008 | 0.016 | FEDO higher | 0.012 | 0.023
+DPS-3 | premium rule | jSO | +0.00262 | 7.9e-05 | 2.4e-04 | FEDO higher | 2.8e-04 | 8.5e-04
+DPS-3 | premium rule | CMA-ES | +0.00005 | 1.000 | 1.000 | FEDO lower | 0.923 | 0.923
+DPS-3 | local search | L-SHADE | +0.00104 | 6.1e-04 | 0.001 | FEDO higher | 0.001 | 0.003
+DPS-3 | local search | jSO | +0.00181 | 8.0e-06 | 2.4e-05 | FEDO higher | 4.4e-07 | 1.3e-06
+DPS-3 | local search | CMA-ES | -0.00008 | 0.612 | 0.612 | FEDO lower | 0.935 | 0.935
+DPS-3 | FEDO matching | L-SHADE | +0.00246 | 7.9e-05 | 2.4e-04 | FEDO higher | 4.0e-04 | 0.001
+DPS-3 | FEDO matching | jSO | +0.00217 | 0.005 | 0.010 | FEDO higher | 3.6e-04 | 0.001
+DPS-3 | FEDO matching | CMA-ES | +0.00044 | 0.289 | 0.289 | FEDO higher | 0.464 | 0.464
+DPSr3-1301 | premium rule | L-SHADE | +0.00251 | 7.3e-04 | 0.001 | FEDO higher | 1.2e-04 | 2.3e-04
+DPSr3-1301 | premium rule | jSO | +0.00370 | 1.3e-08 | 3.9e-08 | FEDO higher | 2.8e-08 | 8.5e-08
+DPSr3-1301 | premium rule | CMA-ES | +0.00112 | 0.033 | 0.033 | FEDO higher | 0.005 | 0.005
+DPSr3-1301 | local search | L-SHADE | +0.00091 | 5.1e-04 | 0.001 | FEDO higher | 1.8e-04 | 3.6e-04
+DPSr3-1301 | local search | jSO | +0.00156 | 8.0e-08 | 2.4e-07 | FEDO higher | 2.0e-09 | 6.1e-09
+DPSr3-1301 | local search | CMA-ES | +0.00007 | 0.824 | 0.824 | FEDO higher | 0.589 | 0.589
+DPSr3-1301 | FEDO matching | L-SHADE | +0.00043 | 0.641 | 1.000 | FEDO higher | 0.751 | 1.000
+DPSr3-1301 | FEDO matching | jSO | +0.00085 | 0.556 | 1.000 | FEDO higher | 0.246 | 0.737
+DPSr3-1301 | FEDO matching | CMA-ES | +0.00031 | 0.968 | 1.000 | FEDO higher | 0.728 | 1.000
+DPSr3-1302 | premium rule | L-SHADE | +0.00202 | 0.015 | 0.029 | FEDO higher | 0.007 | 0.015
+DPSr3-1302 | premium rule | jSO | +0.00290 | 0.001 | 0.004 | FEDO higher | 0.001 | 0.004
+DPSr3-1302 | premium rule | CMA-ES | +0.00056 | 0.465 | 0.465 | FEDO higher | 0.387 | 0.387
+DPSr3-1302 | local search | L-SHADE | +0.00091 | 3.4e-04 | 6.9e-04 | FEDO higher | 6.2e-04 | 0.001
+DPSr3-1302 | local search | jSO | +0.00167 | 3.2e-06 | 9.7e-06 | FEDO higher | 9.1e-08 | 2.7e-07
+DPSr3-1302 | local search | CMA-ES | -0.00043 | 0.700 | 0.700 | FEDO higher | 0.923 | 0.923
+DPSr3-1302 | FEDO matching | L-SHADE | +0.00197 | 2.3e-04 | 6.9e-04 | FEDO higher | 6.2e-04 | 0.001
+DPSr3-1302 | FEDO matching | jSO | +0.00239 | 3.4e-04 | 6.9e-04 | FEDO higher | 1.4e-04 | 4.2e-04
+DPSr3-1302 | FEDO matching | CMA-ES | -0.00019 | 0.855 | 0.855 | FEDO lower | 0.959 | 0.959
+DPSr3-1303 | premium rule | L-SHADE | -0.00017 | 0.935 | 0.935 | FEDO higher | 0.796 | 0.796
+DPSr3-1303 | premium rule | jSO | +0.00098 | 0.135 | 0.404 | FEDO higher | 0.112 | 0.336
+DPSr3-1303 | premium rule | CMA-ES | +0.00047 | 0.440 | 0.880 | FEDO higher | 0.326 | 0.651
+DPSr3-1303 | local search | L-SHADE | +0.00077 | 0.009 | 0.017 | FEDO higher | 0.014 | 0.028
+DPSr3-1303 | local search | jSO | +0.00218 | 1.3e-07 | 3.9e-07 | FEDO higher | 1.3e-08 | 3.9e-08
+DPSr3-1303 | local search | CMA-ES | +0.00025 | 0.339 | 0.339 | FEDO higher | 0.206 | 0.206
+DPSr3-1303 | FEDO matching | L-SHADE | +0.00146 | 0.016 | 0.033 | FEDO higher | 0.030 | 0.061
+DPSr3-1303 | FEDO matching | jSO | +0.00299 | 1.6e-05 | 4.8e-05 | FEDO higher | 1.2e-06 | 3.6e-06
+DPSr3-1303 | FEDO matching | CMA-ES | +0.00014 | 0.984 | 0.984 | FEDO lower | 0.888 | 0.888
+DPSr3-1304 | premium rule | L-SHADE | -0.00073 | 0.382 | 1.000 | FEDO lower | 0.620 | 1.000
+DPSr3-1304 | premium rule | jSO | -0.00004 | 0.887 | 1.000 | FEDO lower | 0.807 | 1.000
+DPSr3-1304 | premium rule | CMA-ES | -0.00065 | 0.339 | 1.000 | FEDO lower | 0.304 | 0.913
+DPSr3-1304 | local search | L-SHADE | +0.00164 | 9.9e-05 | 2.0e-04 | FEDO higher | 4.6e-05 | 9.3e-05
+DPSr3-1304 | local search | jSO | +0.00175 | 5.6e-05 | 1.7e-04 | FEDO higher | 2.0e-05 | 6.0e-05
+DPSr3-1304 | local search | CMA-ES | +0.00069 | 0.040 | 0.040 | FEDO higher | 0.054 | 0.054
+DPSr3-1304 | FEDO matching | L-SHADE | +0.00063 | 0.761 | 1.000 | FEDO higher | 0.311 | 0.622
+DPSr3-1304 | FEDO matching | jSO | +0.00212 | 0.045 | 0.135 | FEDO higher | 0.016 | 0.047
+DPSr3-1304 | FEDO matching | CMA-ES | -0.00005 | 0.903 | 1.000 | FEDO lower | 0.982 | 0.982
+DPSr3-1305 | premium rule | L-SHADE | +0.00107 | 2.1e-04 | 4.2e-04 | FEDO higher | 9.2e-05 | 1.8e-04
+DPSr3-1305 | premium rule | jSO | +0.00158 | 3.5e-05 | 1.0e-04 | FEDO higher | 9.5e-06 | 2.9e-05
+DPSr3-1305 | premium rule | CMA-ES | -0.00009 | 0.349 | 0.349 | FEDO lower | 0.483 | 0.483
+DPSr3-1305 | local search | L-SHADE | +0.00134 | 4.4e-06 | 8.8e-06 | FEDO higher | 8.2e-07 | 1.7e-06
+DPSr3-1305 | local search | jSO | +0.00172 | 1.6e-07 | 4.9e-07 | FEDO higher | 5.6e-07 | 1.7e-06
+DPSr3-1305 | local search | CMA-ES | +0.00034 | 0.146 | 0.146 | FEDO higher | 0.130 | 0.130
+DPSr3-1305 | FEDO matching | L-SHADE | +0.00143 | 0.009 | 0.026 | FEDO higher | 0.002 | 0.005
+DPSr3-1305 | FEDO matching | jSO | +0.00135 | 0.012 | 0.026 | FEDO higher | 0.005 | 0.010
+DPSr3-1305 | FEDO matching | CMA-ES | +0.00016 | 0.761 | 0.761 | FEDO higher | 0.473 | 0.473
+
+## Counts of cohorts with a significant FEDO advantage (pHolm < 0.05 and FEDO higher)
+premium rule vs L-SHADE: SR 4 (FEDO significantly lower: 0); RS 4; SR cohorts ['DPS-3', 'DPSr3-1301', 'DPSr3-1302', 'DPSr3-1305']
+premium rule vs jSO: SR 4 (FEDO significantly lower: 0); RS 4; SR cohorts ['DPS-3', 'DPSr3-1301', 'DPSr3-1302', 'DPSr3-1305']
+premium rule vs CMA-ES: SR 1 (FEDO significantly lower: 0); RS 1; SR cohorts ['DPSr3-1301']
+local search vs L-SHADE: SR 6 (FEDO significantly lower: 0); RS 6; SR cohorts ['DPS-3', 'DPSr3-1301', 'DPSr3-1302', 'DPSr3-1303', 'DPSr3-1304', 'DPSr3-1305']
+local search vs jSO: SR 6 (FEDO significantly lower: 0); RS 6; SR cohorts ['DPS-3', 'DPSr3-1301', 'DPSr3-1302', 'DPSr3-1303', 'DPSr3-1304', 'DPSr3-1305']
+local search vs CMA-ES: SR 1 (FEDO significantly lower: 0); RS 0; SR cohorts ['DPSr3-1304']
+FEDO matching vs L-SHADE: SR 4 (FEDO significantly lower: 0); RS 3; SR cohorts ['DPS-3', 'DPSr3-1302', 'DPSr3-1303', 'DPSr3-1305']
+FEDO matching vs jSO: SR 4 (FEDO significantly lower: 0); RS 5; SR cohorts ['DPS-3', 'DPSr3-1302', 'DPSr3-1303', 'DPSr3-1305']
+FEDO matching vs CMA-ES: SR 0 (FEDO significantly lower: 0); RS 0; SR cohorts []
+
+premium rule vs L-SHADE: SR pHolm range 0.0004183 to 1
+premium rule vs jSO: SR pHolm range 3.912e-08 to 1
+premium rule vs CMA-ES: SR pHolm range 0.03272 to 1
+local search vs L-SHADE: SR pHolm range 8.844e-06 to 0.01741
+local search vs jSO: SR pHolm range 2.403e-07 to 0.0001678
+local search vs CMA-ES: SR pHolm range 0.04049 to 0.8236
+FEDO matching vs L-SHADE: SR pHolm range 0.0002373 to 1
+FEDO matching vs jSO: SR pHolm range 4.793e-05 to 1
+FEDO matching vs CMA-ES: SR pHolm range 0.2894 to 1
+
+## Spread of the four optimiser means and margin over the uniform curriculum
+premium rule DPS-3: means FEDO 1.188033, L-SHADE 1.186064, jSO 1.185411, CMA-ES 1.187986; spread 0.002622; uniform 1.126717; margin 0.058694; lowest jso
+premium rule DPSr3-1301: means FEDO 1.187465, L-SHADE 1.184951, jSO 1.183762, CMA-ES 1.186350; spread 0.003704; uniform 1.106841; margin 0.076920; lowest jso
+premium rule DPSr3-1302: means FEDO 1.164654, L-SHADE 1.162637, jSO 1.161753, CMA-ES 1.164095; spread 0.002901; uniform 1.087579; margin 0.074173; lowest jso
+premium rule DPSr3-1303: means FEDO 1.164840, L-SHADE 1.165011, jSO 1.163856, CMA-ES 1.164375; spread 0.001155; uniform 1.109908; margin 0.053948; lowest jso
+premium rule DPSr3-1304: means FEDO 1.177076, L-SHADE 1.177809, jSO 1.177116, CMA-ES 1.177725; spread 0.000733; uniform 1.126844; margin 0.050232; lowest fedo_final
+premium rule DPSr3-1305: means FEDO 1.187074, L-SHADE 1.186004, jSO 1.185497, CMA-ES 1.187169; spread 0.001672; uniform 1.118214; margin 0.067284; lowest jso
+premium rule: max spread 0.003704 (DPSr3-1301); min margin 0.050232 (DPSr3-1304)
+
+local search DPS-3: means FEDO 1.205769, L-SHADE 1.204725, jSO 1.203961, CMA-ES 1.205848; spread 0.001887; uniform 1.142335; margin 0.061626; lowest jso
+local search DPSr3-1301: means FEDO 1.211522, L-SHADE 1.210616, jSO 1.209960, CMA-ES 1.211456; spread 0.001562; uniform 1.141759; margin 0.068201; lowest jso
+local search DPSr3-1302: means FEDO 1.185674, L-SHADE 1.184766, jSO 1.184007, CMA-ES 1.186105; spread 0.002098; uniform 1.111686; margin 0.072321; lowest jso
+local search DPSr3-1303: means FEDO 1.189937, L-SHADE 1.189169, jSO 1.187756, CMA-ES 1.189687; spread 0.002181; uniform 1.132306; margin 0.055450; lowest jso
+local search DPSr3-1304: means FEDO 1.217443, L-SHADE 1.215803, jSO 1.215695, CMA-ES 1.216754; spread 0.001748; uniform 1.151982; margin 0.063713; lowest jso
+local search DPSr3-1305: means FEDO 1.194266, L-SHADE 1.192930, jSO 1.192542, CMA-ES 1.193923; spread 0.001723; uniform 1.125974; margin 0.066568; lowest jso
+local search: max spread 0.002181 (DPSr3-1303); min margin 0.055450 (DPSr3-1303)
+
+FEDO matching DPS-3: means FEDO 1.193584, L-SHADE 1.191123, jSO 1.191413, CMA-ES 1.193144; spread 0.002462; uniform 1.123572; margin 0.067550; lowest lshade
+FEDO matching DPSr3-1301: means FEDO 1.196181, L-SHADE 1.195746, jSO 1.195326, CMA-ES 1.195876; spread 0.000855; uniform 1.128393; margin 0.066933; lowest jso
+FEDO matching DPSr3-1302: means FEDO 1.154214, L-SHADE 1.152246, jSO 1.151823, CMA-ES 1.154402; spread 0.002579; uniform 1.071156; margin 0.080667; lowest jso
+FEDO matching DPSr3-1303: means FEDO 1.150062, L-SHADE 1.148598, jSO 1.147075, CMA-ES 1.149925; spread 0.002988; uniform 1.085385; margin 0.061690; lowest jso
+FEDO matching DPSr3-1304: means FEDO 1.203831, L-SHADE 1.203203, jSO 1.201709, CMA-ES 1.203883; spread 0.002173; uniform 1.133428; margin 0.068282; lowest jso
+FEDO matching DPSr3-1305: means FEDO 1.181071, L-SHADE 1.179645, jSO 1.179724, CMA-ES 1.180912; spread 0.001425; uniform 1.113324; margin 0.066321; lowest lshade
+FEDO matching: max spread 0.002988 (DPSr3-1303); min margin 0.061690 (DPSr3-1303)
+

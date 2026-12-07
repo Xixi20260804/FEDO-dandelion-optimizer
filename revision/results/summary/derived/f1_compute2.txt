@@ -1,0 +1,24 @@
+random DPS: best practitioner rule above FEDO mean on 0/20; above every optimiser mean on 0; below every optimiser mean on 16
+   above FEDO: 
+   above all : 
+   not below all: DPSr1-1103, DPSr4-1401, DPSr4-1403, DPSr4-1404
+   menu MILP feasible 20, max seconds 210.8; optimal 20
+   full MILP optimal on 6: ['DPSr1-1101', 'DPSr1-1102', 'DPSr1-1103', 'DPSr1-1104', 'DPSr1-1105', 'DPSr2-1205']
+   menu build seconds max 0.228
+random VGPM: hardship premium (unrestricted) above FEDO mean on 14/20; above every optimiser mean on 13; below every optimiser mean on 0
+   above FEDO: VGPMr1-2101, VGPMr1-2102, VGPMr1-2103, VGPMr1-2104, VGPMr2-2203, VGPMr3-2301, VGPMr3-2302, VGPMr3-2303, VGPMr3-2304, VGPMr3-2305, VGPMr4-2401, VGPMr4-2402, VGPMr4-2403, VGPMr4-2405
+   above all : VGPMr1-2101, VGPMr1-2102, VGPMr1-2104, VGPMr2-2203, VGPMr3-2301, VGPMr3-2302, VGPMr3-2303, VGPMr3-2304, VGPMr3-2305, VGPMr4-2401, VGPMr4-2402, VGPMr4-2403, VGPMr4-2405
+   not below all: VGPMr1-2101, VGPMr1-2102, VGPMr1-2103, VGPMr1-2104, VGPMr1-2105, VGPMr2-2201, VGPMr2-2202, VGPMr2-2203, VGPMr2-2204, VGPMr2-2205, VGPMr3-2301, VGPMr3-2302, VGPMr3-2303, VGPMr3-2304, VGPMr3-2305, VGPMr4-2401, VGPMr4-2402, VGPMr4-2403, VGPMr4-2404, VGPMr4-2405
+   local search above every optimiser on 20; MILP optimal on 5: ['VGPMr1-2101', 'VGPMr1-2102', 'VGPMr1-2103', 'VGPMr1-2104', 'VGPMr1-2105']
+   local search seconds max 56.0
+weights DPS: best practitioner rule above FEDO mean on 6/24; above every optimiser mean on 6; below every optimiser mean on 15
+   above FEDO: DPSr3-1302_lv0.6_lg0.25, DPSr3-1302_lv0.6_lg0.5, DPSr3-1302_lv0.6_lg1, DPSr3-1303_lv0.6_lg0.25, DPSr3-1303_lv0.6_lg0.5, DPSr3-1303_lv0.6_lg1
+   above all : DPSr3-1302_lv0.6_lg0.25, DPSr3-1302_lv0.6_lg0.5, DPSr3-1302_lv0.6_lg1, DPSr3-1303_lv0.6_lg0.25, DPSr3-1303_lv0.6_lg0.5, DPSr3-1303_lv0.6_lg1
+   not below all: DPSr3-1301_lv0.6_lg0.25, DPSr3-1301_lv0.6_lg0.5, DPSr3-1301_lv0.6_lg1, DPSr3-1302_lv0.6_lg0.25, DPSr3-1302_lv0.6_lg0.5, DPSr3-1302_lv0.6_lg1, DPSr3-1303_lv0.6_lg0.25, DPSr3-1303_lv0.6_lg0.5, DPSr3-1303_lv0.6_lg1
+   menu MILP feasible 15, max seconds 297.9; optimal 15
+weights VGPM: hardship premium (unrestricted) above FEDO mean on 15/18; above every optimiser mean on 15; below every optimiser mean on 0
+   above FEDO: VGPMr3-2301_w_v0.25, VGPMr3-2301_w_v1, VGPMr3-2301_w_u1, VGPMr3-2301_w_e0.25, VGPMr3-2301_w_e1, VGPMr3-2302_w_v0.25, VGPMr3-2302_w_v1, VGPMr3-2302_w_u1, VGPMr3-2302_w_e0.25, VGPMr3-2303_w_v0.25, VGPMr3-2303_w_v1, VGPMr3-2303_w_u0.25, VGPMr3-2303_w_u1, VGPMr3-2303_w_e0.25, VGPMr3-2303_w_e1
+   above all : VGPMr3-2301_w_v0.25, VGPMr3-2301_w_v1, VGPMr3-2301_w_u1, VGPMr3-2301_w_e0.25, VGPMr3-2301_w_e1, VGPMr3-2302_w_v0.25, VGPMr3-2302_w_v1, VGPMr3-2302_w_u1, VGPMr3-2302_w_e0.25, VGPMr3-2303_w_v0.25, VGPMr3-2303_w_v1, VGPMr3-2303_w_u0.25, VGPMr3-2303_w_u1, VGPMr3-2303_w_e0.25, VGPMr3-2303_w_e1
+   not below all: VGPMr3-2301_w_v0.25, VGPMr3-2301_w_v1, VGPMr3-2301_w_u0.25, VGPMr3-2301_w_u1, VGPMr3-2301_w_e0.25, VGPMr3-2301_w_e1, VGPMr3-2302_w_v0.25, VGPMr3-2302_w_v1, VGPMr3-2302_w_u0.25, VGPMr3-2302_w_u1, VGPMr3-2302_w_e0.25, VGPMr3-2302_w_e1, VGPMr3-2303_w_v0.25, VGPMr3-2303_w_v1, VGPMr3-2303_w_u0.25, VGPMr3-2303_w_u1, VGPMr3-2303_w_e0.25, VGPMr3-2303_w_e1
+   local search above every optimiser on 18; MILP optimal on 0: []
+   local search seconds max 8.3

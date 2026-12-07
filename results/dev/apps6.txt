@@ -1,0 +1,4 @@
+                                             fedo_final DPS-dev: 0.9143+-0.0024 VGPM-dev: 1.0864+-0.0045
+                              fedo_final:elite_hub=True DPS-dev: 0.9097+-0.0009 VGPM-dev: 1.0753+-0.0067
+                    fedo_final:elite_hub=True:ties=True DPS-dev: 0.9127+-0.0025 VGPM-dev: 1.0793+-0.0052
+                                                   sboa DPS-dev: 0.9116+-0.0019 VGPM-dev: 1.0805+-0.0040

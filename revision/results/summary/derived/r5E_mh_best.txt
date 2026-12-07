@@ -1,0 +1,20 @@
+cold M+H DPS-1: n=30 mean=0.978809 sd=0.001795 best=0.981857 seeds_match_fedo=True fedo_minus_mh=-0.000631
+cold M+H DPS-2: n=30 mean=0.936255 sd=0.001458 best=0.938594 seeds_match_fedo=True fedo_minus_mh=+0.002055
+cold M+H DPS-3: n=30 mean=0.940368 sd=0.001360 best=0.942951 seeds_match_fedo=True fedo_minus_mh=+0.000911
+cold M+H DPS-4: n=30 mean=0.963036 sd=0.001632 best=0.966141 seeds_match_fedo=True fedo_minus_mh=+0.001395
+cold M+H VGPM-1: n=30 mean=1.066532 sd=0.003420 best=1.071534 seeds_match_fedo=True fedo_minus_mh=-0.001583
+cold M+H VGPM-2: n=30 mean=1.088803 sd=0.003460 best=1.096720 seeds_match_fedo=True fedo_minus_mh=-0.000022
+cold M+H VGPM-3: n=30 mean=1.066725 sd=0.001691 best=1.070815 seeds_match_fedo=True fedo_minus_mh=+0.000892
+cold M+H VGPM-4: n=30 mean=1.091024 sd=0.001159 best=1.092967 seeds_match_fedo=True fedo_minus_mh=+0.000339
+warm M+H VGPM-1: n=30 mean=1.065352 sd=0.003698 best=1.072021
+warm FEDO+elite VGPM-1: n=30 mean=1.071994 sd=0.002091 best=1.074154
+cold FEDO+elite VGPM-1: n=30 mean=1.062589 sd=0.006344 best=1.071568
+warm M+H VGPM-2: n=30 mean=1.094599 sd=0.001817 best=1.098759
+warm FEDO+elite VGPM-2: n=30 mean=1.104429 sd=0.001093 best=1.106101
+cold FEDO+elite VGPM-2: n=30 mean=1.084476 sd=0.004844 best=1.091506
+warm M+H VGPM-3: n=30 mean=1.095215 sd=0.001314 best=1.099457
+warm FEDO+elite VGPM-3: n=30 mean=1.111111 sd=0.001872 best=1.113326
+cold FEDO+elite VGPM-3: n=30 mean=1.063205 sd=0.002376 best=1.066992
+warm M+H VGPM-4: n=30 mean=1.101629 sd=0.000000 best=1.101629
+warm FEDO+elite VGPM-4: n=30 mean=1.105657 sd=0.001535 best=1.110017
+cold FEDO+elite VGPM-4: n=30 mean=1.087901 sd=0.001894 best=1.091999

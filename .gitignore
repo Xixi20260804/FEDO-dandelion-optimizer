@@ -1,0 +1,38 @@
+# Python and numba caches
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+.pytest_cache/
+
+# Generated figures (code/figs/*.py write to figures/, revision/figures/make_fig6.py writes beside itself)
+/figures/*
+!/figures/.gitkeep
+/revision/figures/*.png
+/revision/figures/*.svg
+/revision/figures/*.pdf
+/revision/figures/tmp/
+
+# Official CEC material: downloaded, patched and built by tools/fetch_cec20*_official.py, not redistributed
+/third_party/*
+!/third_party/README.md
+/code/tests/data/cec2017_official/cec17_test_func.cpp
+/code/tests/data/cec2017_official/main.cpp
+/code/tests/data/cec2017_official/readme_C_version.txt
+/code/tests/cec17_official_build/cec17_test_func_patched.cpp
+/code/tests/cec17_official_build/input_data/
+/code/tests/cec17_official_build/*.dll
+/code/tests/cec17_official_build/*.pdb
+/code/tests/cec17_official_build/*.lib
+/code/tests/cec17_official_build/*.exp
+/revision/code/cec14_official_build/cec14_test_func_patched.cpp
+/revision/code/cec14_official_build/input_data/
+/revision/code/cec14_official_build/*.dll
+/revision/code/cec14_official_build/*.pdb
+/revision/code/cec14_official_build/*.lib
+/revision/code/cec14_official_build/*.exp
+
+# Figure-QA helpers placed locally (see tools/figure_qa/README.md); remove these two lines if the helpers
+# are added to the repository
+/tools/figure_qa/*
+!/tools/figure_qa/README.md

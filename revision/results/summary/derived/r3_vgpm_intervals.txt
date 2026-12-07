@@ -1,0 +1,4 @@
+VGPM-1: phi_max 6.00; initial intervals 50; stored n_milp 64, seconds 48.0, ub 1.0749166257252374, all_optimal True
+VGPM-2: phi_max 60.00; initial intervals 50; stored n_milp 50, seconds 1586.7, ub inf, all_optimal False
+VGPM-3: phi_max 120.00; initial intervals 50; stored n_milp 45, seconds 1800.2, ub inf, all_optimal False
+VGPM-4: phi_max 66.67; initial intervals 50; stored n_milp 14, seconds 1873.1, ub inf, all_optimal False

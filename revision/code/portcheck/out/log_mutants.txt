@@ -1,0 +1,7 @@
+﻿DO       -> identical=True first_diff_FE=None max|dpos|=0 max|dfit|=0 max|dbest|=0
+RBMO     -> identical=True first_diff_FE=None max|dpos|=0 max|dfit|=0 max|dbest|=0
+CPO      -> identical=True first_diff_FE=None max|dpos|=0 max|dfit|=0 max|dbest|=0
+DO-M1    -> identical=False first_diff_FE=30 max|dpos|=185 max|dfit|=412 max|dbest|=71.5
+RBMO-M1  -> identical=False first_diff_FE=60 max|dpos|=200 max|dfit|=924 max|dbest|=46.6
+CPO-M1   -> FEED MISMATCH: [CPO sweep 27 i=1 t=755] MATLAB call randi() with hi=28 but mapped value has hi=29 (#399 idx[0,0]+1)
+CPO-M2   -> identical=False first_diff_FE=32 max|dpos|=192 max|dfit|=332 max|dbest|=20.3

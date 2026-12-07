@@ -1,0 +1,16 @@
+﻿sens: 1440 runs to do
+100/1440 runs, 0.6 min, eta 8.4 min
+200/1440 runs, 0.9 min, eta 5.8 min
+300/1440 runs, 1.1 min, eta 4.2 min
+400/1440 runs, 1.2 min, eta 3.2 min
+500/1440 runs, 1.5 min, eta 2.8 min
+600/1440 runs, 1.8 min, eta 2.5 min
+700/1440 runs, 2.1 min, eta 2.2 min
+800/1440 runs, 2.5 min, eta 2.0 min
+900/1440 runs, 2.7 min, eta 1.6 min
+1000/1440 runs, 2.9 min, eta 1.3 min
+1100/1440 runs, 3.1 min, eta 1.0 min
+1200/1440 runs, 3.3 min, eta 0.7 min
+1300/1440 runs, 3.5 min, eta 0.4 min
+1400/1440 runs, 3.7 min, eta 0.1 min
+sens: finished in 3.8 min

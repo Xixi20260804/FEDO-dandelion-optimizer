@@ -1,0 +1,652 @@
+{
+ "r5_rerun": {
+  "sources": [
+   "rev1/results/summary/report_rev_r5_stored.md",
+   "rev1/results/summary/facts_rev_r5_stored.json",
+   "rev1/draft/tmp/r6_report_rev_r5_stored.md_before",
+   "rev1/draft/tmp/r6_facts_rev_r5_stored.json_before",
+   "rev1/draft/tmp/F5_boot6.md",
+   "rev1/draft/tmp/F5_boot6.json",
+   "rev1/code/analyse_r5.py"
+  ],
+  "analyse_r5_sha256": "fb84ed52018983b3ef82ac4c9807f09a80587f364a4ee0aee91f14779610913b",
+  "analyse_r5_unchanged": true,
+  "optimisers": [
+   "FEDO",
+   "L-SHADE",
+   "jSO",
+   "CMA-ES",
+   "SBOA",
+   "CPO"
+  ],
+  "extra_records": true,
+  "md_sections_changed": [
+   "h."
+  ],
+  "json_keys_changed": [
+   "link_boot"
+  ],
+  "old_counts": {
+   "J_ls": {
+    "observed": 4,
+    "expected": 3.0294,
+    "interval": [
+     1.0,
+     5.0
+    ],
+    "p_at_least_observed": 0.3311,
+    "dist": {
+     "0": 0.007,
+     "1": 0.0593,
+     "2": 0.2259,
+     "3": 0.3767,
+     "4": 0.2715,
+     "5": 0.0554,
+     "6": 0.0042
+    }
+   },
+   "J_hp": {
+    "observed": 5,
+    "expected": 3.5417,
+    "interval": [
+     1.0,
+     6.0
+    ],
+    "p_at_least_observed": 0.191,
+    "dist": {
+     "0": 0.0005,
+     "1": 0.0272,
+     "2": 0.1391,
+     "3": 0.3169,
+     "4": 0.3253,
+     "5": 0.1616,
+     "6": 0.0294
+    }
+   },
+   "J_fedo": {
+    "observed": 2,
+    "expected": 1.8936,
+    "interval": [
+     1.0,
+     4.0
+    ],
+    "p_at_least_observed": 0.6417,
+    "dist": {
+     "0": 0.0112,
+     "1": 0.3471,
+     "2": 0.4206,
+     "3": 0.1822,
+     "4": 0.0358,
+     "5": 0.0031,
+     "6": 0.0
+    }
+   }
+  },
+  "old_optimisers": [
+   "FEDO",
+   "L-SHADE",
+   "jSO",
+   "CMA-ES"
+  ],
+  "h_md_equals_F5": true,
+  "h_json_equals_F5": true,
+  "counts": {
+   "J_ls": {
+    "observed": 2,
+    "expected": 1.6348,
+    "interval": [
+     0.0,
+     3.0
+    ],
+    "p_at_least_observed": 0.5456,
+    "dist": {
+     "0": 0.095,
+     "1": 0.3594,
+     "2": 0.3853,
+     "3": 0.1385,
+     "4": 0.0198,
+     "5": 0.0019,
+     "6": 0.0001
+    }
+   },
+   "J_hp": {
+    "observed": 3,
+    "expected": 2.285,
+    "interval": [
+     1.0,
+     4.0
+    ],
+    "p_at_least_observed": 0.4061,
+    "dist": {
+     "0": 0.0208,
+     "1": 0.1772,
+     "2": 0.3959,
+     "3": 0.3133,
+     "4": 0.0879,
+     "5": 0.0049,
+     "6": 0.0
+    }
+   },
+   "J_fedo": {
+    "observed": 1,
+    "expected": 1.321,
+    "interval": [
+     0.0,
+     3.0
+    ],
+    "p_at_least_observed": 0.9327,
+    "dist": {
+     "0": 0.0673,
+     "1": 0.5943,
+     "2": 0.2916,
+     "3": 0.0438,
+     "4": 0.0029,
+     "5": 0.0001,
+     "6": 0.0
+    }
+   }
+  }
+ },
+ "mh_rows": {
+  "sources": {
+   "code": "rev1/draft/tmp/stagnation_D.py (functions load, cell30, cellfb, stagnant_share and constants FLOOR = 1e-8, TOL = 1e-4; executed without its read-out code)",
+   "mh_30k": "rev1/results/E1/fedo_rev_rewrite-False_mask-True_htg-True_ids-False/F<f>_D<D>.npz (factorial block E1, 30,000 FEs, runs 1-30)",
+   "mh_full": "rev1/results/E13e/fedo_rev_rewrite-False_mask-True_htg-True_ids-False/F<f>_D<D>.npz (10,000 D FEs, runs 1-30, E5 seeds)",
+   "others": "as in stagnation_D.py: _work/results/cec2017, _work/results/ablation (HTG-only, 30,000 FEs), _work/results/fullbudget (runs 1-10) + rev1/results/E5",
+   "spec": "working text of the Supplementary Materials (rows of Tables S28 and S29)"
+  },
+  "mh_spec": "fedo_rev:rewrite=False:mask=True:htg=True:ids=False",
+  "mh_seeds_match": true,
+  "reproduce_S28": [
+   {
+    "row": "FEDO",
+    "spec": [
+     "0.25 / 0.27",
+     "0.08 / 0.17",
+     "0.06 / 0.17",
+     "0.04 / 0.10"
+    ],
+    "computed": [
+     "0.25 / 0.27",
+     "0.08 / 0.17",
+     "0.06 / 0.17",
+     "0.04 / 0.10"
+    ],
+    "equal": true
+   },
+   {
+    "row": "HTG-only",
+    "spec": [
+     "0.05 / 0.09",
+     "0.01 / 0.02",
+     "0.01 / 0.01",
+     "0.01 / 0.01"
+    ],
+    "computed": [
+     "0.05 / 0.09",
+     "0.01 / 0.02",
+     "0.01 / 0.01",
+     "0.01 / 0.01"
+    ],
+    "equal": true
+   },
+   {
+    "row": "DO",
+    "spec": [
+     "0.03 / 0.03",
+     "0.02 / 0.02",
+     "0.01 / 0.01",
+     "0.01 / 0.01"
+    ],
+    "computed": [
+     "0.03 / 0.03",
+     "0.02 / 0.02",
+     "0.01 / 0.01",
+     "0.01 / 0.01"
+    ],
+    "equal": true
+   },
+   {
+    "row": "mDO",
+    "spec": [
+     "0.02 / 0.02",
+     "0.02 / 0.01",
+     "0.02 / 0.01",
+     "0.02 / 0.01"
+    ],
+    "computed": [
+     "0.02 / 0.02",
+     "0.02 / 0.01",
+     "0.02 / 0.01",
+     "0.02 / 0.01"
+    ],
+    "equal": true
+   },
+   {
+    "row": "RWDO",
+    "spec": [
+     "0.02 / 0.02",
+     "0.01 / 0.01",
+     "0.01 / 0.01",
+     "0.01 / 0.01"
+    ],
+    "computed": [
+     "0.02 / 0.02",
+     "0.01 / 0.01",
+     "0.01 / 0.01",
+     "0.01 / 0.01"
+    ],
+    "equal": true
+   },
+   {
+    "row": "SBOA",
+    "spec": [
+     "0.03 / 0.37",
+     "0.02 / 0.35",
+     "0.02 / 0.35",
+     "0.01 / 0.02"
+    ],
+    "computed": [
+     "0.03 / 0.37",
+     "0.02 / 0.35",
+     "0.02 / 0.35",
+     "0.01 / 0.02"
+    ],
+    "equal": true
+   },
+   {
+    "row": "RBMO",
+    "spec": [
+     "0.28 / 0.34",
+     "0.29 / 0.31",
+     "0.33 / 0.37",
+     "0.37 / 0.44"
+    ],
+    "computed": [
+     "0.28 / 0.34",
+     "0.29 / 0.31",
+     "0.33 / 0.37",
+     "0.37 / 0.44"
+    ],
+    "equal": true
+   },
+   {
+    "row": "CPO",
+    "spec": [
+     "0.02 / 0.60",
+     "0.02 / 0.59",
+     "0.02 / 0.54",
+     "0.02 / 0.23"
+    ],
+    "computed": [
+     "0.02 / 0.60",
+     "0.02 / 0.59",
+     "0.02 / 0.54",
+     "0.02 / 0.23"
+    ],
+    "equal": true
+   },
+   {
+    "row": "L-SHADE",
+    "spec": [
+     "0.01 / 0.22",
+     "0.01 / 0.01",
+     "0.01 / 0.01",
+     "0.01 / 0.01"
+    ],
+    "computed": [
+     "0.01 / 0.22",
+     "0.01 / 0.01",
+     "0.01 / 0.01",
+     "0.01 / 0.01"
+    ],
+    "equal": true
+   },
+   {
+    "row": "jSO",
+    "spec": [
+     "0.03 / 0.26",
+     "0.01 / 0.02",
+     "0.01 / 0.02",
+     "0.01 / 0.02"
+    ],
+    "computed": [
+     "0.03 / 0.26",
+     "0.01 / 0.02",
+     "0.01 / 0.02",
+     "0.01 / 0.02"
+    ],
+    "equal": true
+   },
+   {
+    "row": "CMA-ES",
+    "spec": [
+     "0.62 / 0.65",
+     "0.37 / 0.61",
+     "0.12 / 0.61",
+     "0.04 / 0.53"
+    ],
+    "computed": [
+     "0.62 / 0.65",
+     "0.37 / 0.61",
+     "0.12 / 0.61",
+     "0.04 / 0.53"
+    ],
+    "equal": true
+   }
+  ],
+  "reproduce_S29": [
+   {
+    "row": "FEDO",
+    "spec": "98",
+    "computed": "98",
+    "equal": true
+   },
+   {
+    "row": "DO",
+    "spec": "74",
+    "computed": "74",
+    "equal": true
+   },
+   {
+    "row": "SBOA",
+    "spec": "90",
+    "computed": "90",
+    "equal": true
+   },
+   {
+    "row": "RBMO",
+    "spec": "98",
+    "computed": "98",
+    "equal": true
+   },
+   {
+    "row": "CPO",
+    "spec": "101",
+    "computed": "101",
+    "equal": true
+   },
+   {
+    "row": "L-SHADE",
+    "spec": "97",
+    "computed": "97",
+    "equal": true
+   },
+   {
+    "row": "jSO",
+    "spec": "97",
+    "computed": "97",
+    "equal": true
+   },
+   {
+    "row": "CMA-ES",
+    "spec": "89",
+    "computed": "89",
+    "equal": true
+   },
+   {
+    "row": "HTG-only",
+    "spec": "96",
+    "computed": "96",
+    "equal": true
+   },
+   {
+    "row": "mDO",
+    "spec": "99",
+    "computed": "99",
+    "equal": true
+   },
+   {
+    "row": "RWDO",
+    "spec": "70",
+    "computed": "70",
+    "equal": true
+   }
+  ],
+  "MH_S28_row": [
+   "M+H",
+   "0.03 / 0.05",
+   "0.01 / 0.02",
+   "0.01 / 0.01",
+   "0.01 / 0.01"
+  ],
+  "MH_S29_row": [
+   "M+H",
+   "97"
+  ],
+  "MH_stagnant_median_unrounded": {
+   "10": {
+    "fe30k": 0.030000000000000027,
+    "full": 0.050000000000000044
+   },
+   "30": {
+    "fe30k": 0.010000000000000009,
+    "full": 0.015000000000000013
+   },
+   "50": {
+    "fe30k": 0.010000000000000009,
+    "full": 0.010000000000000009
+   },
+   "100": {
+    "fe30k": 0.010000000000000009,
+    "full": 0.010000000000000009
+   }
+  },
+  "HTG_stagnant_median_unrounded": {
+   "10": {
+    "fe30k": 0.050000000000000044,
+    "full": 0.08999999999999997
+   },
+   "30": {
+    "fe30k": 0.010000000000000009,
+    "full": 0.020000000000000018
+   },
+   "50": {
+    "fe30k": 0.010000000000000009,
+    "full": 0.010000000000000009
+   },
+   "100": {
+    "fe30k": 0.010000000000000009,
+    "full": 0.010000000000000009
+   }
+  },
+  "FEDO_stagnant_median_unrounded": {
+   "10": {
+    "fe30k": 0.25,
+    "full": 0.27
+   },
+   "30": {
+    "fe30k": 0.07999999999999996,
+    "full": 0.17000000000000004
+   },
+   "50": {
+    "fe30k": 0.06000000000000005,
+    "full": 0.17000000000000004
+   },
+   "100": {
+    "fe30k": 0.040000000000000036,
+    "full": 0.09999999999999998
+   }
+  },
+  "MH_budget_gain": 97,
+  "budget_gain_all": {
+   "FEDO": 98,
+   "DO": 74,
+   "SBOA": 90,
+   "RBMO": 98,
+   "CPO": 101,
+   "L-SHADE": 97,
+   "jSO": 97,
+   "CMA-ES": 89,
+   "HTG-only": 96,
+   "mDO": 99,
+   "RWDO": 70,
+   "M+H": 97
+  },
+  "half_way_medians": [
+   "SBOA D=30 10,000 D FEs 0.3550 printed 0.35",
+   "CPO D=100 10,000 D FEs 0.2350 printed 0.23",
+   "M+H D=30 10,000 D FEs 0.0150 printed 0.02"
+  ]
+ },
+ "s7": {
+  "sources": {
+   "spec": "working text of the Supplementary Materials (rows of Table S7)",
+   "cec2017": "_work/results/summary/sensitivity.json (written by _work/code/experiments/analyze.py with _work/code/experiments/stats.friedman; keys <param>/cmp/dims/<D>/p_chi2, Friedman chi-square p without tie correction, df = 3)",
+   "cec2017_text": "_work/results/summary/facts.md (line 'chi2 D30 10.7 (p 0.014), D100 24.7 (p 1.8e-05)')",
+   "cec2014": "rev1/results/summary/facts_rev_e12.json (rev1/code/analyse_rev.py sec_e12 with revstats.friedman, same formula)"
+  },
+  "cells": [
+   {
+    "param": "$p_{\\mathrm{hub}}$",
+    "column": "CEC2014 official, $D=30$",
+    "in_table": "0.356",
+    "exact": 0.3560812081090709,
+    "source": "facts_rev_e12.json e12/sweep/phub/p30",
+    "revstats_fmt": "0.356",
+    "is_lt": false
+   },
+   {
+    "param": "$p_{\\mathrm{hub}}$",
+    "column": "CEC2014 official, $D=100$",
+    "in_table": "0.102",
+    "exact": 0.10227502654693987,
+    "source": "facts_rev_e12.json e12/sweep/phub/p100",
+    "revstats_fmt": "0.102",
+    "is_lt": false
+   },
+   {
+    "param": "$p_{\\mathrm{hub}}$",
+    "column": "CEC2017, $D=30$",
+    "in_table": "0.031",
+    "exact": 0.030987720093301033,
+    "source": "sensitivity.json p_hub/cmp/dims/30/p_chi2",
+    "revstats_fmt": "0.031",
+    "is_lt": false,
+    "chi2_stored": 8.875862068965503,
+    "chi2_from_ranks": 8.875862068965503,
+    "p_from_ranks": 0.030987720093301033,
+    "agree": true,
+    "mean_ranks": [
+     2.59,
+     2.97,
+     2.48,
+     1.97
+    ],
+    "specs": [
+     "fedo_final:p_hub=0.05",
+     "fedo_final",
+     "fedo_final:p_hub=0.2",
+     "fedo_final:p_hub=0.3"
+    ],
+    "p_ff_iman_davenport": 0.028089611982437278
+   },
+   {
+    "param": "$p_{\\mathrm{hub}}$",
+    "column": "CEC2017, $D=100$",
+    "in_table": "0.34",
+    "exact": 0.34334652740141036,
+    "source": "sensitivity.json p_hub/cmp/dims/100/p_chi2",
+    "revstats_fmt": "0.343",
+    "is_lt": false,
+    "chi2_stored": 3.331034482758634,
+    "chi2_from_ranks": 3.331034482758634,
+    "p_from_ranks": 0.34334652740141036,
+    "agree": true,
+    "mean_ranks": [
+     2.86,
+     2.45,
+     2.41,
+     2.28
+    ],
+    "specs": [
+     "fedo_final:p_hub=0.05",
+     "fedo_final",
+     "fedo_final:p_hub=0.2",
+     "fedo_final:p_hub=0.3"
+    ],
+    "p_ff_iman_davenport": 0.34782089278023687
+   },
+   {
+    "param": "$s$",
+    "column": "CEC2014 official, $D=30$",
+    "in_table": "$9.6\\times10^{−4}$",
+    "exact": 0.0009566588996298397,
+    "source": "facts_rev_e12.json e12/sweep/s/p30",
+    "revstats_fmt": "$9.6\\times10^{−4}$",
+    "is_lt": false
+   },
+   {
+    "param": "$s$",
+    "column": "CEC2014 official, $D=100$",
+    "in_table": "$1.9\\times10^{−6}$",
+    "exact": 1.918158316211674e-06,
+    "source": "facts_rev_e12.json e12/sweep/s/p100",
+    "revstats_fmt": "$1.9\\times10^{−6}$",
+    "is_lt": false
+   },
+   {
+    "param": "$s$",
+    "column": "CEC2017, $D=30$",
+    "in_table": "0.014",
+    "exact": 0.013744387361630394,
+    "source": "sensitivity.json share/cmp/dims/30/p_chi2",
+    "revstats_fmt": "0.014",
+    "is_lt": false,
+    "chi2_stored": 10.655172413793103,
+    "chi2_from_ranks": 10.655172413793103,
+    "p_from_ranks": 0.013744387361630394,
+    "agree": true,
+    "mean_ranks": [
+     2.66,
+     1.83,
+     2.72,
+     2.79
+    ],
+    "specs": [
+     "fedo_final:share=0.2",
+     "fedo_final:share=0.5",
+     "fedo_final:share=0.9",
+     "fedo_final"
+    ],
+    "p_ff_iman_davenport": 0.01151839227415842
+   },
+   {
+    "param": "$s$",
+    "column": "CEC2017, $D=100$",
+    "in_table": "<0.001",
+    "exact": 1.798773079672321e-05,
+    "source": "sensitivity.json share/cmp/dims/100/p_chi2",
+    "revstats_fmt": "$1.8\\times10^{−5}$",
+    "is_lt": true,
+    "chi2_stored": 24.68275862068953,
+    "chi2_from_ranks": 24.68275862068953,
+    "p_from_ranks": 1.798773079672321e-05,
+    "agree": true,
+    "mean_ranks": [
+     3.21,
+     1.72,
+     2.14,
+     2.93
+    ],
+    "specs": [
+     "fedo_final:share=0.2",
+     "fedo_final:share=0.5",
+     "fedo_final:share=0.9",
+     "fedo_final"
+    ],
+    "p_ff_iman_davenport": 3.313887643935064e-06
+   }
+  ],
+  "lt_cells": [
+   {
+    "param": "$s$",
+    "column": "CEC2017, $D=100$",
+    "exact": 1.798773079672321e-05,
+    "chi2": 24.68275862068953,
+    "suggested": "$1.8\\times10^{−5}$"
+   }
+  ],
+  "recomputed_from_stored_ranks_agree": true
+ }
+}

@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article given under preferred-citation."
+title: "Code and data for: Diagnosing and Repairing the Flight of the Dandelion Optimizer, with Synthetic Planning Models for Forestry Postgraduates"
+type: software
+authors:
+  - family-names: Pan
+    given-names: Junke
+  - family-names: Ren
+    given-names: Pinhan
+  - family-names: Cai
+    given-names: Xinyu
+version: 1.0.0
+date-released: "2026-12-07"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/Xixi20260804/FEDO-dandelion-optimizer"
+keywords:
+  - Dandelion Optimizer
+  - metaheuristic
+  - CEC2017
+  - CEC2014
+  - development-pathway scheduling
+  - graduate-position matching
+preferred-citation:
+  type: article
+  title: "Diagnosing and Repairing the Flight of the Dandelion Optimizer, with Synthetic Planning Models for Forestry Postgraduates"
+  authors:
+    - family-names: Pan
+      given-names: Junke
+    - family-names: Ren
+      given-names: Pinhan
+    - family-names: Cai
+      given-names: Xinyu
+  journal: Biomimetics
+  year: 2026
+  # doi: 10.3390/[to be added on publication]

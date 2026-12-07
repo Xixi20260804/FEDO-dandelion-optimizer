@@ -1,0 +1,24 @@
+# Python 3.13 (all reported runs: CPython 3.13 on Windows 10 x64; this list was taken from the
+# environment of the revision runs, CPython 3.13.16). Install with:  pip install -r requirements.txt
+numpy==2.5.4
+scipy==1.18.1          # statistics, linear_sum_assignment, milp (HiGHS)
+numba==0.68.0          # compiled decoders of the application models (code/fedo/problems/_kernels.py)
+llvmlite==0.50.0       # numba dependency
+cma==4.5.0             # CMA-ES baseline (pycma)
+opfunu==1.0.1          # CEC2017 data files read at run time; CEC2014 development suite; checks
+setuptools==80.10.2    # opfunu 1.0.1 imports pkg_resources, which setuptools 81 and later no longer provide
+requests==2.34.2       # opfunu dependency
+certifi==2026.7.22
+charset-normalizer==3.5.2
+idna==3.20
+urllib3==2.8.0
+matplotlib==3.11.2     # figures
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.66.1
+kiwisolver==1.5.1
+packaging==26.3
+pillow==12.3.0
+pyparsing==3.3.3
+python-dateutil==2.9.0.post0
+six==1.17.0

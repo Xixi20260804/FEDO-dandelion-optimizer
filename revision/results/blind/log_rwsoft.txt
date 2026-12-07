@@ -1,0 +1,3 @@
+﻿rwsoft: 120 runs to do
+100/120 runs, 0.3 min, eta 0.1 min
+rwsoft: finished in 0.3 min

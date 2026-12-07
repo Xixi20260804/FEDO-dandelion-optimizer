@@ -1,0 +1,78 @@
+records: 3288 (cec 2784, apps 504)
+
+## CEC2017 (seconds per run, mean over 29 functions x 3 runs = 87 runs per D)
+FEDO      D30 0.4904 (0.49)  D100 0.8091 (0.81)  final errors equal to campaign: exactly 174/174, within 1e-9 174/174; differing D []
+DO        D30 0.3973 (0.40)  D100 0.7250 (0.72)  final errors equal to campaign: exactly 174/174, within 1e-9 174/174; differing D []
+GWO       D30 0.2698 (0.27)  D100 0.4513 (0.45)  final errors equal to campaign: exactly 174/174, within 1e-9 174/174; differing D []
+WOA       D30 0.3353 (0.34)  D100 0.4679 (0.47)  final errors equal to campaign: exactly 174/174, within 1e-9 174/174; differing D []
+HHO       D30 2.1591 (2.16)  D100 2.2589 (2.26)  final errors equal to campaign: exactly 174/174, within 1e-9 174/174; differing D []
+COA       D30 0.6203 (0.62)  D100 0.7442 (0.74)  final errors equal to campaign: exactly 174/174, within 1e-9 174/174; differing D []
+SBOA      D30 0.9548 (0.95)  D100 1.0960 (1.10)  final errors equal to campaign: exactly 174/174, within 1e-9 174/174; differing D []
+BKA       D30 4.3784 (4.38)  D100 4.4370 (4.44)  final errors equal to campaign: exactly 174/174, within 1e-9 174/174; differing D []
+RBMO      D30 0.6545 (0.65)  D100 0.7771 (0.78)  final errors equal to campaign: exactly 174/174, within 1e-9 174/174; differing D []
+CPO       D30 5.1013 (5.10)  D100 5.0858 (5.09)  final errors equal to campaign: exactly 174/174, within 1e-9 174/174; differing D []
+mDO       D30 0.3178 (0.32)  D100 0.5072 (0.51)  final errors equal to campaign: exactly 174/174, within 1e-9 174/174; differing D []
+RWDO      D30 0.4142 (0.41)  D100 0.7371 (0.74)  final errors equal to campaign: exactly 174/174, within 1e-9 174/174; differing D []
+L-SHADE   D30 0.1801 (0.18)  D100 0.3609 (0.36)  final errors equal to campaign: exactly 93/174, within 1e-9 172/174; differing D [100]
+jSO       D30 0.1972 (0.20)  D100 0.2969 (0.30)  final errors equal to campaign: exactly 93/174, within 1e-9 174/174; differing D [100]
+CMA-ES    D30 4.1477 (4.15)  D100 4.9435 (4.94)  final errors equal to campaign: exactly 90/174, within 1e-9 124/174; differing D [100]
+HTG-only  D30 0.4587 (0.46)  D100 0.7923 (0.79)  final errors equal to campaign: exactly 174/174, within 1e-9 174/174; differing D []
+
+FEDO/DO ratio: D30 1.234, D100 1.116; difference D30 0.0931 s, D100 0.0842 s
+HTG-only/DO: D30 1.155, D100 1.093; FEDO - HTG-only D30 0.0317, D100 0.0168
+order at D=30 (slowest first): CPO 5.10, BKA 4.38, CMA-ES 4.15, HHO 2.16, SBOA 0.95, RBMO 0.65, COA 0.62, FEDO 0.49, HTG-only 0.46, RWDO 0.41, DO 0.40, WOA 0.34, mDO 0.32, GWO 0.27, jSO 0.20, L-SHADE 0.18
+order at D=100 (slowest first): CPO 5.09, CMA-ES 4.94, BKA 4.44, HHO 2.26, SBOA 1.10, FEDO 0.81, HTG-only 0.79, RBMO 0.78, COA 0.74, RWDO 0.74, DO 0.72, mDO 0.51, WOA 0.47, GWO 0.45, L-SHADE 0.36, jSO 0.30
+Table 6 set, D=30: fastest GWO, slowest CPO
+Table 9 set, D=30: fastest L-SHADE, slowest CMA-ES
+Table 6 set, D=100: fastest GWO, slowest CPO
+Table 9 set, D=100: fastest jSO, slowest CMA-ES
+slowest four at D30 range: 2.16 to 5.10; at D100 2.26 to 5.09
+all other algorithms at most: D30 0.95 (SBOA), D100 1.10 (SBOA)
+L-SHADE and jSO at most: 0.36
+
+## Applications (seconds per run, mean of 3 runs per cell); final J compared with the campaign
+FEDO      0.72 0.93 1.37 2.02 0.47 0.63 0.97 1.42 0.44 0.65 0.96 1.38
+DO        0.68 0.89 1.43 1.92 0.40 0.57 1.00 1.46 0.40 0.55 0.90 1.41
+GWO       0.57 0.76 1.16 1.52 0.29 0.37 0.62 0.95 0.29 0.39 0.58 0.97
+WOA       0.65 0.85 1.18 1.53 0.34 0.46 0.64 0.85 0.34 0.44 0.61 0.86
+HHO       4.38 4.58 5.16 5.57 2.08 2.25 2.52 2.83 2.10 2.26 2.42 3.05
+COA       2.40 2.66 3.05 3.59 1.31 1.30 1.59 1.85 1.39 1.42 1.60 1.99
+SBOA      2.16 2.33 2.67 3.37 0.93 0.99 1.33 1.60 0.89 1.02 1.26 1.60
+BKA       9.01 9.69 10.03 11.20 4.16 4.37 4.54 5.06 4.13 4.22 4.67 5.62
+RBMO      0.93 1.11 1.56 1.93 0.65 0.73 0.97 1.29 0.63 0.74 0.96 1.19
+CPO       10.13 10.66 10.83 11.65 5.10 5.39 5.41 6.45 5.00 5.02 5.34 6.40
+L-SHADE   0.43 0.59 1.49 2.91 0.18 0.25 0.63 1.38 0.20 0.26 0.67 1.34
+jSO       0.44 0.55 1.41 2.40 0.20 0.26 0.52 1.20 0.21 0.28 0.52 1.24
+CMA-ES    4.73 4.98 6.21 6.71 4.32 4.77 5.52 7.75 4.13 4.77 5.54 7.86
+HTG-only  0.75 0.98 1.54 2.03 0.49 0.67 1.00 1.52 0.49 0.62 1.00 1.52
+application final J equal to the campaign (exact): 504/504
+DPS-1: slowest CPO 10.13, BKA 9.01; FEDO 0.72, DO 0.68; fastest L-SHADE 0.43
+DPS-2: slowest CPO 10.66, BKA 9.69; FEDO 0.93, DO 0.89; fastest jSO 0.55
+DPS-3: slowest CPO 10.83, BKA 10.03; FEDO 1.37, DO 1.43; fastest GWO 1.16
+DPS-4: slowest CPO 11.65, BKA 11.20; FEDO 2.02, DO 1.92; fastest GWO 1.52
+VGPM-1: slowest CPO 5.10, CMA-ES 4.32; FEDO 0.47, DO 0.40; fastest L-SHADE 0.18
+VGPM-2: slowest CPO 5.39, CMA-ES 4.77; FEDO 0.63, DO 0.57; fastest L-SHADE 0.25
+VGPM-3: slowest CMA-ES 5.52, CPO 5.41; FEDO 0.97, DO 1.00; fastest jSO 0.52
+VGPM-4: slowest CMA-ES 7.75, CPO 6.45; FEDO 1.42, DO 1.46; fastest WOA 0.85
+VGPM-1-seeded: slowest CPO 5.00, BKA 4.13; FEDO 0.44, DO 0.40; fastest L-SHADE 0.20
+VGPM-2-seeded: slowest CPO 5.02, CMA-ES 4.77; FEDO 0.65, DO 0.55; fastest L-SHADE 0.26
+VGPM-3-seeded: slowest CMA-ES 5.54, CPO 5.34; FEDO 0.96, DO 0.90; fastest jSO 0.52
+VGPM-4-seeded: slowest CMA-ES 7.86, CPO 6.40; FEDO 1.38, DO 1.41; fastest WOA 0.86
+FEDO/DO over the 12 cells: 0.961 to 1.196
+FEDO range over cells: 0.44 to 2.02
+
+## Exact and problem-specific methods (E10 single process vs campaign rev1/results/exact/named)
+DPS-1: prep 0.013 s (campaign 0.011); rules (J equal to campaign) coordinated_greedy 0.011 s [0.019], menu_first_come 0.440 s [0.001], self_selected 0.006 s [0.012], uniform_curriculum 0.000 s [0.001]
+    milp_menu: J 0.984105 UB 0.984107 gap 2.09e-06 status 0 all_optimal True 0.6 s | campaign J 0.984105 UB 0.984107 0.9 s | same J True same UB True
+    milp_full: J 0.986422 UB 0.986424 gap 1.59e-06 status 0 all_optimal True 170.1 s | campaign J 0.986422 UB 0.986424 262.2 s | same J True same UB True
+DPS-2: prep 0.017 s (campaign 0.058); rules (J equal to campaign) coordinated_greedy 0.011 s [0.025], menu_first_come 0.000 s [0.903], self_selected 0.011 s [0.017], uniform_curriculum 0.000 s [0.001]
+    milp_menu: J 0.819090 UB 0.819090 gap 0.00e+00 status 2 all_optimal True 1.2 s | campaign J 0.819090 UB 0.819090 1.9 s | same J True same UB True
+    milp_full: J 0.950239 UB 0.950239 gap 0.00e+00 status 0 all_optimal True 734.5 s | campaign J 0.950239 UB 0.950239 1370.0 s | same J True same UB True
+DPS-3: prep 0.041 s (campaign 0.103); rules (J equal to campaign) coordinated_greedy 0.027 s [0.032], menu_first_come 0.000 s [0.910], self_selected 0.027 s [0.031], uniform_curriculum 0.000 s [0.001]
+    milp_menu: J 0.949738 UB 0.949740 gap 1.69e-06 status 0 all_optimal True 33.3 s | campaign J 0.949738 UB 0.949740 41.2 s | same J True same UB True
+DPS-4: prep 0.058 s (campaign 0.139); rules (J equal to campaign) coordinated_greedy 0.038 s [0.045], menu_first_come 0.000 s [0.900], self_selected 0.041 s [0.041], uniform_curriculum 0.001 s [0.001]
+    milp_menu: J 0.975941 UB 0.975943 gap 2.73e-06 status 0 all_optimal True 60.6 s | campaign J 0.975941 UB 0.975943 75.3 s | same J True same UB True
+VGPM-1: lists 0.002 s [0.002]; best_fit 0.0002 s [0.0003]; premium 0.0043 s [0.0041]; LS J 1.074654 0.007 s | campaign J 1.074654 0.008 s, same J True; MILP J 1.074915 UB 1.074917 all_optimal True 31.3 s | campaign J 1.074915 UB 1.074917 48.0 s, same J True same UB True
+VGPM-2: lists 0.002 s [0.003]; best_fit 0.0003 s [0.0004]; premium 0.0053 s [0.0087]; LS J 1.106945 0.060 s | campaign J 1.106945 0.268 s, same J True
+VGPM-3: lists 0.003 s [0.007]; best_fit 0.0012 s [0.0012]; premium 0.0227 s [0.0231]; LS J 1.118339 1.521 s | campaign J 1.118339 2.551 s, same J True
+VGPM-4: lists 0.007 s [0.008]; best_fit 0.0028 s [0.0031]; premium 0.0747 s [0.1178]; LS J 1.123661 29.227 s | campaign J 1.123661 34.511 s, same J True

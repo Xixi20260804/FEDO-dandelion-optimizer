@@ -1,0 +1,4 @@
+36 cells, 1080 runs to do
+500/1080 runs, 2.5 min elapsed, eta 3.0 min
+1000/1080 runs, 8.2 min elapsed, eta 0.7 min
+finished

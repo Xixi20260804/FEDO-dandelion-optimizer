@@ -1,0 +1,2630 @@
+{
+ "source": "codes.rar / 'codes/C version/input_data' of https://github.com/P-N-Suganthan/CEC2017-BoundContrained (commit 2c54cad22f015e803edb09ea86d4c961f5bab644); codes.rar sha256 4fd2ac6913db34c61821476deb402e17e1a5c26a1ab016f71da5c9011317be89",
+ "hash_definition": "sha256 of the little-endian bytes of np.array(file.split(), float64) (int64 for shuffle files)",
+ "files": {
+  "M_10_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "c1949515a1e35b0e8edb9be437e70f944d70b0d9c6988363cb1e41d22411dd1a"
+  },
+  "M_10_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "646ed7bebbd8636745601fc88cf116cca093041b6bd90af7afa7d96bd0bc8195"
+  },
+  "M_10_D2.txt": {
+   "n_tokens": 4,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 2,
+   "sha256_parsed_float64": "413959fc81a5c61cdb5c1da668b8471390b241a256897750573d5c38262a21fe"
+  },
+  "M_10_D20.txt": {
+   "n_tokens": 400,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 20,
+   "sha256_parsed_float64": "534da9889b0e416ce82ad80903bf48f240c0dea58a8c3585087c3645864b9c29"
+  },
+  "M_10_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "f086837ee94fb688d4984950d1201fb505c77ba8f3460385e0f8fe5596eaf72c"
+  },
+  "M_10_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "3dee5447cbb357537491066aa7b1f5587e0f5d1f395e09defa558b3f55e7d6ec"
+  },
+  "M_11_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "2a8dd79a9620325efa249c03fd57e49397bf5ac2f44e21ee1a010bf852bb2a6f"
+  },
+  "M_11_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "9011ba95ed83541279cad479edba7a189f9398b6045bcf739141b23871afa963"
+  },
+  "M_11_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "28d4c17f063f88fa71c37c1f982874ce43e001fe82842cc74ef250cd4345d10d"
+  },
+  "M_11_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "475f80f911b86e5b1240187b050b2e2c48f1e8ede18a336a95b20d3ffc133aa6"
+  },
+  "M_12_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "41fc546519a9c5ce30b11516af65231f89a13b124a61d7537f647adf8426642e"
+  },
+  "M_12_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "1e63e8c8c0e8b9df3f770e26b6b8491ae97cbd389c0b4ce2e3480045f1dbf8a1"
+  },
+  "M_12_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "af0634f2371aae96ca8313c37bac096ed07fb9deded5ea74c24daace4774afd5"
+  },
+  "M_12_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "e411418cd972239f23c2e9f289764e733fd3b3e2a498f82aa99426f173b8661a"
+  },
+  "M_13_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "799585d578a54faa08d1b446a1bbab6824c75635d8b017dcb8f0c8377954bf07"
+  },
+  "M_13_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "21d28dfb20672500b3072403e0f160e8b874dae57b03b40348c52719924445b1"
+  },
+  "M_13_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "818257e695ccf1c7495cde7631d09c010fbf2a9da02ed13f4e6686fe1605396c"
+  },
+  "M_13_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "de68ade75ac1f73084d4718c912206e32e0ccf67f1bc7ac0a19c7e1ad507aa77"
+  },
+  "M_14_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "d88566d7a89e5c539b11aa13fff5d224b941372c64724672b4d3a1ee86cc4c85"
+  },
+  "M_14_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "27a0ded1314df8aa46de22b96a3b242b6134cbd48ebd475890ab9439a3441196"
+  },
+  "M_14_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "e92d4bc1ad5db7644bc823cfeeaf34ffdd2939762777a1f3ac195fd495206883"
+  },
+  "M_14_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "43add15c677b09426f9ca54c3352f93a8ab3f529252e9db859ec039dea6bd6b2"
+  },
+  "M_15_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "bbafc96ee09f1e0ab790ee2436998a27e6dfa82944a39982ca09525c40e0cc9a"
+  },
+  "M_15_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "69635376ed2cb16fad1a22655a757a675e7f8e5ca12ec02fb2136aa2fb412694"
+  },
+  "M_15_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "d7fb89fd2a91e1bb22bf180c9da19b78be13d403b5bc94d4415842aea2ad1cdc"
+  },
+  "M_15_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "252981ad2037d8bfafc86d4e2869646b384ebe6f675d085b3441b1d461abd83b"
+  },
+  "M_16_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "16da1de3e8e54428c429d4d5fd433f2c7be05a46655c695a621d84e010fc7180"
+  },
+  "M_16_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "3417ac31f39869d23357e3fb3798dc6cdac5d0d34e2779376c3e832a81b22953"
+  },
+  "M_16_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "eaa9fef608b83469a63bf7f6341c1c35cc42d133cd25c613ffd5b7be2975631e"
+  },
+  "M_16_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "b99399f5d97f222ac2da8f74c4ea41f940c86be7e3e5b513a51a86860dc778d9"
+  },
+  "M_17_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "b9e48fecad3bcefcff8253ccae8fa402e6a94e519fd21cb8b55f7554e152fef6"
+  },
+  "M_17_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "ce453ec4ff74b5dd3c563dea9c981287c0040f3f3f520d0c3452e40716295a1e"
+  },
+  "M_17_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "6422c26403de9e3f6a3b2c68b860d8cef87d00aa2e129292169569a6d6b5f6d0"
+  },
+  "M_17_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "5cd8602039f7917ee1da5a594c939ac6c45469609c2b613c4029a1bd926fbb83"
+  },
+  "M_18_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "3f8b8792470b855eae3dae1f9eb787fdd535011379a7c433e66e6332570712c8"
+  },
+  "M_18_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "085a931b8809dfafff2207f222b8c57c5c71fe5f1346a311e474030f1b85d5b1"
+  },
+  "M_18_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "c8f7503fc62515034700cdfa68ec9be7a72e883e40b3511705183def1a268630"
+  },
+  "M_18_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "dc5228c15e98f42ad02117757082285c47a8733441932c9faa9336e9709c7467"
+  },
+  "M_19_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "ea6120300ad53d6978933433f565d58c2a4fc5b160dac4c3c95e34cd46556bcc"
+  },
+  "M_19_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "0064d2abe3f3c808d4353a89cbb6b01a16dee9a756764605aed63696f3675f24"
+  },
+  "M_19_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "a2d85e437e271ba59278805ad14739c75b54b21583c5b6ce4da7ddd53fa0d374"
+  },
+  "M_19_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "c22e47c98b4d1b0d86021b9d5ac46bd063f4820c155dda713f6e372fac6e0079"
+  },
+  "M_1_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "e2b759177fefab8a19baf07eff29412d32a1e84119217d414c25a33a275706a5"
+  },
+  "M_1_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "7efe3bcecb07ec4d7e97d2822c2bf7a0bff0b15d82bb77122b7f851bd818b16a"
+  },
+  "M_1_D2.txt": {
+   "n_tokens": 4,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 2,
+   "sha256_parsed_float64": "f6af4acc79ae9518307d668bf1eba9db0ab94edfcbc6df3f9bfdc77fb880ff96"
+  },
+  "M_1_D20.txt": {
+   "n_tokens": 400,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 20,
+   "sha256_parsed_float64": "91515c1848037a3131a663549e5d2c9de5b5cc94b51601b2ed2525eea7ae7315"
+  },
+  "M_1_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "caec0143aa8c266b7955b3a9be35a9c28351a30cd0d2ce36da1a5290909e0f04"
+  },
+  "M_1_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "5e6e03720e830e3f8518b2fcb49fada8fd388e0dcc6beb74808d7ff0c54cb562"
+  },
+  "M_20_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "903efcd03c3ac4a4ca6be225a665e7674fcfd1e052262149aed56c26a2340957"
+  },
+  "M_20_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "bb40791f8ff0795e9d9d6f2f552e3109909873c98734de47f6fcecc594b815d8"
+  },
+  "M_20_D20.txt": {
+   "n_tokens": 400,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 20,
+   "sha256_parsed_float64": "830ec7827529b01e0fcc8b8e1f00047f4575f01a3ee031febf0290da1a48ec7b"
+  },
+  "M_20_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "4a6759fc813d1837979040129312382a5ad0f562c24307f184182f6fbec28bd2"
+  },
+  "M_20_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "de436b90e7f6554498c0c83aa1c166ea5a54a79c03a4163aac9203d90f773606"
+  },
+  "M_21_D10.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "52844c956078edf5c8d74fadd7682141c9fad953348fa31a2d3c68b627bd25d5"
+  },
+  "M_21_D100.txt": {
+   "n_tokens": 100000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1000,
+   "sha256_parsed_float64": "613ee9638cfa64e79a9b302be1b730b5a1597bbcc6b47300afa1ca32871d6039"
+  },
+  "M_21_D2.txt": {
+   "n_tokens": 32,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 16,
+   "sha256_parsed_float64": "962997e74933edabb52cd882c294252fb9029b54a23f4e19ff71a3d281b1f9a2"
+  },
+  "M_21_D20.txt": {
+   "n_tokens": 4000,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 200,
+   "sha256_parsed_float64": "0c9ab155b4b229997b65cab02aeefbe80b9491c4f0d90b688de106540cd8cabe"
+  },
+  "M_21_D30.txt": {
+   "n_tokens": 9000,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 300,
+   "sha256_parsed_float64": "bf4493646ea339d172bd04215e13a219633c8b21858a148d1bb3f9c3d14a1a2e"
+  },
+  "M_21_D50.txt": {
+   "n_tokens": 25000,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 500,
+   "sha256_parsed_float64": "57c6f245de6510880895c96154355141112969634008a25a08bc3a28f8f6f6c6"
+  },
+  "M_22_D10.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "dba165090b254f2eabd84b5b6f03afa96824c40f0f70245da5ce3ce6661926f6"
+  },
+  "M_22_D100.txt": {
+   "n_tokens": 100000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1000,
+   "sha256_parsed_float64": "53edbf33c4d43620bae75382e55d7424708ebfc12a0eadd2166329a91bf5b022"
+  },
+  "M_22_D2.txt": {
+   "n_tokens": 32,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 16,
+   "sha256_parsed_float64": "78552e3cf3faf029834925179607ee87936bcceffede2ae9474e9c47ab55082c"
+  },
+  "M_22_D20.txt": {
+   "n_tokens": 4000,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 200,
+   "sha256_parsed_float64": "5f270c1222c76e316dff2476ff03ad57aeb50c215729dd7e47f14476161829af"
+  },
+  "M_22_D30.txt": {
+   "n_tokens": 9000,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 300,
+   "sha256_parsed_float64": "b5bff33f566756a2bbed1228b572c070010ec85d62f29f3a72f813d8f01c9e41"
+  },
+  "M_22_D50.txt": {
+   "n_tokens": 25000,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 500,
+   "sha256_parsed_float64": "c34eb4b13c87b0a3f9a95c463aa22d6fbded39eeb7c055a85463f35ede108ed9"
+  },
+  "M_23_D10.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "09d2c09fead0c6955ce2ae8b44b64226a424fef2f33f8ebe28bb953cd37108bf"
+  },
+  "M_23_D100.txt": {
+   "n_tokens": 100000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1000,
+   "sha256_parsed_float64": "faee5b00bbd9a3a9913af90868713f602d7fed7bd72ebb65afcf4171e0981d8b"
+  },
+  "M_23_D2.txt": {
+   "n_tokens": 32,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 16,
+   "sha256_parsed_float64": "08205660688e8e4c58511d3ffba2e6f893cb838a0998a7ae642d9ce1354249c2"
+  },
+  "M_23_D20.txt": {
+   "n_tokens": 4000,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 200,
+   "sha256_parsed_float64": "5c2f6341cdb2fce18c5be068a548ed3c0b296518d4843a8e77d118588bacd24d"
+  },
+  "M_23_D30.txt": {
+   "n_tokens": 9000,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 300,
+   "sha256_parsed_float64": "01d2e434db73f77d17064abccf7e0c776f7086c46098f9876ca984e284634b46"
+  },
+  "M_23_D50.txt": {
+   "n_tokens": 25000,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 500,
+   "sha256_parsed_float64": "d8fffb8e6655d10c3303cba03442d8b676f113bc0d5a62d925a15c6b1e9b67ff"
+  },
+  "M_24_D10.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "5af2f30739bc948018b0e777b777d434fb5819599da1847cb01efab5ea573d42"
+  },
+  "M_24_D100.txt": {
+   "n_tokens": 100000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1000,
+   "sha256_parsed_float64": "90844906908719ade61e992fb05838b46a89856c20c8015078eaad161a96cf28"
+  },
+  "M_24_D2.txt": {
+   "n_tokens": 32,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 16,
+   "sha256_parsed_float64": "3e04c02be75c5f07b7450d371cb34dd6fab0b011bfb43b57e973a23b0ef246fc"
+  },
+  "M_24_D20.txt": {
+   "n_tokens": 4000,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 200,
+   "sha256_parsed_float64": "38e6f26471629cd337965de7df8f5127b95ca28e9e4c0d58f6a9955d15a0bdc3"
+  },
+  "M_24_D30.txt": {
+   "n_tokens": 9000,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 300,
+   "sha256_parsed_float64": "f8ffcfe121001b1df02fea6c8fcdc98602dfeedb9c69b4660a43d72cc483e65b"
+  },
+  "M_24_D50.txt": {
+   "n_tokens": 25000,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 500,
+   "sha256_parsed_float64": "60d56ccb3a98189dc6e47c04f6f0275d5ccaa1e741169682b8549c2006e0c02f"
+  },
+  "M_25_D10.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "5728c9663618ad1acebce9a607583378fcbb07275addf2c7ebde27fcdf6b1b76"
+  },
+  "M_25_D100.txt": {
+   "n_tokens": 100000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1000,
+   "sha256_parsed_float64": "118431f36ab826d88b3eb1b5e23e2015fcf27a308c96fe6c775822ae69ba9dfc"
+  },
+  "M_25_D2.txt": {
+   "n_tokens": 32,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 16,
+   "sha256_parsed_float64": "4b3867d84abaa1432c1a4c61370a45d555e0d446b1c530c354c0f5044e2eb057"
+  },
+  "M_25_D20.txt": {
+   "n_tokens": 4000,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 200,
+   "sha256_parsed_float64": "7c0a46c8ccc5eef11b7c994ea7335dc97b747161688e0903e6345072414c9c58"
+  },
+  "M_25_D30.txt": {
+   "n_tokens": 9000,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 300,
+   "sha256_parsed_float64": "d5ff62dfcaeba6502eb8cb9b4f222f037a97717397f4c5e6ee3c8fc07350fd8c"
+  },
+  "M_25_D50.txt": {
+   "n_tokens": 25000,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 500,
+   "sha256_parsed_float64": "eb2642e4745031ac7d20c24d9248e8044ddc982750a55b839ec8ebf509b82ce3"
+  },
+  "M_26_D10.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "44df72c4298a35e17f33f09fe649a245933a8d3a01d9128a3b080631c22d1631"
+  },
+  "M_26_D100.txt": {
+   "n_tokens": 100000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1000,
+   "sha256_parsed_float64": "b00b23fe0680eac8ccd0c22a300f6032c00b092fa9754cd9beaeb2f1af6a8219"
+  },
+  "M_26_D2.txt": {
+   "n_tokens": 32,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 16,
+   "sha256_parsed_float64": "9d407a2870b93145e74ba62a41f5ea2c258bda9c34afc76a558610042317b2e3"
+  },
+  "M_26_D20.txt": {
+   "n_tokens": 4000,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 200,
+   "sha256_parsed_float64": "669cb293315127a8ab7a593d537f35e9d9d00d44c58f31e7b8b1fb332da90d07"
+  },
+  "M_26_D30.txt": {
+   "n_tokens": 9000,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 300,
+   "sha256_parsed_float64": "9c0102c224ffaf7c958fcc63fc2177148353a919e4c55be105d22c5e32d853ed"
+  },
+  "M_26_D50.txt": {
+   "n_tokens": 25000,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 500,
+   "sha256_parsed_float64": "4114a1e18f60eb11554c78d9b76366a1ad9b5b74eecf6b781ac8b6c01849063c"
+  },
+  "M_27_D10.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "ee6a3e69c911e83b1afb02b641d4c42d5a928435b494850566956b7f392180ca"
+  },
+  "M_27_D100.txt": {
+   "n_tokens": 100000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1000,
+   "sha256_parsed_float64": "ba3c36ab0b13b8a39fcd67f3591452d5914b944777b9787124f7093c5d5a5620"
+  },
+  "M_27_D2.txt": {
+   "n_tokens": 32,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 16,
+   "sha256_parsed_float64": "a9392fe88c624b1f71ee341c1c9b38f6dd82dc2510a5f1cf0c9211ab6caa5f9b"
+  },
+  "M_27_D20.txt": {
+   "n_tokens": 4000,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 200,
+   "sha256_parsed_float64": "9e1761c8c02be853700f83362b033837e11c3fe005d943be22cba4561794267b"
+  },
+  "M_27_D30.txt": {
+   "n_tokens": 9000,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 300,
+   "sha256_parsed_float64": "888176885b39e8fbde53ddcdb256c498f614f0665646e2b8da7595d869a1662a"
+  },
+  "M_27_D50.txt": {
+   "n_tokens": 25000,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 500,
+   "sha256_parsed_float64": "196cd0cd6147d3a07843b1bfb85951ef88c13ad2ff65b15526392d1c47f04027"
+  },
+  "M_28_D10.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "f41635eaae469bb54a0832eabb47cd95e859000539fd78fe32646f142be0ec76"
+  },
+  "M_28_D100.txt": {
+   "n_tokens": 100000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1000,
+   "sha256_parsed_float64": "6289fe8b1e8f6f980753099dd489818910c3556e6e01830c8f91fc09c92560f8"
+  },
+  "M_28_D2.txt": {
+   "n_tokens": 32,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 16,
+   "sha256_parsed_float64": "9c4ecd37c46993fda9d29267947d47631cd4b502dad2f8a5ed6c07a5ada59c67"
+  },
+  "M_28_D20.txt": {
+   "n_tokens": 4000,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 200,
+   "sha256_parsed_float64": "f5817f515c734f7743893a9592407bb3b07d3d6cb948a42f9c7588e6c7cfa828"
+  },
+  "M_28_D30.txt": {
+   "n_tokens": 9000,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 300,
+   "sha256_parsed_float64": "1b4b3d2a364f993e2920ebd5ff6248872989565c7b7e5956a9c878c9b7c1be61"
+  },
+  "M_28_D50.txt": {
+   "n_tokens": 25000,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 500,
+   "sha256_parsed_float64": "c80caf0710d25440645cc08a75dcbfce7fc958418e0c3b28bfde66bf50619c98"
+  },
+  "M_29_D10.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "a1d5efd860cfc6e6323c541ce02c6d54a8fe9df1489389092b6626eba3b4b2c5"
+  },
+  "M_29_D100.txt": {
+   "n_tokens": 100000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1000,
+   "sha256_parsed_float64": "094c238ff678868487ba9ee230ee4fa530e2376b085a753e2cd25e0329b2b21c"
+  },
+  "M_29_D2.txt": {
+   "n_tokens": 32,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 16,
+   "sha256_parsed_float64": "05ec53bc9f5c736141e9018155b241f59f244751fab8f866bd354ee62006e0d6"
+  },
+  "M_29_D30.txt": {
+   "n_tokens": 9000,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 300,
+   "sha256_parsed_float64": "016cbffe89fe3d100e2f7e8115da00e0bf933c98c520b5394f79d119ff410239"
+  },
+  "M_29_D50.txt": {
+   "n_tokens": 25000,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 500,
+   "sha256_parsed_float64": "b657f3b4f6d17a3bc35c5682652d8425c9b9da9a59a5e5ab4ec4933d63107f63"
+  },
+  "M_2_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "fb514862df701db50b40cbded7d9068cfc3436ae1f4bb96bad0be8e5b6a7bb06"
+  },
+  "M_2_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "7c4d4ea1a476758b06b91f4a38bf06c6fdae5cbaf6c9d5f08e155e6907cc5e1c"
+  },
+  "M_2_D2.txt": {
+   "n_tokens": 4,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 2,
+   "sha256_parsed_float64": "92b591a6b0e23ad0d3c88867f8df87720a4b234994adae0268c8857d9f7c1af8"
+  },
+  "M_2_D20.txt": {
+   "n_tokens": 400,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 20,
+   "sha256_parsed_float64": "90046580a9da0b905095eab8f6f19e18af7b8fa4b58a0c6172678a0952af7e47"
+  },
+  "M_2_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "097fe0318ad2ab53debb544912b83be41378a36edc53e1b953b640458b25bb18"
+  },
+  "M_2_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "86084ed7702c29524ce0c1f9ab660079a9d3b6ed6fbcffc0907069747073dd7e"
+  },
+  "M_30_D10.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "f1eaf2d8b11c89e7315978e963129d61a729410a9e2d89e252d3d8dd6276a177"
+  },
+  "M_30_D100.txt": {
+   "n_tokens": 100000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1000,
+   "sha256_parsed_float64": "f658a3da17b660d49478c06f40da4253206a1fd0a1640bbc6ad805d090563b83"
+  },
+  "M_30_D2.txt": {
+   "n_tokens": 32,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 16,
+   "sha256_parsed_float64": "404ce0c417e4e2256ec6a178e11be092eb9eabf55b9588107ef34b5d763399d0"
+  },
+  "M_30_D30.txt": {
+   "n_tokens": 9000,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 300,
+   "sha256_parsed_float64": "27a1a2cf37c0659caf5db42bef1e6504323f38ab009b51212111f5bcfae82e3e"
+  },
+  "M_30_D50.txt": {
+   "n_tokens": 25000,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 500,
+   "sha256_parsed_float64": "8fd2696d8940746131e6b683d6c7661db5d8157f70a5db95d34d60b480984eff"
+  },
+  "M_3_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "8817dc2c682d8b50166eebd47e3ed6fa28924bdaa7ea88e2b66779e4d2c1a0e5"
+  },
+  "M_3_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "c51c95ad8f15c651e11650efc7cf7365a2fcf239299916ff8901529fdc5f8f51"
+  },
+  "M_3_D2.txt": {
+   "n_tokens": 4,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 2,
+   "sha256_parsed_float64": "4a25844565cef925b5ac3baf58c5e3fe406a3c665f407c0188320ca4f83d45e6"
+  },
+  "M_3_D20.txt": {
+   "n_tokens": 400,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 20,
+   "sha256_parsed_float64": "e4e0def9890d40656eeffc9fb9d6fe42efd36af639272647248ef0666e3c0c4e"
+  },
+  "M_3_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "4c3d690ee79b56da385730122795644112d41808fd739f28688a7a1ec815137a"
+  },
+  "M_3_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "1406b9895a449edf2b2e7254c3079ad00446b4b6d6bdbd79c77f7bfb9bb9840f"
+  },
+  "M_4_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "7f3a07c1e60e3075e8ebc05a2fe63bed839a41725c2ea9ca50dbedb7f0dccf26"
+  },
+  "M_4_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "d80a7ca34fe524271f67fee63c76cc80d5360b4b5dc0cf191e9151a620bda012"
+  },
+  "M_4_D2.txt": {
+   "n_tokens": 4,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 2,
+   "sha256_parsed_float64": "5caac5f19b5239768925f939298312e2d8570abd1d04bd19f60e4d30c6a1ec78"
+  },
+  "M_4_D20.txt": {
+   "n_tokens": 400,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 20,
+   "sha256_parsed_float64": "5d05d29af46268ee0858ecc80ebbe245b36e6aeb535f7684966dc0e1b0164c6d"
+  },
+  "M_4_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "91928deb0ad5a4cac3ab8f2ca94e07c95f35e343b2b0b95009a82326935b88aa"
+  },
+  "M_4_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "09bf6df70a76e48e596930096a1a5d74e714dc6e0d19367bc5fc1249e8bc49da"
+  },
+  "M_5_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "17d783e06f567ad6d14a38a920d380a7efae28a3db895a40dd52bbd03bcac5f5"
+  },
+  "M_5_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "39d0b677417736b0adaeece5eeeec35155a2d3a2ca8e6224f432e953a4c55ac1"
+  },
+  "M_5_D2.txt": {
+   "n_tokens": 4,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 2,
+   "sha256_parsed_float64": "ede4d7a9ad03ea1eaaeea1974809647db64d8d4cf915296a94adfd2ef7bd0e0d"
+  },
+  "M_5_D20.txt": {
+   "n_tokens": 400,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 20,
+   "sha256_parsed_float64": "3141d90241553f473d293bed23670293fb6c731b7ab6e339c2e36fcf4b17da51"
+  },
+  "M_5_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "b37c724c34f1c5b674097a1af33d128a525b82a9cc57cb6ad2d206910f4e901a"
+  },
+  "M_5_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "9f738b779c699326b015a51eeb2c68d51436fe32d3484e2e4e3990731f202e8b"
+  },
+  "M_6_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "9db03da18a05a3cdd8fd586d45c9199edaab49b2d7fefc4754504ea6b3c751cf"
+  },
+  "M_6_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "1139565999ce0df9b06482b073fa7adf4ff69ea21d14a8c823b1161fcf72d956"
+  },
+  "M_6_D2.txt": {
+   "n_tokens": 4,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 2,
+   "sha256_parsed_float64": "743f33e77040d2c10ff9bdc4b985e169ad5d8d65231fd6288d85804b42ec9f52"
+  },
+  "M_6_D20.txt": {
+   "n_tokens": 400,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 20,
+   "sha256_parsed_float64": "ddca5a882eb0a54a427edb3c799af659f1d1a405d4d8a927f0ff8d5489458129"
+  },
+  "M_6_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "42af6dab197d6d4838a9f85807b39111f098b764219f3a3f7b04f5fa91316dae"
+  },
+  "M_6_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "370bc96197a91b617d5a69b0de98677ccf49bbb8f25fb080a6a07ccba407ab8f"
+  },
+  "M_7_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "c068216f617d15d137cd8634adf731a1e31a630c5f03a8419ced837446bbf1b2"
+  },
+  "M_7_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "ba8e1973c3409c63eb75ff7703f24f2bf1e56a4075e910259603b39aad3dcb95"
+  },
+  "M_7_D2.txt": {
+   "n_tokens": 4,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 2,
+   "sha256_parsed_float64": "8c1a646a232a4b39ea11a7033727841479a5d138a40539d670143e0f4e15a605"
+  },
+  "M_7_D20.txt": {
+   "n_tokens": 400,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 20,
+   "sha256_parsed_float64": "4bd98fb469ba961ca4ccca5b46adebc703e22d9c4cdf853472cd80d985f20644"
+  },
+  "M_7_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "a53b0855b2b4151a4aadc4bb6e55e608e09a36c5cac1126a7137adfe8af4e10f"
+  },
+  "M_7_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "007ea158f3f371b5b765b20330835a270bc6f981c0d5d68f7ccda8ba45988371"
+  },
+  "M_8_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "a719050591a0acfe6b6e37f4d1aa6c122ae1f0a1fcbbede40a5bfeebef63a610"
+  },
+  "M_8_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "ec53fce854c6feb16b8ecd947dd242d927c291639c8f2059993c2f8c63da8e5b"
+  },
+  "M_8_D2.txt": {
+   "n_tokens": 4,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 2,
+   "sha256_parsed_float64": "3c1660885e67e5bebcba083b726ee57c240f054b0392273eb2bbf3963fbfac24"
+  },
+  "M_8_D20.txt": {
+   "n_tokens": 400,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 20,
+   "sha256_parsed_float64": "8200c16838285914755d85910c6c9526b093cc3b8868045a32261910f6fb5821"
+  },
+  "M_8_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "8a6ccfeceda6a65750277b810140b4b91d34985f9b63eba39659eceb7cc0e804"
+  },
+  "M_8_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "71233223af3f25ba8b1527b505c0fe0bf82b2def9080842b609d81c48b868111"
+  },
+  "M_9_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "507715c532b8a43447b47355bc3549498637713e8e91e139d109a8de788d9458"
+  },
+  "M_9_D100.txt": {
+   "n_tokens": 10000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 100,
+   "sha256_parsed_float64": "7bf66e4cea1f3ff8feb56aa97dabf45b4a661afd61394989df48d52eb51e556b"
+  },
+  "M_9_D2.txt": {
+   "n_tokens": 4,
+   "fields_per_line": [
+    2
+   ],
+   "n_lines": 2,
+   "sha256_parsed_float64": "eb34c2095b54d7e059da559c5c020cebbf823fdddc22be726e7031b5b5a5d120"
+  },
+  "M_9_D20.txt": {
+   "n_tokens": 400,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 20,
+   "sha256_parsed_float64": "55e18697fa74f795a2f3addbc3cd1b7b96f39192716f719a4e0631cf077c10b0"
+  },
+  "M_9_D30.txt": {
+   "n_tokens": 900,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 30,
+   "sha256_parsed_float64": "46bdf849e7d98c5c9d0069961cbf335e7f16aa4fbb41759bc4a736562ae3b299"
+  },
+  "M_9_D50.txt": {
+   "n_tokens": 2500,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 50,
+   "sha256_parsed_float64": "d0e509148fa1ec903a5826ec90dddc05dec5bbd598f934cfa6cb66e78bd88195"
+  },
+  "shift_data_1.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "63025ee9cf9cf02b0d2c88ed91843b55661912a32278f17782a27cbb44576d81"
+  },
+  "shift_data_10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "d4047edfdb2c93b9e29880f1c0b6c0e0400003faf2092ce6fd61ce6e88a3391c"
+  },
+  "shift_data_11.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "3a39ef4fda1c328b7ab0e0252f96294875cecf28709ec687a27ab5b6f634203f"
+  },
+  "shift_data_12.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "903ff27a99d45e85870148761fe7fef8f3cf49c82d4411935dce66c0fe3f3301"
+  },
+  "shift_data_13.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "2ed14d5a7f3d40f134b3e64544712aff53d49d25a05185ec06dd52b304f19f74"
+  },
+  "shift_data_14.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "e060194b6cf7e2dbce4ad75c64b7f533584d43c82578429c2aaa8bae30b5a4f5"
+  },
+  "shift_data_15.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "9275b48a5adb46344b702489ebd0a328c2b842d91d5ef6ff19eaab45e2498a93"
+  },
+  "shift_data_16.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "8d0e07b966ae745dfbd20e223b25b5d0d560e8357b6655a3004828227fe6867d"
+  },
+  "shift_data_17.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "62ef3b7422a62b82ec567552bb55ebaeeed53aa1d2a47ba2cf76e0df79d06bcf"
+  },
+  "shift_data_18.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "9e4f47fe9f39af6fcbf4d463c1b6dd70e2aafbed4d6a0aa2205ae56cad51397f"
+  },
+  "shift_data_19.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "cc20aa98fa9b81156163eb1856689b059ddb39a69fec15905f2e3ca05e83baca"
+  },
+  "shift_data_2.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "8e05c0561efb8cad704f76f07d2a3e854805b86d5b44f1b8ed25bf5ed0f4696c"
+  },
+  "shift_data_20.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "db7441af6823916a48e522b6b258d86d61760c469dd90b9f9df3b9b69c968bb8"
+  },
+  "shift_data_21.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "e3ac0d522329b65814dc071144eeb809cab9fb36a640e875fc5bcd4319d0f805"
+  },
+  "shift_data_22.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "3d9c3bdb5f887e8da07891539082f69521dc032c2445c62384001abf0aba2901"
+  },
+  "shift_data_23.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "3af351744f94125ef26370885bb92c38cd0a2d2306adc746357f772e76cd1521"
+  },
+  "shift_data_24.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "e6c4b59b06c55db80a58fe3de8ce5fda2319a461ec09cb78a517bc24dfc3ae06"
+  },
+  "shift_data_25.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "057a1e9d76be5511f9da29c3e7d1153a15a1647a6e1cfb717925b9aaa4d1f584"
+  },
+  "shift_data_26.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "9f27c1f562d83ac6571d12c3be6c0ba1fbc50f7402a3f2404fb1c5242907ffd2"
+  },
+  "shift_data_27.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "77bb3ffc8ff7c5b2c2e8e3b32986e0658646b75be6b319aa31c794ff194097c4"
+  },
+  "shift_data_28.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "843953f997c35b164b981d94fe33bd6801002b179043b64f92652792b27a3928"
+  },
+  "shift_data_29.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "d58abaffecf0eb96918522d1c542ec0a5cf7034a97a89f83ebef72745dd71969"
+  },
+  "shift_data_3.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "809efa54b7e4dd44ebde567d87b0d64c0c190aaad4ce8852e8c406aa2cc71bc1"
+  },
+  "shift_data_30.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 10,
+   "sha256_parsed_float64": "0bb2a4f9a44c2de6c08cee2ce496459d10d36ef5569208d86e433120ba89cea2"
+  },
+  "shift_data_4.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "21d37b17da6c47517a09b3d422707fa8d2004cd54ccad74ba8327a8ea7ea7759"
+  },
+  "shift_data_5.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "dec47e07d8980c0760e9cbf01303ff15b899717b869c21956d0d4f3e78344c84"
+  },
+  "shift_data_6.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "c5b13deb616a1c2867b4bf5668b048508c76c80cccf6dae2460c92968ffae190"
+  },
+  "shift_data_7.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "834d8596114c6f485278a91f65ae690929126567d8495aa6396b3fd65dda4ec9"
+  },
+  "shift_data_8.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "02edf63e34acd8a9f3070f939f2b1d0eda3bfa254b3d3516828a32b9871819ac"
+  },
+  "shift_data_9.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_float64": "abcd174633c5753e38603dc1bd5aaf05b34f9de23048f1eed2aa514bbc22db85"
+  },
+  "shuffle_data_10_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "465dc5d805429dd369abf5a0baa071b59f7211a164fd39813bff9dcdce4b8ce3"
+  },
+  "shuffle_data_10_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "0bef07c3a9decbc4eca6e26554bd1820df426e4ae6eefa63ae87bee388d8a9ae"
+  },
+  "shuffle_data_10_D20.txt": {
+   "n_tokens": 20,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "19edf4fac8e78706239c87edb2ad36207b66b2ae5df906e1abdf04ae0438143b"
+  },
+  "shuffle_data_10_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "41d80d0cd311b2e2d655cdf34146763b29b10491641d46e2eaeca8f5e8458c48"
+  },
+  "shuffle_data_10_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "f9e287912b95ec66747494274a629456690a4e6e88576cabc308e3f02fc53694"
+  },
+  "shuffle_data_11_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "1130b992974a68a691bf99e1fa9509e624eb93f9cce660daea7cce1a416701dd"
+  },
+  "shuffle_data_11_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "f2e4817d987b3c9bc6ba2c140fce616eb74e1c8758a5d12744eeb87f43dd592f"
+  },
+  "shuffle_data_11_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "a35d6d21414eb45c4703e041411a76c11a809eb8145739f3dc1bec262de02481"
+  },
+  "shuffle_data_11_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "88190d1780c02cb00133e75f3d662f827d60517989c01bccbb3a000eeef6b96d"
+  },
+  "shuffle_data_12_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "30d326782c8e732fdaa8d5b53b720b6b3ac2d3db4bf2978e2772eb27fe2badaf"
+  },
+  "shuffle_data_12_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "b37dc3b8bee2846abb512f29611885b7cfe242ae95d02c9fc25b23df389484c7"
+  },
+  "shuffle_data_12_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "1cce748b259f707979e025c128e46203426a54bd25505ccf4440a79b402f715e"
+  },
+  "shuffle_data_12_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "23ee96cad75bcbcf5fcae080ed596c282e553c7157a629fbe27a3c9fa5f80b6f"
+  },
+  "shuffle_data_13_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "6817a594804f000cd950821a9bda45c7965301657c5cfc59a9d14d6716f17ccf"
+  },
+  "shuffle_data_13_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "23c2c4b9a5385c631b51aed7d727586d47c38bfde180bf1ce105554c4139dd25"
+  },
+  "shuffle_data_13_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "c7a7609dfadb2b6587f2469c9bd92c5b3bf468d722e718aa86b4da0d54b5cb47"
+  },
+  "shuffle_data_13_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "e455176d9f7306e74e57f17a1ab8d90b0d57d36a46d565f416a5c6dcd74ed2e4"
+  },
+  "shuffle_data_14_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "67f10e9125c5f86cd02b316eebb932a94c1cad8f8e76c902dbe1da3461face9f"
+  },
+  "shuffle_data_14_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "928e46338f2105aa562a5f42a86d83da1479247713f9de02013c764a595c02f6"
+  },
+  "shuffle_data_14_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "2df895a7fe0d59c072752cf7a912e872e313bf3bae3a4c2194db8914af23373f"
+  },
+  "shuffle_data_14_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "5abd0b76579e157711476cf15c5be2edda5f31746794a8d6662201c3c6732631"
+  },
+  "shuffle_data_15_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "1c75eb484ea0c7e575806d0ebd5dbfaef321e99b86ef98ee828d5a36c89e42d5"
+  },
+  "shuffle_data_15_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "af0105adfa9ffc6c7eb43cab00b660c0317289f34cba97547be14fcce92be2c4"
+  },
+  "shuffle_data_15_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "d7706c812ae026d400dfbd6167288050e727bec053247b23c00662da61fcd7f7"
+  },
+  "shuffle_data_15_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "849fb807f15c508a6939bae3e4b317d4f1f4fcdfe2230bf35754a6abacb4e83e"
+  },
+  "shuffle_data_16_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "1006490b70451af923f26745654f4bf9adad78b0678469bec25911421db0a797"
+  },
+  "shuffle_data_16_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "a7e5474a8df1a9847810d8a843a67583f319390f79f829a1879dfddd1ce0166e"
+  },
+  "shuffle_data_16_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "db2f07b609b683e4573a9cd0f979d043c8102a206f30de5e9f4180f44079d277"
+  },
+  "shuffle_data_16_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "3fef450af43f28f127f96f7def6a7b2ddc8a2b6326b63ec168a8be4c9e43e1db"
+  },
+  "shuffle_data_17_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "52e5ae2db481ce3fe782d66af4daf7ee1b28fe2a7b084b6e20c374130d7ecdc9"
+  },
+  "shuffle_data_17_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "7723058c042c4f1996be86fb6035b33356f901d2b37f8c77ceb9db5231c84a9a"
+  },
+  "shuffle_data_17_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "9103e7b91197f908ced8b27579f2476103f4c5a1923d8494523466274a5c7d27"
+  },
+  "shuffle_data_17_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "dee95f365fb0ad78efc1dca43a1dae341b1a2768ca00ca62cbc1bf5cbe618f82"
+  },
+  "shuffle_data_18_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "fd8bf01aeed5469be3cac3b57a6d91ce7dce0effc9e796cfcbf7e40cbd360e9a"
+  },
+  "shuffle_data_18_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "18e3eebe73b6daa936e68f7874c2814b96451fe343972f9279bfc4cc12a6e235"
+  },
+  "shuffle_data_18_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "e28185ce59a6f4adc8469e0e74e161202ce8ef549c3d94b504e6a30564e95e60"
+  },
+  "shuffle_data_18_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "3aea40937c5a385e36df0c129a3a9f336b156c778451cb8655f06447d536e72d"
+  },
+  "shuffle_data_19_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "0653b994d38f1ebf196bc40096af5e71abb1b1f1bc5622edec5cd70681e850b9"
+  },
+  "shuffle_data_19_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "a2f42a5982e72aae7616240da2b6c134b5271ca7ab8e3a0f31caa85a3a0b7b6e"
+  },
+  "shuffle_data_19_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "5f3fc2c016f799aaf8e83797086e696d76a89bb97526cf3ffb81e742060f4985"
+  },
+  "shuffle_data_19_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "107709a89f86a641fe24bb75d288480b9d20919088b1597ad7944119cbe4fc02"
+  },
+  "shuffle_data_1_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "cea216d9f4f656febce337b3ee8b21fe7c62b77f78969b9bb71d75ff4f6719ea"
+  },
+  "shuffle_data_1_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "0a44cfe53166260468e23224c4f31560122f3a29423e5c6ab0114d3c879b5994"
+  },
+  "shuffle_data_1_D20.txt": {
+   "n_tokens": 20,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "5d572fecbb7ac6d0185b39998d71f25c86185e33e9d2f4f9b5dad17b3b7e6b91"
+  },
+  "shuffle_data_1_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "4f21471c25effefc058785c4706bc30b8d2b49b1c8b8589218d2e3247ae2d8b5"
+  },
+  "shuffle_data_1_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "85536033207fad19d19a80b4f975a6ec8c1dad5dfe28b65ec9c77ee9f5bb4697"
+  },
+  "shuffle_data_20_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "f0f335b65db3205072708430c57051fb21f12199d7e44ecb6a36febae9aa00e5"
+  },
+  "shuffle_data_20_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "dbcf019b8c10d4fc985820652f99a0b63a71ea7121d6ea227a4b49912b8b8b21"
+  },
+  "shuffle_data_20_D20.txt": {
+   "n_tokens": 20,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "d3062911ac6db0487f2c588b2f490ea61be93ee6c20ec111ed9ef8abc817a0a0"
+  },
+  "shuffle_data_20_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "94a73295ee4fcf41dae40ebac6192453acf15f9ba028e4ee919bf4ee40f1701a"
+  },
+  "shuffle_data_20_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "7a572c4a069d1d479010e9d40c156a8ec68d4aae38f0b0b6a336aa94f548bca6"
+  },
+  "shuffle_data_21_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "a9cddc3b847a648e480de730c39e1f629989a12487465bf3c9ec5fee33e383ef"
+  },
+  "shuffle_data_21_D100.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    1000
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "aaae0ddfe11c9dbc04fc06e129631aadda97eadf9080bc02d1edeb1cc946f31a"
+  },
+  "shuffle_data_21_D20.txt": {
+   "n_tokens": 200,
+   "fields_per_line": [
+    200
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "c11de1ecaa20b4bc060291b02a45cdacb1d70243c7c69cb833167c16cee27fea"
+  },
+  "shuffle_data_21_D30.txt": {
+   "n_tokens": 300,
+   "fields_per_line": [
+    300
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "0c7cfafd68b44d4f1ce6670f83f986e9159bc1a72d02603d347d370516913623"
+  },
+  "shuffle_data_21_D50.txt": {
+   "n_tokens": 500,
+   "fields_per_line": [
+    500
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "a499817656a55d61730f0b62ce6d3df0bd7a426cb17247cc8e7f25360627d9dc"
+  },
+  "shuffle_data_22_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "e0b31ec6665156923aa09b11a6e3879a512ab820690c30218726c27fddae630c"
+  },
+  "shuffle_data_22_D100.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    1000
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "2ac3e4abad2558e8da9a053323205fba63a8f77f502d02aa90e58644e29b9b3a"
+  },
+  "shuffle_data_22_D20.txt": {
+   "n_tokens": 200,
+   "fields_per_line": [
+    200
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "3bee7194942ddc5c27e224800ea3b7767ead9a2ccd2d89bfc0e3edcb13bdc0ad"
+  },
+  "shuffle_data_22_D30.txt": {
+   "n_tokens": 300,
+   "fields_per_line": [
+    300
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "5362ad453593e4210a6fd73bf55e8fe56dfe3ccfa9b62ce2e00439ccf9f1a6a9"
+  },
+  "shuffle_data_22_D50.txt": {
+   "n_tokens": 500,
+   "fields_per_line": [
+    500
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "cf6a1d10d07275a4003300157d758316289f35258e760fd54895005613e90fae"
+  },
+  "shuffle_data_23_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "edf3ea779817989a58f82cdadff147fbd32d3983769544e11508931d6cb9e28b"
+  },
+  "shuffle_data_23_D100.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    1000
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "dffa113046b0fb175fa88775e7317dbd555a76961c5b319b5e5c68e0e30fc9f1"
+  },
+  "shuffle_data_23_D20.txt": {
+   "n_tokens": 200,
+   "fields_per_line": [
+    200
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "79924bf6f92d5abff36a6497d9bf86fdd415d97ddeac801894b228c277b493b9"
+  },
+  "shuffle_data_23_D30.txt": {
+   "n_tokens": 300,
+   "fields_per_line": [
+    300
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "15287ddee43b90790005796307edc578e85551992b2ebbc7fd9b5f4b029ab459"
+  },
+  "shuffle_data_23_D50.txt": {
+   "n_tokens": 500,
+   "fields_per_line": [
+    500
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "333d423e33d54b7f75c2a61f98a1e7c19b52563a008f4b1c635c2b7da6ae0c6d"
+  },
+  "shuffle_data_24_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "48e137e41972e2e65876de582cfcdf4a2219ce939b42a1da4a77ee8263bca257"
+  },
+  "shuffle_data_24_D100.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    1000
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "9cb01f37f3c6246bf37fc4b96ff6e7ce406e1ecc6c2f9d52f5e85caa1d699a0d"
+  },
+  "shuffle_data_24_D20.txt": {
+   "n_tokens": 200,
+   "fields_per_line": [
+    200
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "ba201eb09637029d7ebf50af86ae9e55d3576910ddff3f9f6995cd26961f1aa6"
+  },
+  "shuffle_data_24_D30.txt": {
+   "n_tokens": 300,
+   "fields_per_line": [
+    300
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "1a3f115a8221818297f3c30fd2dc301ddaf98c04acb8daaa2b2a336aa4c53478"
+  },
+  "shuffle_data_24_D50.txt": {
+   "n_tokens": 500,
+   "fields_per_line": [
+    500
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "3b7164c45ce09652d67be9b65fb3b6adec1e6244b1d47f10327110512bbcc4e0"
+  },
+  "shuffle_data_25_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "3c4204053a9207799e5ae4a591933733618629b9edf63e7a99e921684fabd9b1"
+  },
+  "shuffle_data_25_D100.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    1000
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "2b00090851ed08ccdea3c4f29285b465795de3919ac87f6d664ab6213a2c0ccb"
+  },
+  "shuffle_data_25_D20.txt": {
+   "n_tokens": 200,
+   "fields_per_line": [
+    200
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "4f3c420a3f4e7df35f743ba48701d956cecd0856a14eb65e5b5345a61dc7d199"
+  },
+  "shuffle_data_25_D30.txt": {
+   "n_tokens": 300,
+   "fields_per_line": [
+    300
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "bcaa151406443154da7a0b58291be5d9e5af3371f05134f5a19ac1c0800b48a5"
+  },
+  "shuffle_data_25_D50.txt": {
+   "n_tokens": 500,
+   "fields_per_line": [
+    500
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "38a84a8cada5c53b33f2fa2d1ef5ad5f89af0fc0d75ff96a20aa50fb635f8da0"
+  },
+  "shuffle_data_26_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "0ac8504792a0a3675770d8a96b8e29c0ee3e45f06feee298aee631a3c318b7bd"
+  },
+  "shuffle_data_26_D100.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    1000
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "9a1cfa1d55c5cfd94c6e3ee8c33fecf30a630d51dea7bb45f1fc6c892d8a326f"
+  },
+  "shuffle_data_26_D20.txt": {
+   "n_tokens": 200,
+   "fields_per_line": [
+    200
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "7366a59c218ebe63295233b6853889680b7d48cb7960a16300ebfd3fadaa68a9"
+  },
+  "shuffle_data_26_D30.txt": {
+   "n_tokens": 300,
+   "fields_per_line": [
+    300
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "21928eb5ba6e972ca1329778faa39affe87e1ec5597208414e122171c4345b25"
+  },
+  "shuffle_data_26_D50.txt": {
+   "n_tokens": 500,
+   "fields_per_line": [
+    500
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "7da65b237a2f1ba62bf5591785a5da29c2d663fb7e86507512ca61601d69bcb8"
+  },
+  "shuffle_data_27_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "c886553efb812ea8eba33b733d308f1e21fc60d952e3929b6a057ba553264d6c"
+  },
+  "shuffle_data_27_D100.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    1000
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "6502956c1b8d1e0f51df232e3bc621a848364c40c59c608e953facae56240318"
+  },
+  "shuffle_data_27_D20.txt": {
+   "n_tokens": 200,
+   "fields_per_line": [
+    200
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "67f05ec9000edf91c3d805bec019d39cb58f8b543f92d4d331fc1daf11d3bf28"
+  },
+  "shuffle_data_27_D30.txt": {
+   "n_tokens": 300,
+   "fields_per_line": [
+    300
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "24d1082a32f22f58cb89903660aab23bc897e214cc2102804df070e316add857"
+  },
+  "shuffle_data_27_D50.txt": {
+   "n_tokens": 500,
+   "fields_per_line": [
+    500
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "771c0c3df8291a29d43d7bf6e28b604214f3b47ea7c2cd8d454624fef0f4487f"
+  },
+  "shuffle_data_28_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "87aa26e9ce96f4dd5b0f2ed5a0b73ad21409a487c4b51ba558372669cc95a495"
+  },
+  "shuffle_data_28_D100.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    1000
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "582f4a046aef671976cc9ca2b90672952d3251ae8736d31cea7d125bab04b8a3"
+  },
+  "shuffle_data_28_D20.txt": {
+   "n_tokens": 200,
+   "fields_per_line": [
+    200
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "6812e32eca3894a34d164f4588bbc161a0b35388c84d662c93ff5fb06cfa7d07"
+  },
+  "shuffle_data_28_D30.txt": {
+   "n_tokens": 300,
+   "fields_per_line": [
+    300
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "be56112e6ef525ae4fa97fc7b8c5f470eeecd95d776e4f786248a04fe1c7a339"
+  },
+  "shuffle_data_28_D50.txt": {
+   "n_tokens": 500,
+   "fields_per_line": [
+    500
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "84386685dc85832f7dec6d42d744b0fe93361a76cc2c588e4c291bbedf211e2f"
+  },
+  "shuffle_data_29_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "eafc78014ac290bb956309c4e1724ba4d09f525cd8831823e64852dc9574cf40"
+  },
+  "shuffle_data_29_D100.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    1000
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "baff0b03d8ef2925b3fcd695d7a05556e3140897bd40cf47d2ac64b8571339fa"
+  },
+  "shuffle_data_29_D30.txt": {
+   "n_tokens": 300,
+   "fields_per_line": [
+    300
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "bb6bed2d0943a7a528c67f5d94533331622df9a15b8e220ce939df8e090087e5"
+  },
+  "shuffle_data_29_D50.txt": {
+   "n_tokens": 500,
+   "fields_per_line": [
+    500
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "3ead3aac077ae9637da3b802aff13e7c59db97cd0eb6eabf8c4a56c5acad791c"
+  },
+  "shuffle_data_2_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "d2684d9c62a6b998f49900a7af75e7cc5b650f071df7bdd325116ace755ae46f"
+  },
+  "shuffle_data_2_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "0e301f84229c1c706f552513cec0bb836c929284ad9cf9e5e2699881a3c8e3d4"
+  },
+  "shuffle_data_2_D20.txt": {
+   "n_tokens": 20,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "988304ba31377e0528c476e9bee50caa02dffe164ce4b04e12fac29cc45ecd69"
+  },
+  "shuffle_data_2_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "e4eddc0b6aa12ed22efb7926e0cc7b0e238e6a7ea1f02441cf4be6889d1adde4"
+  },
+  "shuffle_data_2_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "43ed9f90dc6d23d316056444b7b9f8d38c33ef9b1e293c5a9b12ba1996ea72a9"
+  },
+  "shuffle_data_30_D10.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "120aa385570750d6907690410d7a52e13374c192008be8c41b2d269dde1d65df"
+  },
+  "shuffle_data_30_D100.txt": {
+   "n_tokens": 1000,
+   "fields_per_line": [
+    1000
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "8b369718df28b6f610c5e88d50793dbe6273eb688fbd8a3ddff700775fa14aed"
+  },
+  "shuffle_data_30_D30.txt": {
+   "n_tokens": 300,
+   "fields_per_line": [
+    300
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "8f24051f0d4503a2c7c5f1c826676cd5ac3f4a2f680fca4afa9a8e40eb784140"
+  },
+  "shuffle_data_30_D50.txt": {
+   "n_tokens": 500,
+   "fields_per_line": [
+    500
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "38c3165883de9e6d78d31d4533a92eba4b0218cb4660e5d31afcc0f05c385ec6"
+  },
+  "shuffle_data_3_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "ed898050bd711f70962c48081f7efde6908492123ea1b6e5a68048a0f5a370e4"
+  },
+  "shuffle_data_3_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "1dcb835a6bf24f133debef6ea21555e8a93a648061671cdd6c4ce4f34b192021"
+  },
+  "shuffle_data_3_D20.txt": {
+   "n_tokens": 20,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "0f61ff94e2e37d2339df45687f857cb78105918481ee010bc204638d988347d5"
+  },
+  "shuffle_data_3_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "c3164a8f750c8258abc0395b43e4eff544edebf89ac93efe50398ded5d1b391f"
+  },
+  "shuffle_data_3_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "4e44e27ad35ebcc373286da27c915384df951f701c0c8b4cb2a746de130ff7f5"
+  },
+  "shuffle_data_4_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "44960b4e762e2cbd47d508208b8cee7514e5f0b4c6bbc06dbcafdff288925350"
+  },
+  "shuffle_data_4_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "ec040a79118b9bd0ee1ec850213e98e32e66b1cf2b2d4e36761a1bdf2dd13b39"
+  },
+  "shuffle_data_4_D20.txt": {
+   "n_tokens": 20,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "cebeb51cab2d7894cae4bb7b018983d84b434a13547689d73cf84a883443f1e0"
+  },
+  "shuffle_data_4_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "6500b6d4e7e520a6b8e67bb232a64d08a6f95b770a4d6654ab5cb5bafafb3abf"
+  },
+  "shuffle_data_4_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "f4909e83be6a7653192109c52d67252d93d577242107b1e2cd92b3fb97993d47"
+  },
+  "shuffle_data_5_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "877e52ba762901aa4254448563e7de697cac19b58d99397631afc34ef5566989"
+  },
+  "shuffle_data_5_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "bdee6a7277b3c6f1d5ee46125e2d02334c07e0efac43bc218a3b5ed62275a4e1"
+  },
+  "shuffle_data_5_D20.txt": {
+   "n_tokens": 20,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "da3d901669d0ff7f696da8f09ee24df8c17f1de8fb984c505fdd81bb30aac566"
+  },
+  "shuffle_data_5_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "3551fb2b8ffe906dd3bd36b7b4f920605ae237edb81dfb4c6abfd8d4e8bb0b70"
+  },
+  "shuffle_data_5_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "a34593ef933194a9a9edbe90aa99415162e06ae3ebb17e3d20ee8ca29c9b4f9d"
+  },
+  "shuffle_data_6_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "a4b9124656ce28a08b4a0db4d07f7a74d4dfe58127717939d93267fb0ef3018f"
+  },
+  "shuffle_data_6_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "759ddbbe194966dcdc1357003f22ae2b312dbcc5e021807effa8f095e3dcacb4"
+  },
+  "shuffle_data_6_D20.txt": {
+   "n_tokens": 20,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "2109920eb046887edb34de6aa12963d7d3fab5a6e6dc8dbab8d160a0564034f1"
+  },
+  "shuffle_data_6_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "31e9e65c2c853866dd2b34a72ebf46ccb4a723848763b1e03ebad4d68f6aa1a9"
+  },
+  "shuffle_data_6_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "7e7c3bad264e2b14752c07fef5740f42b8b229330c2e96ed33c0fd087a8b2605"
+  },
+  "shuffle_data_7_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "9901d4ccd0cdbe8eca7f7efb7d3f3c17ae9229919de4d22109b20d8855d88659"
+  },
+  "shuffle_data_7_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "75ebcd6efe36cfbde604e436c582a950629f0dac603fd962626bb82b1e2bf491"
+  },
+  "shuffle_data_7_D20.txt": {
+   "n_tokens": 20,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "5c8c0bfbb7d7e92dbda3fe79617a553391b562dba7acbe31787f30497223e0e0"
+  },
+  "shuffle_data_7_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "7d86b1c679d091f86872fb7250b84e958439d0957ff53e30b8816419e5c66aa3"
+  },
+  "shuffle_data_7_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "e50848de250ad86cb98e13b6308b401c2d99a67d4edf8ee1e7a30989b9fdb7c3"
+  },
+  "shuffle_data_8_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "e8b61caf309dca14f4c51351e4daebc255fd4b79c4051d0a15a7aa229feed705"
+  },
+  "shuffle_data_8_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "a5466ea7527f01f0c8a510f52b77b322f47388bc549c49644d621f73ba714e13"
+  },
+  "shuffle_data_8_D20.txt": {
+   "n_tokens": 20,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "1863a71b3c917c96931a44577a5291742d26a756fe9bcb8a3f451b5cd4505933"
+  },
+  "shuffle_data_8_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "8e0e3414171620ea3871ce40b3d9481bbfa1f83414215bbbec3b9d335c31fcbd"
+  },
+  "shuffle_data_8_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "5749498ad050d2acde1df7ab1f8cdd2eaa29c410dc946c4884fd9f49a4770b4b"
+  },
+  "shuffle_data_9_D10.txt": {
+   "n_tokens": 10,
+   "fields_per_line": [
+    10
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "4475e78a8021628c3f199aa1fbb5457812718249b173ad32809912e07334ce73"
+  },
+  "shuffle_data_9_D100.txt": {
+   "n_tokens": 100,
+   "fields_per_line": [
+    100
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "2e842201fa599cc3428ba98e8fb295df8af3b199c98d676ba75109310cd80901"
+  },
+  "shuffle_data_9_D20.txt": {
+   "n_tokens": 20,
+   "fields_per_line": [
+    20
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "f8a488af1bb6bea386dc5de76597aab84f2eb2479a4d251b448f09da3812a3bc"
+  },
+  "shuffle_data_9_D30.txt": {
+   "n_tokens": 30,
+   "fields_per_line": [
+    30
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "9c0d08bc9c854b372839605ed03380260a669e0d6501f585d459ea4920e2b56d"
+  },
+  "shuffle_data_9_D50.txt": {
+   "n_tokens": 50,
+   "fields_per_line": [
+    50
+   ],
+   "n_lines": 1,
+   "sha256_parsed_int64": "ee1a71cccbdbf107e7df7c8ab5ff5addefe72fc7fdaaec292446deb9a655b042"
+  }
+ }
+}
