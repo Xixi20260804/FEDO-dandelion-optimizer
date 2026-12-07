@@ -1,8 +1,8 @@
 # Code and data for: Diagnosing and Repairing the Flight of the Dandelion Optimizer, with Synthetic Planning Models for Forestry Postgraduates
 
 Junke Pan, Pinhan Ren and Xinyu Cai. *Biomimetics* (MDPI), 2026. DOI of the article: to be added on publication.
-Repository: https://github.com/Xixi20260804/FEDO-dandelion-optimizer. Release v1.0.0, the version used for the
-paper, is archived on Zenodo: https://doi.org/10.5281/zenodo.24910686 (all versions: 10.5281/zenodo.24910685).
+Repository: https://github.com/Xixi20260804/FEDO-dandelion-optimizer. Release v1.1.0, the version used for the
+paper, is archived on Zenodo (all versions: https://doi.org/10.5281/zenodo.24910685); release v1.0.0: https://doi.org/10.5281/zenodo.24910686.
 Licences: code MIT (`LICENSE`); results CC BY 4.0 (`LICENSE-DATA.md`); section 10.
 
 This repository holds the code, the per-run records and the read-outs behind the paper: the Python
@@ -43,14 +43,15 @@ results/                       per-run records of the submission campaigns, summ
 figures/                       output folder of code/figs (empty in the repository)
 revision/
   code/                        revision runner (revrun.py, blocks.py), exact methods, read-outs (analyse_rev.py,
-                               analyse_r5.py, analyse_r5_runs.py, analyse_r6.py)
+                               analyse_r5.py, analyse_r5_runs.py, analyse_r6.py, analyse_r7.py, analyse_r7a.py),
+                               E15 instances and references (e15prob.py, e15_identity.py, e15_exact.py)
     revalgs/fedo_rev.py        FEDO with the two parts of PRK as separate switches (factorial variants, HTG-only)
     blind/                     blind second reading of mDO and RWDO (Section S1.3)
     portcheck/                 port check of DO, RBMO and CPO against literal transcriptions (Section S1.2)
     tests_rev/                 self-tests, CEC2014 implementation check, smoke tests
     derived/                   small helpers that compute numbers quoted in the text (list: derived/INDEX.md)
     cec14_official_build/      wrapper and build notes; the fetch script adds the official code and the DLL
-  results/                     per-run records of the revision experiments (E1-E14, E8x), summary/ read-outs, logs
+  results/                     per-run records of the revision experiments (E1-E15, E8x), summary/ read-outs, logs
   figures/make_fig6.py         Figure 6
 tools/                         fetch-and-build scripts for the official CEC material, their SHA-256 lists,
                                figure_qa/ (see section 6.3)
@@ -64,15 +65,16 @@ Where to find each part:
 | FEDO | `code/fedo/algorithms/fedo_final.py`; `revision/code/revalgs/fedo_rev.py` (PRK split into rewrite and mask; factorial variants; HTG-only); `code/fedo/algorithms/fedo.py` (development version, Section S2) |
 | Competitors | `code/fedo/algorithms/{do,gwo,woa,hho,coa,sboa,bka,rbmo,cpo,mdo,rwdo,lshade,jso,cmaes}.py`; blind second readings `revision/code/blind/{mdo_blind,rwdo_blind}.py` |
 | Benchmarks | CEC2017: `code/fedo/cec2017.py`, checks in `code/tests/{test_cec2017,cec2017_c_port,validate_official_dll}.py`; CEC2014: opfunu 1.0.1 in `code/tests/dev_cec2014.py`, official code through `revision/code/revprob.py`; origin tests: `code/experiments/diag_shift.py`, `revision/code/revprob.py` |
-| Applications | `code/fedo/problems/{dps,vgpm,baselines,_kernels}.py`; `revision/code/{exact_dps,vgpm_exact,exact_runs}.py` (MILP, bounds, local search); `revision/code/{link_rev,link_rev_x}.py` (linked assessment) |
-| Experiments | `code/experiments/{run_bench,diag_instrument,diag_shift}.py`, `chain_*.sh`, `run_fullbudget_hd.ps1`; `revision/code/{blocks,revrun,revprob,exact_runs,link_rev,link_rev_x,timing_rev,prop1_positions}.py`, `launch*.ps1` |
-| Analysis | `code/experiments/{stats,analyze,app_readout,facts,readoffs,fb_stagnation}.py`; `revision/code/{analyse_rev,analyse_r5,analyse_r5_runs,analyse_r6,revstats}.py`, `revision/code/derived/*.py` (`INDEX.md`), `revision/code/blind/analyse_blind.py`, `revision/code/portcheck/summarize.py` |
+| Applications | `code/fedo/problems/{dps,vgpm,baselines,_kernels}.py`; `revision/code/{exact_dps,vgpm_exact,exact_runs}.py` (MILP, bounds, local search); `revision/code/{link_rev,link_rev_x}.py` (linked assessment); `revision/code/e15prob.py` (E15: generator parameters and coefficients as arguments) |
+| Experiments | `code/experiments/{run_bench,diag_instrument,diag_shift}.py`, `chain_*.sh`, `run_fullbudget_hd.ps1`; `revision/code/{blocks,revrun,revprob,exact_runs,link_rev,link_rev_x,timing_rev,prop1_positions,e15_identity,e15_exact}.py`, `launch*.ps1` |
+| Analysis | `code/experiments/{stats,analyze,app_readout,facts,readoffs,fb_stagnation}.py`; `revision/code/{analyse_rev,analyse_r5,analyse_r5_runs,analyse_r6,analyse_r7,analyse_r7a,revstats}.py`, `revision/code/derived/*.py` (`INDEX.md`), `revision/code/blind/analyse_blind.py`, `revision/code/portcheck/summarize.py` |
 | Figures | `code/figs/*.py`, `revision/figures/make_fig6.py` |
 | Results | `results/`, `revision/results/` |
 
 Module docstrings and comments keep the folder names of the working copies: `_work/code` is `code/`,
 `_work/results` is `results/`, `rev1/code` is `revision/code/`, `rev1/results` is `revision/results/` and
-`rev1/draft/tmp` is `revision/code/derived/`. The port specifications that some docstrings cite
+`rev1/draft/tmp` is `revision/code/derived/` (the stored outputs of those helpers are in
+`revision/results/summary/derived/`). The port specifications that some docstrings cite
 (`specs/*.md`) are not part of this release. See `docs/RELEASE_CHANGES.md`.
 
 ## 2. Installation
@@ -94,7 +96,7 @@ Notes
 - numba on Windows needs the Microsoft C++ runtime (`msvcp140.dll`). Without the Visual C++ Redistributable,
   set `FEDO_DLL_DIR` to a folder that contains `msvcp140.dll` (`code/fedo/problems/_kernels.py`); see
   `requirements-optional.txt`.
-- BLAS threads: the revision runners (`revrun.py`, `exact_runs.py`, `link_rev.py`, `link_rev_x.py`,
+- BLAS threads: the revision runners (`revrun.py`, `exact_runs.py`, `e15_exact.py`, `link_rev.py`, `link_rev_x.py`,
   `timing_rev.py`, `prop1_positions.py`), the PowerShell launchers and `run_fullbudget_hd.ps1` set
   `OMP_NUM_THREADS`, `OPENBLAS_NUM_THREADS` and `MKL_NUM_THREADS` to 1 themselves; the port-check scripts set
   `OMP_NUM_THREADS` to 1 if it is unset; the other scripts, including the bash chains and `run_bench.py` of the
@@ -132,7 +134,7 @@ from the same build. Build notes: `code/tests/cec17_official_build/BUILD.txt`,
 The read-outs read the stored records and rewrite the read-out files listed below; two of them also run the
 optimiser: `code/experiments/app_readout.py` (linked experiment and behavioural-parameter sensitivity of the
 submission) and `revision/code/prop1_positions.py`. The campaign runners (`run_bench.py`, `revrun.py`,
-`exact_runs.py`, `run_blind_compare.py`) recompute runs and skip every cell whose record file already exists
+`exact_runs.py`, `e15_exact.py`, `run_blind_compare.py`) recompute runs and skip every cell whose record file already exists
 (move a record away to recompute it).
 
 ## 5. Reproducing the paper
@@ -198,9 +200,12 @@ the figure-QA helpers described in section 6.3.
 | 5.4 | `tables.json`, `report_rev_tables.md`, `results/summary/readoffs.md` (S: `python experiments/readoffs.py`) |
 | 5.6, 5.7 | `report_rev_tables.md`, `results/summary/fb_stagnation.md` (S: `python experiments/fb_stagnation.py`), `revision/results/summary/derived/stagnation_D.md` (R: `python derived/stagnation_D.py`) |
 | 6.1, 6.2 | `report_rev_apps.md`, `results/summary/apps_readout.json` (S: `python experiments/app_readout.py`), `facts.md` |
-| 6.3 | `report_rev_menus_random.md`, `revision/results/summary/derived/f1_compute*.txt` |
+| 6.3 | `report_rev_menus_random.md`, `revision/results/summary/derived/f1_compute*.txt`, `report_rev_r7.md` (E15, R: `python analyse_r7.py`) |
 | 6.4 | `report_rev_link.md`, `revision/results/summary/derived/f2_compute.txt` |
-| 7, 8 | numbers of Sections 3-6 and `report_rev_e12.md` |
+| 7, 8 | numbers of Sections 3-6, `report_rev_e12.md` and `report_rev_r7.md` (E15) |
+
+`report_rev_r7a.md` (R: `python analyse_r7a.py`) checks numbers of Sections 5.3, 5.7 and 6 and of Tables S14, S15, S28
+and S34 against the stored records (section 5.5).
 
 ### 5.4 Supplementary Materials
 
@@ -211,15 +216,16 @@ the figure-QA helpers described in section 6.3.
 | S1.3 blind second reading of mDO and RWDO | root, `PYTHONPATH=code`: `python revision/code/blind/run_blind_compare.py --group main` (also `sens`, `paper`, `rwsoft`, `full`); `python revision/code/blind/analyse_blind.py > revision/results/blind/summary.md`; `python revision/code/blind/check_rwdo_identity.py` | `revision/results/blind/**`, `results/cec2017/*` |
 | S2 development runs, CEC2014 | S: `python tests/dev_cec2014.py D runs spec ...`, `python tests/dev_apps.py runs spec ...`; R (after `tools/fetch_cec2014_official.py`, section 3): `python tests_rev/validate_cec2014.py`; R: `python derived/H2_cec14_summary.py` (reads the stored check); R (after the fetch script): `launch_e12.ps1`, then `python analyse_rev.py e12`; R: `python analyse_r6.py` (item 3: exact Friedman p-values of Table S7) | `results/dev/*` (summaries per function, not per run), `revision/results/cec2014_check/*`, `revision/results/E12/*`, `report_rev_e12.md` |
 | S3 origin tests | R: `python analyse_rev.py origin`, `python prop1_positions.py` | `E2a`, `E2b`, `results/diag_shift` |
-| S4 factorial ablation, FEDO vs HTG-only | R: `python analyse_rev.py fac origin e3`, `derived/C_*.py` | `E1`, `results/ablation`, `results/cec2017`, `E5`, `E4a` |
-| S5 further benchmark results | S: `python experiments/facts.py` (`tables.json["appendix_errors"]`, `["group_ranks_main"]`, `["fullbudget"]`); S: `fig_cec.py box100 heat wtl`; R: `python analyse_rev.py tables`; S: `python experiments/fb_stagnation.py`; R: `python derived/stagnation_D.py`; R: `python analyse_r6.py` (item 2: M+H rows of Tables S28 and S29) | `results/cec2017`, `results/fullbudget`, `revision/results/E5`; M+H: `revision/results/E1`, `E13e` |
-| S6 applications | R: `launch_exact.ps1` (`exact_runs.py --set named`, `--set menus random weights`); R: `python analyse_rev.py apps`, `python analyse_rev.py menus random`; S: `python experiments/app_readout.py`, `python experiments/facts.py` | `revision/results/exact/**`, `E4a`, `E4b`, `E6`, `E7a`, `E7b`, `results/apps*`, `results/dev` |
+| S4 factorial ablation, FEDO vs HTG-only | R: `python analyse_rev.py fac origin e3`, `derived/C_*.py`; R: `python analyse_r7a.py` (item 2: FEDO vs HTG-only at D = 100, Tables S14 and S15) | `E1`, `results/ablation`, `results/cec2017`, `E5`, `E4a` |
+| S5 further benchmark results | S: `python experiments/facts.py` (`tables.json["appendix_errors"]`, `["group_ranks_main"]`, `["fullbudget"]`); S: `fig_cec.py box100 heat wtl`; R: `python analyse_rev.py tables`; S: `python experiments/fb_stagnation.py`; R: `python derived/stagnation_D.py`; R: `python analyse_r6.py` (item 2: M+H rows of Tables S28 and S29); R: `python analyse_r7a.py` (item 1: exact medians of Table S28) | `results/cec2017`, `results/fullbudget`, `revision/results/E5`; M+H: `revision/results/E1`, `E13e` |
+| S6 applications | R: `launch_exact.ps1` (`exact_runs.py --set named`, `--set menus random weights`); R: `python analyse_rev.py apps`, `python analyse_rev.py menus random`; S: `python experiments/app_readout.py`, `python experiments/facts.py`; E15 (section 5.5): R: `launch_e15.ps1`, `python e15_identity.py`, `python analyse_r7.py`; R: `python analyse_r7a.py` (items 3-5: Table S34, warm start with E14, DPS-3 all-pathways MILP) | `revision/results/exact/**`, `E4a`, `E4b`, `E6`, `E7a`, `E7b`, `E15`, `results/apps*`, `results/dev` |
 | S7 run times in a single process | R: `python timing_rev.py` (started by `launch_after.ps1`), then `python analyse_rev.py e10 time`; R: `python derived/r4D_e10_numbers.py`, `derived/r4D_apps_order.py`, `derived/e10_repro.py`, `derived/r4D_threads_exact.py default` (and `one`), `derived/r4D_threads_tiny.py default` (and `one`) | `revision/results/E10/` (`times.jsonl`, `exact_named.json`), `report_rev_e10_time.md`, `summary/derived/r4D_*` |
 
-### 5.5 Last checks of the revision (E13, E14, E8x) and analyses of stored records
+### 5.5 Last checks of the revision (E13, E14, E8x, E15) and analyses of stored records
 
-Three blocks were added at the end of the revision. They use the existing code and the seeds of the matching
-earlier blocks, change no parameter of FEDO and are reported whatever their outcome (`revision/code/blocks.py`):
+Four blocks were added at the end of the revision. They change no parameter of FEDO and are reported whatever
+their outcome (`revision/code/blocks.py`). The first three use the existing code and the seeds of the matching
+earlier blocks:
 
 - E13a-E13e: the factorial variant M+H (`fedo_rev` with the rewrite off, mask and HTG on, IDS off; folder
   `fedo_rev_rewrite-False_mask-True_htg-True_ids-False`) through the protocols used for HTG-only: fixed-box
@@ -231,6 +237,55 @@ earlier blocks, change no parameter of FEDO and are reported whatever their outc
   `link_rev_x.py` matches their plans as `link_rev.py` does, with plan indices from 1000, so its matching seeds
   differ from those of `link_records.json`, which is unchanged.
 
+E15 varies generator parameters and model coefficients that the other experiments keep at their defaults, one at
+a time and at two levels each, on the three size-3 random instances of E7b (DPSr3-1301 to 1303, 80 students;
+VGPMr3-2301 to 2303, 120 graduates in 12 regions), with the six optimisers of E7b (FEDO, DO, HTG-only, L-SHADE,
+jSO, CMA-ES), 10 runs of 30,000 FEs per optimiser and cell, and the seeds `app_seed(cell, r)`. A cell is the
+instance name, `_`, the argument and its value (for example `DPSr3-1301_rho_rep0.35`). The levels are half and
+double the default; where doubling leaves the valid range, 1.5 times the default, capped at the bound of the
+range; a share within a mix stays inside (0, 1) and the other shares keep their ratios; seats per graduate are
+the one exception (1.0 and 1.3). The design was written before any E15 run.
+
+| Problem | Quantity (argument of `e15prob.py`) | Default | Levels |
+|---|---|---|---|
+| DPS | repetition factor (`rho_rep`) | 0.70 | 0.35, 1.0 |
+| DPS | prerequisite a_min (`pk_min`) | 0.45 | 0.225, 0.90 |
+| DPS | factor of the laboratory-research gain below a_min (`lr_pen`) | 0.5 | 0.25, 1.0 |
+| DPS | gains g_k as a whole (`g_scale`) | x1 | x0.5, x1.5 |
+| DPS | half-width of the learning efficiencies U(1 - h, 1 + h) (`u_half`) | 0.3 | 0.15, 0.6 |
+| DPS | share of non-forestry entrants (`cross_p`) | 0.30 | 0.15, 0.60 |
+| DPS | destination share of public agency or forest farm (`goal_ag`) | 0.50 | 0.25, 0.75 |
+| DPS | seat shares of LR, FP, TE, IE and II as a whole (`seat_scale`) | x1 | x0.5, x2 |
+| DPS | requirement growth above 0.40, r - 0.40, capped at 1 (`req_c`) | x1 | x0.5, x1.5 |
+| VGPM | b0, b1, b2, b4 (`b0`, `b1`, `b2`, `b4`) | -0.5, 2.0, 1.0, 3.0 | half and double each |
+| VGPM | premium of county and remote posts in the public-value weights (`v_prem`) | x1 | x0.5, x2 |
+| VGPM | public-post bonus of the sector preferences (`pub_bonus`) | 0.15 | 0.075, 0.30 |
+| VGPM | seats per graduate (`seats_pg`) | 1.15 | 1.0, 1.3 |
+| VGPM | share of public-agency or forest-farm posts (`post_ag`) | 0.50 | 0.25, 0.75 |
+| VGPM | remote regions of the 12 (`remote_x`, factor of 4) | 4 | 2, 8 |
+
+Not varied: the social values and the public-value weights as a whole (scaling either equals scaling lam_v or
+w_v, menus and lists included, which E7b covers); zeta, b3, b5, the weights and the lengths (varied elsewhere);
+the Dirichlet concentration of the sector preferences (a change would shift every later random draw); and the
+remaining constants of the generators. `e15prob.py` builds the instances with two subclasses of the study classes
+that repeat their constructors with the same random-number calls in the same order and take the hard-coded
+constants as arguments (for seats per graduate, seats are removed from the default positions or positions are
+appended with a separate generator, so the graduates and the default positions keep their draws). With every
+argument at its default the instance equals the study instance bit for bit, and each setting changes only the
+intended quantity and what follows from it by the model's rules (`e15_identity.py`, output
+`revision/results/E15/identity_check.txt`). References per cell (`e15_exact.py`): DPS, the four rules (the two
+that plan use the cell's gains and prerequisite factor) and the MILP over the menus (600 s, as E7b); VGPM, the three rules, the local search
+started from the hardship-premium placement and the simple upper bound (the VGPM MILP was not run).
+
+One deviation from the design: on `DPSr3-1303_goal_ag0.25` the solver behind the menu MILP (HiGHS in
+`scipy.optimize.milp`) stopped the process with Windows error 0xc0000374 (heap corruption) twice, in the pool and
+when the cell was re-run alone (`derived/r7_ref_one.py`; its error output is
+`revision/results/summary/derived/r7_ref_one_log.txt.err`). The launcher was then stopped by hand, so
+`done_e15.txt` was not written (`log_e15_steps.txt`, last line), and the record of that cell holds the four rules
+only (`python e15_exact.py --rules_only DPSr3-1303_goal_ag0.25 --note "..."`); its reference is the best rule. The
+record, the steps log and the read-out give the working-copy path of the error output
+(`rev1/draft/tmp/r7_ref_one_log.txt`; section 1).
+
 | Step | Command (R) | Output |
 |---|---|---|
 | Runs | `powershell -File launch_r5.ps1` (`revrun.py --blocks E13a E13b E13c E13d E14 E8x E13e --workers 10`, then `link_rev_x.py --workers 8`) | `revision/results/{E13a,...,E13e,E14,E8x}/`, `E8_link/link_records_x.json`, `log_r5.txt`, `log_r5_steps.txt`, `log_link_x.txt`, `done_r5.txt` |
@@ -238,6 +293,11 @@ earlier blocks, change no parameter of FEDO and are reported whatever their outc
 | Analyses of stored records (no optimiser run; items a-m) | `python analyse_r5.py` | `report_rev_r5_stored.md`, `facts_rev_r5_stored.json` |
 | Further analyses of stored records (no optimiser run; items 1-3) | `python analyse_r6.py` | `report_rev_r6.md`, `facts_rev_r6.json` |
 | Best runs of M+H and E14 | `python derived/r5E_mh_best.py` | `summary/derived/r5E_mh_best.txt` |
+| E15 instances checked (no optimiser run) | `python e15_identity.py` | `revision/results/E15/identity_check.{txt,json}` |
+| E15 runs and references | `powershell -File launch_e15.ps1` (`revrun.py --blocks E15 --workers 6 --low`, then `e15_exact.py --workers 6`) | `revision/results/E15/<optimiser>/`, `E15/reference/`, `log_e15.txt`, `log_e15_ref.txt`, `log_e15_steps.txt` |
+| E15 spot check (four runs repeated in one process) | `python derived/r7_repro_check.py` | printed |
+| Read-out of E15 | `python analyse_r7.py` | `report_rev_r7.md`, `facts_rev_r7.json` |
+| Checks of quoted numbers on stored records (no optimiser run; items 1-5) | `python analyse_r7a.py` | `report_rev_r7a.md`, `facts_rev_r7a.json` |
 
 The stored `report_rev_r5_stored.md` was written after `link_records_x.json` existed, so item h (bootstrap of
 the deployed plans of the linked assessment) covers all six optimisers: FEDO, L-SHADE, jSO, CMA-ES, SBOA and CPO.
@@ -249,6 +309,21 @@ read-out was written, without the values it adds). The inputs of the comparisons
 before `link_records_x.json` existed and a separate computation of item h) are not included, so a re-run from this
 repository reports the six-optimiser counts of item 1 without the comparison and reproduces items 2 and 3 apart
 from the lines that print source paths.
+
+`analyse_r7.py` gives, per E15 cell, the six means and SDs, FEDO's rank and the references; per setting, the
+means over the three instances; the counts of cells in which FEDO has the highest mean; the same for the base
+instances (E7a); and the plan quantities of the plan tables of Section S6 for FEDO's best run and the reference
+plan (the read-out names them Tables S49 and S50, their numbers when it was written). It is
+descriptive (no test; three instances per setting). `analyse_r7a.py` checks numbers quoted in the paper with the
+code of the read-outs that produced them: (1) the exact medians of Table S28 (multiples of 1/200; three lie
+half-way between two printed values) and the algorithms whose median stagnant share stays at 0.02 or less;
+(2) FEDO against HTG-only at D = 100 at both budgets, unadjusted and after Holm in every family used; (3) the
+cold-start comparisons with M+H and with the 13 other optimisers (Table S34); (4) the warm-start gap closed with
+the best site in the hub pool (E14); (5) status, bound and gap of the DPS-3 all-pathways MILP. Items 1-3 compare
+with the table rows stored in `revision/results/summary/derived/analyse_r7a_table_rows.json` (the rows as they
+stood when the read-out was written; two Table S28 cells were changed afterwards to the round-half-up print that
+item 1 gives). Re-run from a copy of this repository, `e15_identity.py` and `analyse_r7.py` rewrite their outputs
+byte for byte, and `analyse_r7a.py` reproduces its read-out apart from the lines that print source paths.
 
 ## 6. Recomputing the runs
 
@@ -280,6 +355,8 @@ parallel worker processes; the worker count is the one in the stored command whe
 | E10, single-process timing (`log_after.txt`, `log_e10.txt`) | 3,288 timed runs and the exact methods on the named instances | 1 process | about 1.7 h |
 | E13a-E13e, E14, E8x (`log_r5.txt`, `log_r5_steps.txt`) | 184 / 5,160 | 10 | about 1.4 h |
 | E8x linked assessment (`log_link_x.txt`) | 360 plans | 8 | about 2 min |
+| E15 (`log_e15.txt`, `log_e15_steps.txt`) | 648 / 6,480 | 6 | about 57 min |
+| E15 references (`log_e15_ref.txt`) | 108 cells | 6 | 7.0 min for 107 cells; one cell crashed (section 5.5) |
 | Blind reading, group `full` (`revision/results/blind/log_full.txt`) | 10,440 runs | - | about 50 min |
 
 Single runs: the mean time per CEC2017 run (30,000 FEs, campaign conditions) is between 0.31 s (jSO) and
@@ -296,7 +373,8 @@ As stated in the Data Availability Statement of the paper:
 - Application runs: 7,000,000 + 1000 x (CRC-32 of the instance or setting label modulo 1000) + run number.
 - Synthetic instances: DPS-1 to DPS-4: 101-104; VGPM-1 to VGPM-4: 201-204; random DPS instances, five per
   size: 1101-1105, 1201-1205, 1301-1305 and 1401-1405; random VGPM instances: 2101-2105, 2201-2205, 2301-2305
-  and 2401-2405; weight settings: DPS 1301-1303 and VGPM 2301-2303; linked experiment: 303 for the DPS-3
+  and 2401-2405; weight settings and E15: DPS 1301-1303 and VGPM 2301-2303 (for 1.0 and 1.3 seats per graduate,
+  E15 removes seats or adds positions with `numpy.random.default_rng([seed, 15])`); linked experiment: 303 for the DPS-3
   cohort and 3301-3305 for the cohorts of DPS instances 1301-1305; development instances used only during
   design: DPS-dev 902 and VGPM-dev 903.
 - The seeds of all other runs are set in the scripts (for example the rotations of the origin-test functions,
@@ -330,7 +408,7 @@ To reproduce a stored value bit for bit, use the thread setting of the run that 
   the bash chains and `run_bench.py`, which do not set the thread variables, so the default BLAS thread count
   of the installed NumPy was used (the count itself was not recorded). For the 30,000-FE campaign this was
   confirmed by the re-runs described below, made on a machine with 12 logical processors.
-- Full-budget runs 1-10 at D = 50 and 100 (`run_fullbudget_hd.ps1`) and every revision block (E1-E14, E8x,
+- Full-budget runs 1-10 at D = 50 and 100 (`run_fullbudget_hd.ps1`) and every revision block (E1-E15, E8x,
   exact methods, linked assessments, E10): one BLAS thread, set by the scripts themselves.
 
 The single-process timing experiment E10 (one BLAS thread) re-ran runs 1-3 of the 15 algorithms of Tables 6 and 8
@@ -373,19 +451,22 @@ Paths:
   fraction followed by the same nine series; `np.savez_compressed`).
 - `results/dev/`: development runs of Section S2, stored as per-function summaries.
 - `revision/results/<block>/<algorithm spec>/<cell>.npz`: blocks E1, E2a, E2b, E4a, E4b, E5, E6, E7a, E7b, E8,
-  E12, E13a-E13e, E14, E8x (`revision/code/blocks.py` defines every cell); specs with parameters are written as
+  E12, E13a-E13e, E14, E8x, E15 (`revision/code/blocks.py` defines every cell); specs with parameters are written as
   `fedo_rev_rewrite-<b>_mask-<b>_htg-<b>_ids-<b>` (HTG-only is `rewrite-False_mask-False_htg-True_ids-False`,
   M+H `rewrite-False_mask-True_htg-True_ids-False`) or `fedo_final_elite_hub-True` (E14); warm-started cells
   end in `-seeded`.
 - `revision/results/exact/{named,menus,random,weights}/<instance>.json`: one JSON record per instance from
   `exact_runs.py`; `revision/results/E8_link/link_records.json` and `link_records_x.json`: one record per plan
   from `link_rev.py` and `link_rev_x.py`.
+- `revision/results/E15/reference/<cell>.json`: one JSON record per E15 cell from `e15_exact.py` (rules; DPS menu
+  MILP; VGPM local search and simple upper bound; plans); `E15/identity_check.{txt,json}`: output of
+  `e15_identity.py`.
 - `revision/results/E10/times.jsonl`: one JSON line per timed run or item of E10 (`timing_rev.py`);
   `E10/exact_named.json`: the exact and problem-specific methods on the named instances, timed in one process.
 - `revision/results/blind/<group>/<configuration>/F<f>_D<D>.npz`, `summary.{md,json}`.
 - `revision/code/portcheck/out/`: JSON results and logs of the port check.
-- `log_*.txt`: campaign logs (progress, elapsed time). Local paths in seven logs were replaced by `<repo>`,
-  `<python>`, `<opfunu>` and `<download>` (`docs/RELEASE_CHANGES.md`).
+- `log_*.txt`: campaign logs (progress, elapsed time). Local paths in eight logs and one error output were
+  replaced by `<repo>`, `<python>`, `<venv>`, `<opfunu>` and `<download>` (`docs/RELEASE_CHANGES.md`).
 
 ## 8. Citation
 
@@ -412,8 +493,14 @@ Planning Models for Forestry Postgraduates. *Biomimetics* **2026**. DOI: to be a
   release 1.0.5 (#114680) are identical to the mirror copies apart from line endings
   (`revision/code/portcheck/compare_do_release.py`, result in `revision/code/portcheck/out/do_release_compare.txt`);
   the MATLAB files themselves are not included.
-- Release v1.0.0 (2026-12-07) is the version used for the paper; the licence files, `.zenodo.json` and the DO
-  comparison were added for it (`docs/RELEASE_CHANGES.md`, section 8).
+- Release v1.0.0 (2026-12-07) added the licence files, `.zenodo.json` and the DO comparison
+  (`docs/RELEASE_CHANGES.md`, section 8).
+- Release v1.1.0 (2026-12-07), the version used for the paper, adds E15 (section 5.5: the records, the references,
+  the logs, the instance wrapper `e15prob.py` with its check `e15_identity.py`, the launcher and the read-out
+  `analyse_r7.py`) and the checks of quoted numbers `analyse_r7a.py` (`docs/RELEASE_CHANGES.md`, section 9). One
+  E15 reference cell, `DPSr3-1303_goal_ag0.25`, has the rules only, because the MILP solver stopped the process
+  (section 5.5). Re-running `e15_identity.py` and `analyse_r7.py` from this repository reproduces their outputs byte
+  for byte; `analyse_r7a.py` reproduces its read-out apart from the lines that print source paths.
 
 ## 10. Licence
 

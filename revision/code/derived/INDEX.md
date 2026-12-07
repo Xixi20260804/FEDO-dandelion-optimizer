@@ -3,7 +3,8 @@
 Small scripts that compute numbers quoted in the paper or in the Supplementary Materials from the stored
 records and read-outs. Run them from this folder (`python <name>.py`). They find their inputs relative to the
 script (no absolute paths). Helpers that write a file put it in `revision/results/summary/derived/`, where the
-stored copy is; the others only print. Only the three thread checks run an optimiser. Docstrings keep the
+stored copy is; the others only print. Only the three thread checks and `r7_repro_check.py` run an optimiser;
+`r7_ref_one.py` runs the reference methods of one E15 cell. Docstrings keep the
 folder names of the working copies (README, section 1); the release changes are listed in
 `docs/RELEASE_CHANGES.md`.
 
@@ -31,6 +32,8 @@ folder names of the working copies (README, section 1); the release changes are 
 | `r4D_threads_exact.py`, `r4D_threads_tiny.py` | the same at bit level: the six cells of `e10_threads.py`, and two D = 100 runs each of jSO, L-SHADE and CMA-ES whose E10 error differs by less than a relative 1e-9; run the optimiser | `python <name>.py default` or `one` | `r4D_threads.txt` (stored printout of both scripts in both modes) |
 | `H2_cec14_summary.py` | Section S2: summary of the CEC2014 implementation check | `cec2014_check/validate_cec2014.json` | printed |
 | `H2_opt_check.py` | Section S2: largest difference between 100 f and the value at the opfunu optimum, for opfunu and the official CEC2014 code | as above | printed |
+| `r7_repro_check.py` | E15: four runs (FEDO, CMA-ES and L-SHADE on DPS and VGPM cells) repeated in one process with one BLAS thread and compared with the stored records (final value and best solution); runs the optimiser | E15 records, `blocks.py`, `revrun.py` | printed |
+| `r7_ref_one.py` | E15: one reference cell of `e15_exact.py` re-run alone in one process with `faulthandler` on (`python r7_ref_one.py <cell>`; the cell is skipped while its record exists). Run on `DPSr3-1303_goal_ag0.25`, whose menu MILP had stopped a pool worker: the solver stopped this process too | instance from `blocks.py` | printed; the stored output of that run is `r7_ref_one_log.txt` (printed output, empty) and `r7_ref_one_log.txt.err` (error output: Windows fatal exception 0xc0000374 inside `scipy.optimize.milp`) |
 
 Not included: scripts that only edited the working specifications or the manuscript, word counters, and
 independent checkers that recompute numbers already printed by the read-outs.

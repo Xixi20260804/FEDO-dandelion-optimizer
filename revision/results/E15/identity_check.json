@@ -1,0 +1,2855 @@
+{
+ "identity": {
+  "DPSr3-1301": {
+   "compared": [
+    "L",
+    "N",
+    "T",
+    "a0",
+    "cap",
+    "dim",
+    "gap0",
+    "goal",
+    "menu",
+    "menu_score",
+    "p",
+    "req",
+    "rot",
+    "u"
+   ],
+   "differing": [],
+   "extra": [
+    "Gm",
+    "cross",
+    "e15",
+    "goal_share",
+    "goals"
+   ],
+   "f_decode_identical": true,
+   "bounds_identical": true,
+   "max_abs_f_diff": 0.0,
+   "ok": true
+  },
+  "VGPMr3-2301": {
+   "compared": [
+    "F",
+    "G",
+    "L",
+    "M",
+    "N",
+    "P",
+    "Q",
+    "_seed",
+    "a",
+    "active",
+    "cand",
+    "cap",
+    "dim",
+    "expect",
+    "global_order",
+    "logit0",
+    "p",
+    "pref",
+    "region",
+    "region_seats",
+    "remote",
+    "req",
+    "rot",
+    "salary",
+    "sector",
+    "seed_rule",
+    "seed_z",
+    "static",
+    "value",
+    "will"
+   ],
+   "differing": [],
+   "extra": [
+    "e15",
+    "n_default_positions",
+    "post_share"
+   ],
+   "f_decode_identical": true,
+   "bounds_identical": true,
+   "max_abs_f_diff": 0.0,
+   "ok": true
+  },
+  "DPSr3-1302": {
+   "compared": [
+    "L",
+    "N",
+    "T",
+    "a0",
+    "cap",
+    "dim",
+    "gap0",
+    "goal",
+    "menu",
+    "menu_score",
+    "p",
+    "req",
+    "rot",
+    "u"
+   ],
+   "differing": [],
+   "extra": [
+    "Gm",
+    "cross",
+    "e15",
+    "goal_share",
+    "goals"
+   ],
+   "f_decode_identical": true,
+   "bounds_identical": true,
+   "max_abs_f_diff": 0.0,
+   "ok": true
+  },
+  "VGPMr3-2302": {
+   "compared": [
+    "F",
+    "G",
+    "L",
+    "M",
+    "N",
+    "P",
+    "Q",
+    "_seed",
+    "a",
+    "active",
+    "cand",
+    "cap",
+    "dim",
+    "expect",
+    "global_order",
+    "logit0",
+    "p",
+    "pref",
+    "region",
+    "region_seats",
+    "remote",
+    "req",
+    "rot",
+    "salary",
+    "sector",
+    "seed_rule",
+    "seed_z",
+    "static",
+    "value",
+    "will"
+   ],
+   "differing": [],
+   "extra": [
+    "e15",
+    "n_default_positions",
+    "post_share"
+   ],
+   "f_decode_identical": true,
+   "bounds_identical": true,
+   "max_abs_f_diff": 0.0,
+   "ok": true
+  },
+  "DPSr3-1303": {
+   "compared": [
+    "L",
+    "N",
+    "T",
+    "a0",
+    "cap",
+    "dim",
+    "gap0",
+    "goal",
+    "menu",
+    "menu_score",
+    "p",
+    "req",
+    "rot",
+    "u"
+   ],
+   "differing": [],
+   "extra": [
+    "Gm",
+    "cross",
+    "e15",
+    "goal_share",
+    "goals"
+   ],
+   "f_decode_identical": true,
+   "bounds_identical": true,
+   "max_abs_f_diff": 0.0,
+   "ok": true
+  },
+  "VGPMr3-2303": {
+   "compared": [
+    "F",
+    "G",
+    "L",
+    "M",
+    "N",
+    "P",
+    "Q",
+    "_seed",
+    "a",
+    "active",
+    "cand",
+    "cap",
+    "dim",
+    "expect",
+    "global_order",
+    "logit0",
+    "p",
+    "pref",
+    "region",
+    "region_seats",
+    "remote",
+    "req",
+    "rot",
+    "salary",
+    "sector",
+    "seed_rule",
+    "seed_z",
+    "static",
+    "value",
+    "will"
+   ],
+   "differing": [],
+   "extra": [
+    "e15",
+    "n_default_positions",
+    "post_share"
+   ],
+   "f_decode_identical": true,
+   "bounds_identical": true,
+   "max_abs_f_diff": 0.0,
+   "ok": true
+  }
+ },
+ "settings": {
+  "DPSr3-1301_rho_rep0.35": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['rho_rep']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_rho_rep1": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['rho_rep']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_pk_min0.225": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['pk_min']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_pk_min0.9": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['pk_min']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_lr_pen0.25": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['lr_pen']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_lr_pen1": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['lr_pen']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_g_scale0.5": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['g_scale']"
+   },
+   {
+    "check": "gains scaled",
+    "ok": true,
+    "detail": "max G 0.150"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_g_scale1.5": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['g_scale']"
+   },
+   {
+    "check": "gains scaled",
+    "ok": true,
+    "detail": "max G 0.450"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_u_half0.15": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['u']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['u_half']"
+   },
+   {
+    "check": "same uniform draws rescaled",
+    "ok": true,
+    "detail": "max |(u'-1)/h' - (u-1)/h| = 1.6e-15; range 0.850-1.149"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_u_half0.6": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['u']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['u_half']"
+   },
+   {
+    "check": "same uniform draws rescaled",
+    "ok": true,
+    "detail": "max |(u'-1)/h' - (u-1)/h| = 7.8e-16; range 0.402-1.598"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_cross_p0.15": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['a0', 'cross', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['cross_p']"
+   },
+   {
+    "check": "only PK of students whose entrant status changed",
+    "ok": true,
+    "detail": "entrants 32 -> 14"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_cross_p0.6": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['a0', 'cross', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['cross_p']"
+   },
+   {
+    "check": "only PK of students whose entrant status changed",
+    "ok": true,
+    "detail": "entrants 32 -> 48"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_goal_ag0.25": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['goal', 'goal_share', 'req', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['goal_ag']"
+   },
+   {
+    "check": "goals change only by the share; requirement follows the goal",
+    "ok": true,
+    "detail": "agency/enterprise/institute/industry [29, 18, 19, 14] -> [14, 23, 20, 23]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_goal_ag0.75": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['goal', 'goal_share', 'req', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['goal_ag']"
+   },
+   {
+    "check": "goals change only by the share; requirement follows the goal",
+    "ok": true,
+    "detail": "agency/enterprise/institute/industry [29, 18, 19, 14] -> [50, 16, 7, 7]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_seat_scale0.5": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['cap']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['seat_scale']"
+   },
+   {
+    "check": "menus unchanged (built without seat limits)",
+    "ok": true,
+    "detail": "seats LR/FP/TE/IE/II [24, 24, 16, 12, 16] -> [12, 12, 8, 6, 8]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_seat_scale2": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['cap']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['seat_scale']"
+   },
+   {
+    "check": "menus unchanged (built without seat limits)",
+    "ok": true,
+    "detail": "seats LR/FP/TE/IE/II [24, 24, 16, 12, 16] -> [48, 48, 32, 24, 32]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_req_c0.5": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['goals', 'req', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['req_c']"
+   },
+   {
+    "check": "requirements follow the rule",
+    "ok": true,
+    "detail": "profile range 0.425-0.625; entries at 1.0: 0"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1301_req_c1.5": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['goals', 'req', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['req_c']"
+   },
+   {
+    "check": "requirements follow the rule",
+    "ok": true,
+    "detail": "profile range 0.475-1.000; entries at 1.0: 2"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_rho_rep0.35": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['rho_rep']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_rho_rep1": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['rho_rep']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_pk_min0.225": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['pk_min']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_pk_min0.9": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['pk_min']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_lr_pen0.25": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['lr_pen']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_lr_pen1": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['lr_pen']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_g_scale0.5": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['g_scale']"
+   },
+   {
+    "check": "gains scaled",
+    "ok": true,
+    "detail": "max G 0.150"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_g_scale1.5": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['g_scale']"
+   },
+   {
+    "check": "gains scaled",
+    "ok": true,
+    "detail": "max G 0.450"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_u_half0.15": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['u']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['u_half']"
+   },
+   {
+    "check": "same uniform draws rescaled",
+    "ok": true,
+    "detail": "max |(u'-1)/h' - (u-1)/h| = 1.6e-15; range 0.851-1.150"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_u_half0.6": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['u']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['u_half']"
+   },
+   {
+    "check": "same uniform draws rescaled",
+    "ok": true,
+    "detail": "max |(u'-1)/h' - (u-1)/h| = 7.8e-16; range 0.403-1.599"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_cross_p0.15": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['a0', 'cross', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['cross_p']"
+   },
+   {
+    "check": "only PK of students whose entrant status changed",
+    "ok": true,
+    "detail": "entrants 23 -> 9"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_cross_p0.6": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['a0', 'cross', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['cross_p']"
+   },
+   {
+    "check": "only PK of students whose entrant status changed",
+    "ok": true,
+    "detail": "entrants 23 -> 47"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_goal_ag0.25": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['goal', 'goal_share', 'req', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['goal_ag']"
+   },
+   {
+    "check": "goals change only by the share; requirement follows the goal",
+    "ok": true,
+    "detail": "agency/enterprise/institute/industry [42, 11, 9, 18] -> [18, 26, 11, 25]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_goal_ag0.75": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['goal', 'goal_share', 'req', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['goal_ag']"
+   },
+   {
+    "check": "goals change only by the share; requirement follows the goal",
+    "ok": true,
+    "detail": "agency/enterprise/institute/industry [42, 11, 9, 18] -> [55, 7, 9, 9]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_seat_scale0.5": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['cap']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['seat_scale']"
+   },
+   {
+    "check": "menus unchanged (built without seat limits)",
+    "ok": true,
+    "detail": "seats LR/FP/TE/IE/II [24, 24, 16, 12, 16] -> [12, 12, 8, 6, 8]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_seat_scale2": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['cap']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['seat_scale']"
+   },
+   {
+    "check": "menus unchanged (built without seat limits)",
+    "ok": true,
+    "detail": "seats LR/FP/TE/IE/II [24, 24, 16, 12, 16] -> [48, 48, 32, 24, 32]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_req_c0.5": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['goals', 'req', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['req_c']"
+   },
+   {
+    "check": "requirements follow the rule",
+    "ok": true,
+    "detail": "profile range 0.425-0.625; entries at 1.0: 0"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1302_req_c1.5": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['goals', 'req', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['req_c']"
+   },
+   {
+    "check": "requirements follow the rule",
+    "ok": true,
+    "detail": "profile range 0.475-1.000; entries at 1.0: 2"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_rho_rep0.35": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['rho_rep']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_rho_rep1": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['rho_rep']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_pk_min0.225": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['pk_min']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_pk_min0.9": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['pk_min']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_lr_pen0.25": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['lr_pen']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_lr_pen1": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['lr_pen']"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_g_scale0.5": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['g_scale']"
+   },
+   {
+    "check": "gains scaled",
+    "ok": true,
+    "detail": "max G 0.150"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_g_scale1.5": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['g_scale']"
+   },
+   {
+    "check": "gains scaled",
+    "ok": true,
+    "detail": "max G 0.450"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_u_half0.15": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['u']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['u_half']"
+   },
+   {
+    "check": "same uniform draws rescaled",
+    "ok": true,
+    "detail": "max |(u'-1)/h' - (u-1)/h| = 1.6e-15; range 0.850-1.150"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_u_half0.6": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['u']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['u_half']"
+   },
+   {
+    "check": "same uniform draws rescaled",
+    "ok": true,
+    "detail": "max |(u'-1)/h' - (u-1)/h| = 7.8e-16; range 0.401-1.599"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_cross_p0.15": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['a0', 'cross', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['cross_p']"
+   },
+   {
+    "check": "only PK of students whose entrant status changed",
+    "ok": true,
+    "detail": "entrants 29 -> 14"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_cross_p0.6": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['a0', 'cross', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['cross_p']"
+   },
+   {
+    "check": "only PK of students whose entrant status changed",
+    "ok": true,
+    "detail": "entrants 29 -> 51"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_goal_ag0.25": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['goal', 'goal_share', 'req', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['goal_ag']"
+   },
+   {
+    "check": "goals change only by the share; requirement follows the goal",
+    "ok": true,
+    "detail": "agency/enterprise/institute/industry [45, 15, 10, 10] -> [27, 23, 14, 16]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_goal_ag0.75": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['goal', 'goal_share', 'req', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['goal_ag']"
+   },
+   {
+    "check": "goals change only by the share; requirement follows the goal",
+    "ok": true,
+    "detail": "agency/enterprise/institute/industry [45, 15, 10, 10] -> [61, 9, 3, 7]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_seat_scale0.5": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['cap']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['seat_scale']"
+   },
+   {
+    "check": "menus unchanged (built without seat limits)",
+    "ok": true,
+    "detail": "seats LR/FP/TE/IE/II [24, 24, 16, 12, 16] -> [12, 12, 8, 6, 8]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_seat_scale2": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['cap']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['seat_scale']"
+   },
+   {
+    "check": "menus unchanged (built without seat limits)",
+    "ok": true,
+    "detail": "seats LR/FP/TE/IE/II [24, 24, 16, 12, 16] -> [48, 48, 32, 24, 32]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_req_c0.5": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['goals', 'req', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['req_c']"
+   },
+   {
+    "check": "requirements follow the rule",
+    "ok": true,
+    "detail": "profile range 0.425-0.625; entries at 1.0: 0"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "DPSr3-1303_req_c1.5": [
+   {
+    "check": "generator arrays changed only as intended",
+    "ok": true,
+    "detail": "changed: ['goals', 'req', 'gap0']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['req_c']"
+   },
+   {
+    "check": "requirements follow the rule",
+    "ok": true,
+    "detail": "profile range 0.475-1.000; entries at 1.0: 2"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_b0-0.25": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b0']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_b0-1": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b0']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_b11": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b1']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_b14": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b1']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_b20.5": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b2']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_b22": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b2']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_b41.5": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b4']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_b46": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b4']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_v_prem0.5": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['value']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['v_prem']"
+   },
+   {
+    "check": "urban values unchanged, others follow the rule",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_v_prem2": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['value']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['v_prem']"
+   },
+   {
+    "check": "urban values unchanged, others follow the rule",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_pub_bonus0.075": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: ['pref']"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['pub_bonus']"
+   },
+   {
+    "check": "fit unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_pub_bonus0.3": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: ['pref']"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['pub_bonus']"
+   },
+   {
+    "check": "fit unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_seats_pg1": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['sector', 'region', 'cap', 'req', 'salary', 'value', 'M', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['seats_pg']"
+   },
+   {
+    "check": "seats removed from default positions only",
+    "ok": true,
+    "detail": "seats 138 -> 120; positions 73 -> 68"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_seats_pg1.3": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['sector', 'region', 'cap', 'req', 'salary', 'value', 'M', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['seats_pg']"
+   },
+   {
+    "check": "default positions kept, positions appended",
+    "ok": true,
+    "detail": "seats 138 -> 156; positions 73 -> 83"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_post_ag0.25": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['sector', 'region', 'req', 'salary', 'value', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['post_ag']"
+   },
+   {
+    "check": "positions keep their draws; a post whose sector changes follows the sector's rules",
+    "ok": true,
+    "detail": "seats by sector [67, 24, 23, 24] -> [29, 39, 35, 35]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_post_ag0.75": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['sector', 'region', 'req', 'salary', 'value', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['post_ag']"
+   },
+   {
+    "check": "positions keep their draws; a post whose sector changes follows the sector's rules",
+    "ok": true,
+    "detail": "seats by sector [67, 24, 23, 24] -> [101, 13, 13, 11]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_remote_x0.5": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['region', 'salary', 'value', 'remote', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['remote_x']"
+   },
+   {
+    "check": "sectors, sizes, requirements unchanged; salary and value follow remoteness",
+    "ok": true,
+    "detail": "regions urban/county/remote [4, 4, 4] -> [5, 5, 2]; seats [53, 46, 39] -> [62, 53, 23]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2301_remote_x2": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['region', 'salary', 'value', 'remote', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['remote_x']"
+   },
+   {
+    "check": "sectors, sizes, requirements unchanged; salary and value follow remoteness",
+    "ok": true,
+    "detail": "regions urban/county/remote [4, 4, 4] -> [2, 2, 8]; seats [53, 46, 39] -> [35, 25, 78]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_b0-0.25": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b0']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_b0-1": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b0']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_b11": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b1']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_b14": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b1']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_b20.5": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b2']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_b22": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b2']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_b41.5": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b4']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_b46": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b4']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_v_prem0.5": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['value']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['v_prem']"
+   },
+   {
+    "check": "urban values unchanged, others follow the rule",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_v_prem2": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['value']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['v_prem']"
+   },
+   {
+    "check": "urban values unchanged, others follow the rule",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_pub_bonus0.075": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: ['pref']"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['pub_bonus']"
+   },
+   {
+    "check": "fit unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_pub_bonus0.3": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: ['pref']"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['pub_bonus']"
+   },
+   {
+    "check": "fit unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_seats_pg1": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['sector', 'region', 'cap', 'req', 'salary', 'value', 'M', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['seats_pg']"
+   },
+   {
+    "check": "seats removed from default positions only",
+    "ok": true,
+    "detail": "seats 138 -> 120; positions 68 -> 66"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_seats_pg1.3": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['sector', 'region', 'cap', 'req', 'salary', 'value', 'M', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['seats_pg']"
+   },
+   {
+    "check": "default positions kept, positions appended",
+    "ok": true,
+    "detail": "seats 138 -> 156; positions 68 -> 78"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_post_ag0.25": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['sector', 'region', 'req', 'salary', 'value', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['post_ag']"
+   },
+   {
+    "check": "positions keep their draws; a post whose sector changes follows the sector's rules",
+    "ok": true,
+    "detail": "seats by sector [66, 37, 22, 13] -> [45, 38, 34, 21]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_post_ag0.75": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['sector', 'region', 'req', 'salary', 'value', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['post_ag']"
+   },
+   {
+    "check": "positions keep their draws; a post whose sector changes follows the sector's rules",
+    "ok": true,
+    "detail": "seats by sector [66, 37, 22, 13] -> [114, 11, 1, 12]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_remote_x0.5": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['region', 'salary', 'value', 'remote', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['remote_x']"
+   },
+   {
+    "check": "sectors, sizes, requirements unchanged; salary and value follow remoteness",
+    "ok": true,
+    "detail": "regions urban/county/remote [4, 4, 4] -> [5, 5, 2]; seats [58, 51, 29] -> [64, 58, 16]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2302_remote_x2": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['region', 'salary', 'value', 'remote', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['remote_x']"
+   },
+   {
+    "check": "sectors, sizes, requirements unchanged; salary and value follow remoteness",
+    "ok": true,
+    "detail": "regions urban/county/remote [4, 4, 4] -> [2, 2, 8]; seats [58, 51, 29] -> [29, 37, 72]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_b0-0.25": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b0']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_b0-1": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b0']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_b11": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b1']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_b14": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b1']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_b20.5": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b2']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_b22": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b2']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_b41.5": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b4']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_b46": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "model parameters: only the varied one",
+    "ok": true,
+    "detail": "p changed: ['b4']"
+   },
+   {
+    "check": "fit and preference unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_v_prem0.5": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['value']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['v_prem']"
+   },
+   {
+    "check": "urban values unchanged, others follow the rule",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_v_prem2": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['value']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['v_prem']"
+   },
+   {
+    "check": "urban values unchanged, others follow the rule",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_pub_bonus0.075": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: ['pref']"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['pub_bonus']"
+   },
+   {
+    "check": "fit unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_pub_bonus0.3": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: ['pref']"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['pub_bonus']"
+   },
+   {
+    "check": "fit unchanged",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_seats_pg1": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['sector', 'region', 'cap', 'req', 'salary', 'value', 'M', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['seats_pg']"
+   },
+   {
+    "check": "seats removed from default positions only",
+    "ok": true,
+    "detail": "seats 138 -> 120; positions 71 -> 69"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_seats_pg1.3": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['sector', 'region', 'cap', 'req', 'salary', 'value', 'M', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['seats_pg']"
+   },
+   {
+    "check": "default positions kept, positions appended",
+    "ok": true,
+    "detail": "seats 138 -> 156; positions 71 -> 81"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_post_ag0.25": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['sector', 'region', 'req', 'salary', 'value', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['post_ag']"
+   },
+   {
+    "check": "positions keep their draws; a post whose sector changes follows the sector's rules",
+    "ok": true,
+    "detail": "seats by sector [72, 15, 25, 26] -> [46, 29, 28, 35]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_post_ag0.75": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['sector', 'region', 'req', 'salary', 'value', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['post_ag']"
+   },
+   {
+    "check": "positions keep their draws; a post whose sector changes follows the sector's rules",
+    "ok": true,
+    "detail": "seats by sector [72, 15, 25, 26] -> [97, 15, 12, 14]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_remote_x0.5": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['region', 'salary', 'value', 'remote', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['remote_x']"
+   },
+   {
+    "check": "sectors, sizes, requirements unchanged; salary and value follow remoteness",
+    "ok": true,
+    "detail": "regions urban/county/remote [4, 4, 4] -> [5, 5, 2]; seats [55, 41, 42] -> [64, 50, 24]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ],
+  "VGPMr3-2303_remote_x2": [
+   {
+    "check": "graduate arrays",
+    "ok": true,
+    "detail": "changed: none"
+   },
+   {
+    "check": "position arrays",
+    "ok": true,
+    "detail": "changed: ['region', 'salary', 'value', 'remote', 'region_seats']"
+   },
+   {
+    "check": "E15 parameters: only the varied one",
+    "ok": true,
+    "detail": "e15 changed: ['remote_x']"
+   },
+   {
+    "check": "sectors, sizes, requirements unchanged; salary and value follow remoteness",
+    "ok": true,
+    "detail": "regions urban/county/remote [4, 4, 4] -> [2, 2, 8]; seats [55, 41, 42] -> [32, 29, 77]"
+   },
+   {
+    "check": "objective finite on 20 random solutions",
+    "ok": true,
+    "detail": ""
+   }
+  ]
+ },
+ "rules_identity": {
+  "DPSr3-1301": {
+   "coordinated_greedy": {
+    "original": 0.8958458822240533,
+    "wrapper": 0.8958458822240533,
+    "identical": true
+   },
+   "menu_first_come": {
+    "original": 0.8851472182595224,
+    "wrapper": 0.8851472182595224,
+    "identical": true
+   },
+   "self_selected": {
+    "original": 0.8938262109943219,
+    "wrapper": 0.8938262109943219,
+    "identical": true
+   },
+   "uniform_curriculum": {
+    "original": 0.386781077542091,
+    "wrapper": 0.386781077542091,
+    "identical": true
+   }
+  },
+  "DPSr3-1302": {
+   "coordinated_greedy": {
+    "original": 0.9202536856264746,
+    "wrapper": 0.9202536856264746,
+    "identical": true
+   },
+   "menu_first_come": {
+    "original": 0.8862726936446307,
+    "wrapper": 0.8862726936446307,
+    "identical": true
+   },
+   "self_selected": {
+    "original": 0.9278413580358996,
+    "wrapper": 0.9278413580358996,
+    "identical": true
+   },
+   "uniform_curriculum": {
+    "original": 0.39756612398257274,
+    "wrapper": 0.39756612398257274,
+    "identical": true
+   }
+  },
+  "DPSr3-1303": {
+   "coordinated_greedy": {
+    "original": 0.9132152889653194,
+    "wrapper": 0.9132152889653194,
+    "identical": true
+   },
+   "menu_first_come": {
+    "original": 0.838675201893263,
+    "wrapper": 0.838675201893263,
+    "identical": true
+   },
+   "self_selected": {
+    "original": 0.911520246983853,
+    "wrapper": 0.911520246983853,
+    "identical": true
+   },
+   "uniform_curriculum": {
+    "original": 0.40206414465078466,
+    "wrapper": 0.40206414465078466,
+    "identical": true
+   }
+  }
+ },
+ "problems": [],
+ "identity_ok": true,
+ "settings_ok": true
+}

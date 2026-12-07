@@ -1,18 +1,19 @@
 # Changes made for this release
 
-The files of this repository are copies of the working copies used for the paper. 9,229 files were copied
-(8,997 when the release was assembled, 229 when it was refreshed on 2026-12-07, section 6, and 3 in a second
-refresh on the same day, section 7); 9,162 of them are byte-identical to their working copy. The other 67 were
-changed only to make the repository relocatable (folder names, interpreter selection, absolute paths,
-docstrings, build notes and the local paths printed in seven logs), to let the figure scripts run without the
-optional figure-QA helpers (section 7), or to remove pointers to internal notes, workflow labels,
-working-specification names and review-correspondence item numbers from docstrings, comments, report headings
-and report lines (section 2, last table, and sections 6 and 7). No algorithm, problem, seed, budget, statistic
-or stored result was changed, and no run was repeated for the release. The stored records (`.npz`, `.npy`,
-`.json`, `.jsonl`) are the original files; the read-outs are the original files except one heading line of
-`revision/results/summary/report_rev_e12.md`, three lines of `report_rev_r5_stored.md`, nine lines of
-`report_rev_r6.md` and two source descriptions in `facts_rev_r6.json`. Line endings and encodings of the changed
-files were kept.
+The files of this repository are copies of the working copies used for the paper. 10,004 files were copied
+(8,997 when the release was assembled, 229 when it was refreshed on 2026-12-07, section 6, 3 in a second
+refresh on the same day, section 7, and 775 for release v1.1.0, section 9); 9,927 of them are byte-identical to
+their working copy. The other 77 were changed only to make the repository relocatable (folder names, interpreter
+selection, absolute paths, docstrings, build notes and the local paths printed in eight logs and one error
+output), to let the figure scripts run without the optional figure-QA helpers (section 7), or to remove pointers
+to internal notes, workflow labels, working-specification names and review-correspondence item numbers from
+docstrings, comments, report headings and report lines (section 2, last table, and sections 6, 7 and 9). No
+algorithm, problem, seed, budget, statistic or stored result was changed, and no run was repeated for the
+release. The stored records (`.npz`, `.npy`, `.json`, `.jsonl`) are the original files; the read-outs are the
+original files except one heading line of `revision/results/summary/report_rev_e12.md`, three lines of
+`report_rev_r5_stored.md`, nine lines of `report_rev_r6.md`, two source descriptions in `facts_rev_r6.json`, two
+lines of `report_rev_r7.md`, nine lines of `report_rev_r7a.md` and three source descriptions in
+`facts_rev_r7a.json`. Line endings and encodings of the changed files were kept.
 
 ## 1. Folder names
 
@@ -22,8 +23,8 @@ files were kept.
 | `_work/results/` | `results/` |
 | `rev1/code/` | `revision/code/` |
 | `rev1/results/` | `revision/results/` |
-| `rev1/draft/tmp/` (26 helpers that compute numbers quoted in the text; list in `revision/code/derived/INDEX.md`) | `revision/code/derived/` |
-| stored outputs of these helpers (`f1_compute.txt`, `f1_compute2.txt`, `f2_compute.txt`, `stagnation_D.md` and the nine files of section 6) | `revision/results/summary/derived/` |
+| `rev1/draft/tmp/` (28 helpers that compute numbers quoted in the text or check runs; list in `revision/code/derived/INDEX.md`) | `revision/code/derived/` |
+| stored outputs of these helpers (`f1_compute.txt`, `f1_compute2.txt`, `f2_compute.txt`, `stagnation_D.md`, the nine files of section 6 and the two files of section 9) | `revision/results/summary/derived/` |
 | `rev1/figures/make_fig6.py` | `revision/figures/make_fig6.py` |
 
 Module docstrings, comments and the headers that read-outs write into their outputs keep the old names
@@ -177,7 +178,11 @@ still reproduces the stored read-out.
   `revision/results/summary/derived/analyse_r6_table_rows.json`) and the working files that item 1 of
   `analyse_r6.py` compares with (section 7).
 - Completion flags, except `revision/results/done_r5.txt` (added in section 6 because `analyse_r5_runs.py`
-  reports whether it exists); `revision/results/E10/done.txt` is not included.
+  reports whether it exists); `revision/results/E10/done.txt` is not included, and `done_e15.txt` was never
+  written (README, section 5.5).
+- For E15: the check made before the runs that compared the job lists of `blocks.py` with a copy taken before E15
+  was added (that copy is not included; the same comparison with the `blocks.py` of release v1.0.0 is reported in
+  section 9).
 - The working-copy scripts that only edited the working specifications or the manuscript, word counters and
   the independent checkers that recompute numbers already printed by the read-outs.
 
@@ -188,7 +193,10 @@ still reproduces the stored read-out.
 `figures/.gitkeep`, `third_party/README.md`, `tools/figure_qa/README.md`, `tools/fetch_common.py`,
 `tools/fetch_cec2017_official.py`, `tools/fetch_cec2014_official.py`, `tools/cec2017_official_sha256.json`,
 `tools/cec2014_official_sha256.json`, `revision/code/derived/INDEX.md` (section 6),
-`revision/results/summary/derived/analyse_r6_table_rows.json` and `code/figs/legend_layout.py` (section 7).
+`revision/results/summary/derived/analyse_r6_table_rows.json` and `code/figs/legend_layout.py` (section 7),
+`LICENSE-DATA.md`, `.zenodo.json`, `revision/code/portcheck/compare_do_release.py` and
+`revision/code/portcheck/out/do_release_compare.txt` (section 8), and
+`revision/results/summary/derived/analyse_r7a_table_rows.json` (section 9).
 
 ## 6. Refresh of 2026-12-07
 
@@ -360,3 +368,88 @@ added the licence of the results, the archive metadata and a text comparison of 
 After the release was archived (Zenodo DOI 10.5281/zenodo.24910686), the default branch received the DOI in
 `README.md` (lines 4-5) and `CITATION.cff` (`doi`, `identifiers`), this paragraph and a regenerated
 `SHA256SUMS.txt`; no other file differs from the tag v1.0.0.
+
+## 9. Release v1.1.0 (2026-12-07)
+
+The release adds experiment E15 (generator parameters and model coefficients varied one at a time; README,
+section 5.5) and the checks of quoted numbers of `analyse_r7a.py`. No earlier record or read-out changed. Three
+code files were replaced by their working copies, which add E15 and change nothing else: the previous package
+copies equal the working copies with the release changes once the E15 lines are removed, and the 18 earlier
+blocks give the same job lists as with the `blocks.py` of release v1.0.0.
+
+**Added: 775 copies and 1 file written for the release.**
+- `revision/code/`: `e15prob.py` (E15 instances), `e15_identity.py` (their check), `e15_exact.py` (references),
+  `launch_e15.ps1`, `analyse_r7.py` (read-out of E15) and `analyse_r7a.py` (checks of quoted numbers).
+- `revision/code/derived/`: `r7_ref_one.py` (re-runs one E15 reference cell alone in one process) and
+  `r7_repro_check.py` (repeats four E15 runs in one process); both are listed in `INDEX.md`.
+- `revision/results/E15/`: 648 record cells (six optimisers, 108 setting-instance cells), `reference/` (108 JSON
+  records), `identity_check.txt` and `identity_check.json` (758 files).
+- `revision/results/`: `log_e15.txt`, `log_e15_ref.txt`, `log_e15_steps.txt`.
+- `revision/results/summary/`: `report_rev_r7.md`, `facts_rev_r7.json`, `report_rev_r7a.md`, `facts_rev_r7a.json`.
+- `revision/results/summary/derived/`: `r7_ref_one_log.txt` (printed output, empty) and `r7_ref_one_log.txt.err`
+  (error output) of `r7_ref_one.py` on `DPSr3-1303_goal_ag0.25`, whose menu MILP stopped the process. The E15
+  record of that cell, `log_e15_steps.txt` and the E15 read-out name the printed output by its working-copy path
+  `rev1/draft/tmp/r7_ref_one_log.txt` (section 1).
+- `revision/results/summary/derived/analyse_r7a_table_rows.json` (written for the release): the rows of Tables S14,
+  S15, S28 and S34 that `analyse_r7a.py` compares with, taken from the working text of the Supplementary Materials
+  as it stood when the read-out was written. Two Table S28 cells were changed afterwards to the round-half-up print
+  that item 1 of the read-out gives (SBOA, D = 30, and CPO, D = 100, both at 10,000 D FEs); the file holds the rows
+  before that change.
+
+**Replaced by the current working copy: 3 files.**
+- `revision/code/blocks.py`: the E15 job list added (lines 267-311: `E15_DPS`, `E15_VGPM`, `e15_tag`, `e15_cell`,
+  `dps15_def`, `vgpm15_def`, `E15()`); the E12 comment moved from line 267 to line 312. The changes of section 2
+  were applied again (lines 1, 224 and 312).
+- `revision/code/revprob.py`: `make()` hands the problem families `dps_e15` and `vgpm_e15` to `e15prob.make`
+  (lines 106-108). The changes of section 2 were applied again (lines 10 and 87).
+- `revision/code/revrun.py`: line 103, the best solution of each run is also kept for the two E15 families
+  (`keep_x`). Byte-identical to its working copy.
+
+**Changes in the added and replaced files** (line numbers "working copy -> repository"):
+
+| File | Lines | Change |
+|---|---|---|
+| `revision/code/blocks.py` | 268-269 | comment of the E15 job list without the pointer to internal notes and the review item (re-wrapped over the same two lines) |
+| `revision/code/revprob.py` | 106 | comment without the review item |
+| `revision/code/e15prob.py` | 1 | docstring without the review item |
+| `revision/code/e15prob.py` | 40 | `STUDY` = `../../code` (was `../../_work/code`, as in `revprob.py`) |
+| `revision/code/e15_exact.py` | 1 | docstring without the pointer to internal notes |
+| `revision/code/launch_e15.ps1` | 1; 4 | comment without the pointer to internal notes; interpreter from `$env:FEDO_PYTHON`, else `python` (as the other launchers) |
+| `revision/code/analyse_r7.py` | 1 | docstring without the pointer to internal notes |
+| `revision/code/analyse_r7.py` | 306, 309 | read-out heading without the workflow label; "Design: written on 2026-12-07 at 08:00, before any E15 run." instead of the pointer to the internal note that holds the design; the stored read-out was changed identically |
+| `revision/results/summary/report_rev_r7.md` | 1, 3 | the same text changes as `analyse_r7.py` |
+| `revision/code/analyse_r7a.py` | 1, 3, 6, 11 | docstring without the workflow labels and the working-specification names |
+| `revision/code/analyse_r7a.py` | 18 -> 18-20 | docstring: where the table rows come from in the repository |
+| `revision/code/analyse_r7a.py` | 45 -> 47 | `TMP` = `revision/code/derived` (`rev1/draft/tmp`, where `stagnation_D.py` is; as in `analyse_r6.py`) |
+| `revision/code/analyse_r7a.py` | 46 -> 48, 66 -> 68 | table rows read from `analyse_r7a_table_rows.json` instead of the working specifications |
+| `revision/code/analyse_r7a.py` | 99 -> 101, 139 -> 141, 197 -> 199, 230 -> 232, 281-282 -> 283-284, 318 -> 320, 439 -> 441, 467 -> 469, 648 -> 650, 650 -> 652 | read-out text and source descriptions without the workflow labels and the working-specification names ("spec" became "table"); the stored read-outs were changed identically |
+| `revision/results/summary/report_rev_r7a.md` | 1, 3, 5, 6, 10, 32, 39, 41, 57 | the same text changes as `analyse_r7a.py` |
+| `revision/results/summary/facts_rev_r7a.json` | 6, 1571, 1792 | the same source descriptions as `report_rev_r7a.md` |
+| `revision/results/log_e15_ref.txt` | 110; 120, 122, 124, 127, 138, 141, 153, 156, 168, 170, 172, 175, 187, 189, 191, 194 | local paths replaced by `<repo>\revision\` and `<python>\` (as in section 2) |
+| `revision/results/summary/derived/r7_ref_one_log.txt.err` | 4-5; 6-10 | local paths replaced by `<venv>\` (the virtual environment) and `<repo>\revision\` (line 10: `<repo>\revision\code\derived\`, where `r7_ref_one.py` is) |
+
+The other files are unchanged copies: `e15_identity.py`, `r7_ref_one.py`, `r7_repro_check.py`,
+`facts_rev_r7.json`, `log_e15.txt`, `log_e15_steps.txt` and the 758 files of `revision/results/E15/`. The lines
+of the read-outs that print working-copy file names are unchanged (README, section 1). `log_e15_ref.txt` ends
+with the error output of the pool's worker processes after the launcher was stopped by hand; line 110 and the
+five `PermissionError` lines keep the text that PowerShell and Windows printed in the machine's display language
+(Chinese): the position of the error (in English "At ... char:1") and the message of WinError 5 ("Access is
+denied"), which the console code page garbled.
+
+**Checks of the release** (run from a copy of the repository unless stated):
+- `python e15_identity.py` prints "ALL OK" and rewrites `identity_check.txt` and `identity_check.json` byte for
+  byte.
+- `python analyse_r7.py` reproduces `report_rev_r7.md` and `facts_rev_r7.json` byte for byte.
+- `python analyse_r7a.py` reproduces `report_rev_r7a.md` except the two lines that print source paths (6 and 107)
+  and `facts_rev_r7a.json` except one source description (line 4); the differences are the folder names.
+- `python derived/r7_repro_check.py`: the four runs equal the stored records (final value and best solution).
+- The job lists of the 18 earlier blocks equal those of the `blocks.py` of release v1.0.0; E15 has 6,480 jobs in
+  648 cells with the seeds `app_seed(cell, r)`, and every record cell holds runs 1-10.
+- In the repository itself: all 128 Python files compile, the import smoke test passes, `SHA256SUMS.txt` was
+  regenerated and verified, and no file is ignored by `.gitignore`.
+
+**Documentation changed:** `README.md` (lines 4-5: release v1.1.0 and the two archive DOIs; sections 1, 2, 4,
+5.3-5.5, 6.1, 6.2, 6.4, 7 and 9: E15 and the checks of `analyse_r7a.py`), `docs/REPRODUCE.md` (steps 9 and 10),
+this file (introduction, sections 1, 4 and 5, this section), `revision/code/derived/INDEX.md` (the two helpers),
+`CITATION.cff` (`version` 1.1.0; the top-level `doi`, which named release v1.0.0, removed; both DOIs kept under
+`identifiers`), `.zenodo.json` (`version` 1.1.0) and `SHA256SUMS.txt` (regenerated).

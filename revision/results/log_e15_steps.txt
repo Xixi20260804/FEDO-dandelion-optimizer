@@ -1,0 +1,3 @@
+﻿E15 start 2026-12-07T08:02:10
+runs done, references start 2026-12-07T08:59:02
+manual note 2026-12-07T09:25:25: references 107 of 108 cells done by 09:06 (7.0 min, log_e15_ref.txt); DPSr3-1303_goal_ag0.25: the menu MILP stopped its process (HiGHS, Windows fatal exception 0xc0000374), the pool waited; e15_exact processes stopped by hand at about 09:17, the cell re-run alone crashed again (rev1/draft/tmp/r7_ref_one_log.txt), rules-only record written 09:23 (e15_exact.py --rules_only); launcher stopped by hand at 2026-12-07T09:25:25, so done_e15.txt was not written

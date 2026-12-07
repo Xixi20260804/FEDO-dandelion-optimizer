@@ -1,0 +1,10 @@
+Windows fatal exception: code 0xc0000374
+
+Current thread 0x00003624 (most recent call first):
+  File "<venv>\Lib\site-packages\scipy\optimize\_highspy\_highs_wrapper.py", line 206 in _highs_wrapper
+  File "<venv>\Lib\site-packages\scipy\optimize\_milp.py", line 375 in milp
+  File "<repo>\revision\code\exact_dps.py", line 114 in _solve
+  File "<repo>\revision\code\exact_dps.py", line 206 in solve
+  File "<repo>\revision\code\e15_exact.py", line 41 in dps_job
+  File "<repo>\revision\code\e15_exact.py", line 72 in job
+  File "<repo>\revision\code\derived\r7_ref_one.py", line 16 in <module>

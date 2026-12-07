@@ -103,4 +103,7 @@ def make(pdef):
         from fedo.problems.vgpm import VGPMInstance
         _, name, n, Q, seed, kw = pdef
         return VGPMInstance(n, Q, seed, seed_rule=(fam == "vgpm_seeded"), **dict(kw)).problem(name)
+    if fam in ("dps_e15", "vgpm_e15"):  # E15: generator and coefficient settings, see e15prob.py
+        import e15prob
+        return e15prob.make(pdef)
     raise ValueError(fam)

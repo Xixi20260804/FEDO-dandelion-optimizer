@@ -1,0 +1,503 @@
+# E15 wrapper check (rev1/code/e15prob.py; no optimiser run)
+
+## 1. Defaults: wrapper instance = original instance (all attributes, decode and f of 100 random solutions)
+
+| Instance | Original attributes compared | Differing | Extra wrapper attributes | decode and f bit-identical | max abs f difference |
+|---|---|---|---|---|---|
+| DPSr3-1301 | 14 (L, N, T, a0, cap, dim, gap0, goal, menu, menu_score, p, req, rot, u) | none | Gm, cross, e15, goal_share, goals | yes | 0.0e+00 |
+| VGPMr3-2301 | 30 (F, G, L, M, N, P, Q, _seed, a, active, cand, cap, dim, expect, global_order, logit0, p, pref, region, region_seats, remote, req, rot, salary, sector, seed_rule, seed_z, static, value, will) | none | e15, n_default_positions, post_share | yes | 0.0e+00 |
+| DPSr3-1302 | 14 (L, N, T, a0, cap, dim, gap0, goal, menu, menu_score, p, req, rot, u) | none | Gm, cross, e15, goal_share, goals | yes | 0.0e+00 |
+| VGPMr3-2302 | 30 (F, G, L, M, N, P, Q, _seed, a, active, cand, cap, dim, expect, global_order, logit0, p, pref, region, region_seats, remote, req, rot, salary, sector, seed_rule, seed_z, static, value, will) | none | e15, n_default_positions, post_share | yes | 0.0e+00 |
+| DPSr3-1303 | 14 (L, N, T, a0, cap, dim, gap0, goal, menu, menu_score, p, req, rot, u) | none | Gm, cross, e15, goal_share, goals | yes | 0.0e+00 |
+| VGPMr3-2303 | 30 (F, G, L, M, N, P, Q, _seed, a, active, cand, cap, dim, expect, global_order, logit0, p, pref, region, region_seats, remote, req, rot, salary, sector, seed_rule, seed_z, static, value, will) | none | e15, n_default_positions, post_share | yes | 0.0e+00 |
+
+Result: all six instances identical bit for bit.
+
+DPS rules at the defaults (e15prob.dps_rules on the wrapper instance against fedo.problems.baselines on the original instance):
+- DPSr3-1301: coordinated_greedy 0.895846 / 0.895846 =; menu_first_come 0.885147 / 0.885147 =; self_selected 0.893826 / 0.893826 =; uniform_curriculum 0.386781 / 0.386781 =
+- DPSr3-1302: coordinated_greedy 0.920254 / 0.920254 =; menu_first_come 0.886273 / 0.886273 =; self_selected 0.927841 / 0.927841 =; uniform_curriculum 0.397566 / 0.397566 =
+- DPSr3-1303: coordinated_greedy 0.913215 / 0.913215 =; menu_first_come 0.838675 / 0.838675 =; self_selected 0.911520 / 0.911520 =; uniform_curriculum 0.402064 / 0.402064 =
+
+## 2. Each E15 setting changes only the intended quantity (varied instance against the default wrapper instance)
+
+Derived quantities that follow from the setting by the model's rules are allowed to change: DPS menus and menu scores; VGPM fit F, preference P, retention log-odds, separable score, candidate lists and region seat totals.
+
+### DPS
+
+| Setting | Instance | Check | Pass | Detail |
+|---|---|---|---|---|
+| rho_rep0.35 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: none |
+| rho_rep0.35 | DPSr3-1301 | model parameters: only the varied one | yes | p changed: ['rho_rep'] |
+| rho_rep0.35 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| rho_rep1 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: none |
+| rho_rep1 | DPSr3-1301 | model parameters: only the varied one | yes | p changed: ['rho_rep'] |
+| rho_rep1 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| pk_min0.225 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: none |
+| pk_min0.225 | DPSr3-1301 | model parameters: only the varied one | yes | p changed: ['pk_min'] |
+| pk_min0.225 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| pk_min0.9 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: none |
+| pk_min0.9 | DPSr3-1301 | model parameters: only the varied one | yes | p changed: ['pk_min'] |
+| pk_min0.9 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| lr_pen0.25 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: none |
+| lr_pen0.25 | DPSr3-1301 | E15 parameters: only the varied one | yes | e15 changed: ['lr_pen'] |
+| lr_pen0.25 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| lr_pen1 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: none |
+| lr_pen1 | DPSr3-1301 | E15 parameters: only the varied one | yes | e15 changed: ['lr_pen'] |
+| lr_pen1 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| g_scale0.5 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: none |
+| g_scale0.5 | DPSr3-1301 | E15 parameters: only the varied one | yes | e15 changed: ['g_scale'] |
+| g_scale0.5 | DPSr3-1301 | gains scaled | yes | max G 0.150 |
+| g_scale0.5 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| g_scale1.5 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: none |
+| g_scale1.5 | DPSr3-1301 | E15 parameters: only the varied one | yes | e15 changed: ['g_scale'] |
+| g_scale1.5 | DPSr3-1301 | gains scaled | yes | max G 0.450 |
+| g_scale1.5 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| u_half0.15 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: ['u'] |
+| u_half0.15 | DPSr3-1301 | E15 parameters: only the varied one | yes | e15 changed: ['u_half'] |
+| u_half0.15 | DPSr3-1301 | same uniform draws rescaled | yes | max |(u'-1)/h' - (u-1)/h| = 1.6e-15; range 0.850-1.149 |
+| u_half0.15 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| u_half0.6 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: ['u'] |
+| u_half0.6 | DPSr3-1301 | E15 parameters: only the varied one | yes | e15 changed: ['u_half'] |
+| u_half0.6 | DPSr3-1301 | same uniform draws rescaled | yes | max |(u'-1)/h' - (u-1)/h| = 7.8e-16; range 0.402-1.598 |
+| u_half0.6 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| cross_p0.15 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: ['a0', 'cross', 'gap0'] |
+| cross_p0.15 | DPSr3-1301 | E15 parameters: only the varied one | yes | e15 changed: ['cross_p'] |
+| cross_p0.15 | DPSr3-1301 | only PK of students whose entrant status changed | yes | entrants 32 -> 14 |
+| cross_p0.15 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| cross_p0.6 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: ['a0', 'cross', 'gap0'] |
+| cross_p0.6 | DPSr3-1301 | E15 parameters: only the varied one | yes | e15 changed: ['cross_p'] |
+| cross_p0.6 | DPSr3-1301 | only PK of students whose entrant status changed | yes | entrants 32 -> 48 |
+| cross_p0.6 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| goal_ag0.25 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: ['goal', 'goal_share', 'req', 'gap0'] |
+| goal_ag0.25 | DPSr3-1301 | E15 parameters: only the varied one | yes | e15 changed: ['goal_ag'] |
+| goal_ag0.25 | DPSr3-1301 | goals change only by the share; requirement follows the goal | yes | agency/enterprise/institute/industry [29, 18, 19, 14] -> [14, 23, 20, 23] |
+| goal_ag0.25 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| goal_ag0.75 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: ['goal', 'goal_share', 'req', 'gap0'] |
+| goal_ag0.75 | DPSr3-1301 | E15 parameters: only the varied one | yes | e15 changed: ['goal_ag'] |
+| goal_ag0.75 | DPSr3-1301 | goals change only by the share; requirement follows the goal | yes | agency/enterprise/institute/industry [29, 18, 19, 14] -> [50, 16, 7, 7] |
+| goal_ag0.75 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| seat_scale0.5 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: ['cap'] |
+| seat_scale0.5 | DPSr3-1301 | E15 parameters: only the varied one | yes | e15 changed: ['seat_scale'] |
+| seat_scale0.5 | DPSr3-1301 | menus unchanged (built without seat limits) | yes | seats LR/FP/TE/IE/II [24, 24, 16, 12, 16] -> [12, 12, 8, 6, 8] |
+| seat_scale0.5 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| seat_scale2 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: ['cap'] |
+| seat_scale2 | DPSr3-1301 | E15 parameters: only the varied one | yes | e15 changed: ['seat_scale'] |
+| seat_scale2 | DPSr3-1301 | menus unchanged (built without seat limits) | yes | seats LR/FP/TE/IE/II [24, 24, 16, 12, 16] -> [48, 48, 32, 24, 32] |
+| seat_scale2 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| req_c0.5 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: ['goals', 'req', 'gap0'] |
+| req_c0.5 | DPSr3-1301 | E15 parameters: only the varied one | yes | e15 changed: ['req_c'] |
+| req_c0.5 | DPSr3-1301 | requirements follow the rule | yes | profile range 0.425-0.625; entries at 1.0: 0 |
+| req_c0.5 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| req_c1.5 | DPSr3-1301 | generator arrays changed only as intended | yes | changed: ['goals', 'req', 'gap0'] |
+| req_c1.5 | DPSr3-1301 | E15 parameters: only the varied one | yes | e15 changed: ['req_c'] |
+| req_c1.5 | DPSr3-1301 | requirements follow the rule | yes | profile range 0.475-1.000; entries at 1.0: 2 |
+| req_c1.5 | DPSr3-1301 | objective finite on 20 random solutions | yes |  |
+| rho_rep0.35 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: none |
+| rho_rep0.35 | DPSr3-1302 | model parameters: only the varied one | yes | p changed: ['rho_rep'] |
+| rho_rep0.35 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| rho_rep1 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: none |
+| rho_rep1 | DPSr3-1302 | model parameters: only the varied one | yes | p changed: ['rho_rep'] |
+| rho_rep1 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| pk_min0.225 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: none |
+| pk_min0.225 | DPSr3-1302 | model parameters: only the varied one | yes | p changed: ['pk_min'] |
+| pk_min0.225 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| pk_min0.9 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: none |
+| pk_min0.9 | DPSr3-1302 | model parameters: only the varied one | yes | p changed: ['pk_min'] |
+| pk_min0.9 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| lr_pen0.25 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: none |
+| lr_pen0.25 | DPSr3-1302 | E15 parameters: only the varied one | yes | e15 changed: ['lr_pen'] |
+| lr_pen0.25 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| lr_pen1 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: none |
+| lr_pen1 | DPSr3-1302 | E15 parameters: only the varied one | yes | e15 changed: ['lr_pen'] |
+| lr_pen1 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| g_scale0.5 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: none |
+| g_scale0.5 | DPSr3-1302 | E15 parameters: only the varied one | yes | e15 changed: ['g_scale'] |
+| g_scale0.5 | DPSr3-1302 | gains scaled | yes | max G 0.150 |
+| g_scale0.5 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| g_scale1.5 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: none |
+| g_scale1.5 | DPSr3-1302 | E15 parameters: only the varied one | yes | e15 changed: ['g_scale'] |
+| g_scale1.5 | DPSr3-1302 | gains scaled | yes | max G 0.450 |
+| g_scale1.5 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| u_half0.15 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: ['u'] |
+| u_half0.15 | DPSr3-1302 | E15 parameters: only the varied one | yes | e15 changed: ['u_half'] |
+| u_half0.15 | DPSr3-1302 | same uniform draws rescaled | yes | max |(u'-1)/h' - (u-1)/h| = 1.6e-15; range 0.851-1.150 |
+| u_half0.15 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| u_half0.6 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: ['u'] |
+| u_half0.6 | DPSr3-1302 | E15 parameters: only the varied one | yes | e15 changed: ['u_half'] |
+| u_half0.6 | DPSr3-1302 | same uniform draws rescaled | yes | max |(u'-1)/h' - (u-1)/h| = 7.8e-16; range 0.403-1.599 |
+| u_half0.6 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| cross_p0.15 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: ['a0', 'cross', 'gap0'] |
+| cross_p0.15 | DPSr3-1302 | E15 parameters: only the varied one | yes | e15 changed: ['cross_p'] |
+| cross_p0.15 | DPSr3-1302 | only PK of students whose entrant status changed | yes | entrants 23 -> 9 |
+| cross_p0.15 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| cross_p0.6 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: ['a0', 'cross', 'gap0'] |
+| cross_p0.6 | DPSr3-1302 | E15 parameters: only the varied one | yes | e15 changed: ['cross_p'] |
+| cross_p0.6 | DPSr3-1302 | only PK of students whose entrant status changed | yes | entrants 23 -> 47 |
+| cross_p0.6 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| goal_ag0.25 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: ['goal', 'goal_share', 'req', 'gap0'] |
+| goal_ag0.25 | DPSr3-1302 | E15 parameters: only the varied one | yes | e15 changed: ['goal_ag'] |
+| goal_ag0.25 | DPSr3-1302 | goals change only by the share; requirement follows the goal | yes | agency/enterprise/institute/industry [42, 11, 9, 18] -> [18, 26, 11, 25] |
+| goal_ag0.25 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| goal_ag0.75 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: ['goal', 'goal_share', 'req', 'gap0'] |
+| goal_ag0.75 | DPSr3-1302 | E15 parameters: only the varied one | yes | e15 changed: ['goal_ag'] |
+| goal_ag0.75 | DPSr3-1302 | goals change only by the share; requirement follows the goal | yes | agency/enterprise/institute/industry [42, 11, 9, 18] -> [55, 7, 9, 9] |
+| goal_ag0.75 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| seat_scale0.5 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: ['cap'] |
+| seat_scale0.5 | DPSr3-1302 | E15 parameters: only the varied one | yes | e15 changed: ['seat_scale'] |
+| seat_scale0.5 | DPSr3-1302 | menus unchanged (built without seat limits) | yes | seats LR/FP/TE/IE/II [24, 24, 16, 12, 16] -> [12, 12, 8, 6, 8] |
+| seat_scale0.5 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| seat_scale2 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: ['cap'] |
+| seat_scale2 | DPSr3-1302 | E15 parameters: only the varied one | yes | e15 changed: ['seat_scale'] |
+| seat_scale2 | DPSr3-1302 | menus unchanged (built without seat limits) | yes | seats LR/FP/TE/IE/II [24, 24, 16, 12, 16] -> [48, 48, 32, 24, 32] |
+| seat_scale2 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| req_c0.5 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: ['goals', 'req', 'gap0'] |
+| req_c0.5 | DPSr3-1302 | E15 parameters: only the varied one | yes | e15 changed: ['req_c'] |
+| req_c0.5 | DPSr3-1302 | requirements follow the rule | yes | profile range 0.425-0.625; entries at 1.0: 0 |
+| req_c0.5 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| req_c1.5 | DPSr3-1302 | generator arrays changed only as intended | yes | changed: ['goals', 'req', 'gap0'] |
+| req_c1.5 | DPSr3-1302 | E15 parameters: only the varied one | yes | e15 changed: ['req_c'] |
+| req_c1.5 | DPSr3-1302 | requirements follow the rule | yes | profile range 0.475-1.000; entries at 1.0: 2 |
+| req_c1.5 | DPSr3-1302 | objective finite on 20 random solutions | yes |  |
+| rho_rep0.35 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: none |
+| rho_rep0.35 | DPSr3-1303 | model parameters: only the varied one | yes | p changed: ['rho_rep'] |
+| rho_rep0.35 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| rho_rep1 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: none |
+| rho_rep1 | DPSr3-1303 | model parameters: only the varied one | yes | p changed: ['rho_rep'] |
+| rho_rep1 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| pk_min0.225 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: none |
+| pk_min0.225 | DPSr3-1303 | model parameters: only the varied one | yes | p changed: ['pk_min'] |
+| pk_min0.225 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| pk_min0.9 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: none |
+| pk_min0.9 | DPSr3-1303 | model parameters: only the varied one | yes | p changed: ['pk_min'] |
+| pk_min0.9 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| lr_pen0.25 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: none |
+| lr_pen0.25 | DPSr3-1303 | E15 parameters: only the varied one | yes | e15 changed: ['lr_pen'] |
+| lr_pen0.25 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| lr_pen1 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: none |
+| lr_pen1 | DPSr3-1303 | E15 parameters: only the varied one | yes | e15 changed: ['lr_pen'] |
+| lr_pen1 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| g_scale0.5 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: none |
+| g_scale0.5 | DPSr3-1303 | E15 parameters: only the varied one | yes | e15 changed: ['g_scale'] |
+| g_scale0.5 | DPSr3-1303 | gains scaled | yes | max G 0.150 |
+| g_scale0.5 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| g_scale1.5 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: none |
+| g_scale1.5 | DPSr3-1303 | E15 parameters: only the varied one | yes | e15 changed: ['g_scale'] |
+| g_scale1.5 | DPSr3-1303 | gains scaled | yes | max G 0.450 |
+| g_scale1.5 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| u_half0.15 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: ['u'] |
+| u_half0.15 | DPSr3-1303 | E15 parameters: only the varied one | yes | e15 changed: ['u_half'] |
+| u_half0.15 | DPSr3-1303 | same uniform draws rescaled | yes | max |(u'-1)/h' - (u-1)/h| = 1.6e-15; range 0.850-1.150 |
+| u_half0.15 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| u_half0.6 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: ['u'] |
+| u_half0.6 | DPSr3-1303 | E15 parameters: only the varied one | yes | e15 changed: ['u_half'] |
+| u_half0.6 | DPSr3-1303 | same uniform draws rescaled | yes | max |(u'-1)/h' - (u-1)/h| = 7.8e-16; range 0.401-1.599 |
+| u_half0.6 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| cross_p0.15 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: ['a0', 'cross', 'gap0'] |
+| cross_p0.15 | DPSr3-1303 | E15 parameters: only the varied one | yes | e15 changed: ['cross_p'] |
+| cross_p0.15 | DPSr3-1303 | only PK of students whose entrant status changed | yes | entrants 29 -> 14 |
+| cross_p0.15 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| cross_p0.6 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: ['a0', 'cross', 'gap0'] |
+| cross_p0.6 | DPSr3-1303 | E15 parameters: only the varied one | yes | e15 changed: ['cross_p'] |
+| cross_p0.6 | DPSr3-1303 | only PK of students whose entrant status changed | yes | entrants 29 -> 51 |
+| cross_p0.6 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| goal_ag0.25 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: ['goal', 'goal_share', 'req', 'gap0'] |
+| goal_ag0.25 | DPSr3-1303 | E15 parameters: only the varied one | yes | e15 changed: ['goal_ag'] |
+| goal_ag0.25 | DPSr3-1303 | goals change only by the share; requirement follows the goal | yes | agency/enterprise/institute/industry [45, 15, 10, 10] -> [27, 23, 14, 16] |
+| goal_ag0.25 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| goal_ag0.75 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: ['goal', 'goal_share', 'req', 'gap0'] |
+| goal_ag0.75 | DPSr3-1303 | E15 parameters: only the varied one | yes | e15 changed: ['goal_ag'] |
+| goal_ag0.75 | DPSr3-1303 | goals change only by the share; requirement follows the goal | yes | agency/enterprise/institute/industry [45, 15, 10, 10] -> [61, 9, 3, 7] |
+| goal_ag0.75 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| seat_scale0.5 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: ['cap'] |
+| seat_scale0.5 | DPSr3-1303 | E15 parameters: only the varied one | yes | e15 changed: ['seat_scale'] |
+| seat_scale0.5 | DPSr3-1303 | menus unchanged (built without seat limits) | yes | seats LR/FP/TE/IE/II [24, 24, 16, 12, 16] -> [12, 12, 8, 6, 8] |
+| seat_scale0.5 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| seat_scale2 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: ['cap'] |
+| seat_scale2 | DPSr3-1303 | E15 parameters: only the varied one | yes | e15 changed: ['seat_scale'] |
+| seat_scale2 | DPSr3-1303 | menus unchanged (built without seat limits) | yes | seats LR/FP/TE/IE/II [24, 24, 16, 12, 16] -> [48, 48, 32, 24, 32] |
+| seat_scale2 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| req_c0.5 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: ['goals', 'req', 'gap0'] |
+| req_c0.5 | DPSr3-1303 | E15 parameters: only the varied one | yes | e15 changed: ['req_c'] |
+| req_c0.5 | DPSr3-1303 | requirements follow the rule | yes | profile range 0.425-0.625; entries at 1.0: 0 |
+| req_c0.5 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+| req_c1.5 | DPSr3-1303 | generator arrays changed only as intended | yes | changed: ['goals', 'req', 'gap0'] |
+| req_c1.5 | DPSr3-1303 | E15 parameters: only the varied one | yes | e15 changed: ['req_c'] |
+| req_c1.5 | DPSr3-1303 | requirements follow the rule | yes | profile range 0.475-1.000; entries at 1.0: 2 |
+| req_c1.5 | DPSr3-1303 | objective finite on 20 random solutions | yes |  |
+
+### VGPM
+
+| Setting | Instance | Check | Pass | Detail |
+|---|---|---|---|---|
+| b0-0.25 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| b0-0.25 | VGPMr3-2301 | position arrays | yes | changed: none |
+| b0-0.25 | VGPMr3-2301 | model parameters: only the varied one | yes | p changed: ['b0'] |
+| b0-0.25 | VGPMr3-2301 | fit and preference unchanged | yes |  |
+| b0-0.25 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| b0-1 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| b0-1 | VGPMr3-2301 | position arrays | yes | changed: none |
+| b0-1 | VGPMr3-2301 | model parameters: only the varied one | yes | p changed: ['b0'] |
+| b0-1 | VGPMr3-2301 | fit and preference unchanged | yes |  |
+| b0-1 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| b11 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| b11 | VGPMr3-2301 | position arrays | yes | changed: none |
+| b11 | VGPMr3-2301 | model parameters: only the varied one | yes | p changed: ['b1'] |
+| b11 | VGPMr3-2301 | fit and preference unchanged | yes |  |
+| b11 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| b14 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| b14 | VGPMr3-2301 | position arrays | yes | changed: none |
+| b14 | VGPMr3-2301 | model parameters: only the varied one | yes | p changed: ['b1'] |
+| b14 | VGPMr3-2301 | fit and preference unchanged | yes |  |
+| b14 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| b20.5 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| b20.5 | VGPMr3-2301 | position arrays | yes | changed: none |
+| b20.5 | VGPMr3-2301 | model parameters: only the varied one | yes | p changed: ['b2'] |
+| b20.5 | VGPMr3-2301 | fit and preference unchanged | yes |  |
+| b20.5 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| b22 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| b22 | VGPMr3-2301 | position arrays | yes | changed: none |
+| b22 | VGPMr3-2301 | model parameters: only the varied one | yes | p changed: ['b2'] |
+| b22 | VGPMr3-2301 | fit and preference unchanged | yes |  |
+| b22 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| b41.5 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| b41.5 | VGPMr3-2301 | position arrays | yes | changed: none |
+| b41.5 | VGPMr3-2301 | model parameters: only the varied one | yes | p changed: ['b4'] |
+| b41.5 | VGPMr3-2301 | fit and preference unchanged | yes |  |
+| b41.5 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| b46 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| b46 | VGPMr3-2301 | position arrays | yes | changed: none |
+| b46 | VGPMr3-2301 | model parameters: only the varied one | yes | p changed: ['b4'] |
+| b46 | VGPMr3-2301 | fit and preference unchanged | yes |  |
+| b46 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| v_prem0.5 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| v_prem0.5 | VGPMr3-2301 | position arrays | yes | changed: ['value'] |
+| v_prem0.5 | VGPMr3-2301 | E15 parameters: only the varied one | yes | e15 changed: ['v_prem'] |
+| v_prem0.5 | VGPMr3-2301 | urban values unchanged, others follow the rule | yes |  |
+| v_prem0.5 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| v_prem2 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| v_prem2 | VGPMr3-2301 | position arrays | yes | changed: ['value'] |
+| v_prem2 | VGPMr3-2301 | E15 parameters: only the varied one | yes | e15 changed: ['v_prem'] |
+| v_prem2 | VGPMr3-2301 | urban values unchanged, others follow the rule | yes |  |
+| v_prem2 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| pub_bonus0.075 | VGPMr3-2301 | graduate arrays | yes | changed: ['pref'] |
+| pub_bonus0.075 | VGPMr3-2301 | position arrays | yes | changed: none |
+| pub_bonus0.075 | VGPMr3-2301 | E15 parameters: only the varied one | yes | e15 changed: ['pub_bonus'] |
+| pub_bonus0.075 | VGPMr3-2301 | fit unchanged | yes |  |
+| pub_bonus0.075 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| pub_bonus0.3 | VGPMr3-2301 | graduate arrays | yes | changed: ['pref'] |
+| pub_bonus0.3 | VGPMr3-2301 | position arrays | yes | changed: none |
+| pub_bonus0.3 | VGPMr3-2301 | E15 parameters: only the varied one | yes | e15 changed: ['pub_bonus'] |
+| pub_bonus0.3 | VGPMr3-2301 | fit unchanged | yes |  |
+| pub_bonus0.3 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| seats_pg1 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| seats_pg1 | VGPMr3-2301 | position arrays | yes | changed: ['sector', 'region', 'cap', 'req', 'salary', 'value', 'M', 'region_seats'] |
+| seats_pg1 | VGPMr3-2301 | E15 parameters: only the varied one | yes | e15 changed: ['seats_pg'] |
+| seats_pg1 | VGPMr3-2301 | seats removed from default positions only | yes | seats 138 -> 120; positions 73 -> 68 |
+| seats_pg1 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| seats_pg1.3 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| seats_pg1.3 | VGPMr3-2301 | position arrays | yes | changed: ['sector', 'region', 'cap', 'req', 'salary', 'value', 'M', 'region_seats'] |
+| seats_pg1.3 | VGPMr3-2301 | E15 parameters: only the varied one | yes | e15 changed: ['seats_pg'] |
+| seats_pg1.3 | VGPMr3-2301 | default positions kept, positions appended | yes | seats 138 -> 156; positions 73 -> 83 |
+| seats_pg1.3 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| post_ag0.25 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| post_ag0.25 | VGPMr3-2301 | position arrays | yes | changed: ['sector', 'region', 'req', 'salary', 'value', 'region_seats'] |
+| post_ag0.25 | VGPMr3-2301 | E15 parameters: only the varied one | yes | e15 changed: ['post_ag'] |
+| post_ag0.25 | VGPMr3-2301 | positions keep their draws; a post whose sector changes follows the sector's rules | yes | seats by sector [67, 24, 23, 24] -> [29, 39, 35, 35] |
+| post_ag0.25 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| post_ag0.75 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| post_ag0.75 | VGPMr3-2301 | position arrays | yes | changed: ['sector', 'region', 'req', 'salary', 'value', 'region_seats'] |
+| post_ag0.75 | VGPMr3-2301 | E15 parameters: only the varied one | yes | e15 changed: ['post_ag'] |
+| post_ag0.75 | VGPMr3-2301 | positions keep their draws; a post whose sector changes follows the sector's rules | yes | seats by sector [67, 24, 23, 24] -> [101, 13, 13, 11] |
+| post_ag0.75 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| remote_x0.5 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| remote_x0.5 | VGPMr3-2301 | position arrays | yes | changed: ['region', 'salary', 'value', 'remote', 'region_seats'] |
+| remote_x0.5 | VGPMr3-2301 | E15 parameters: only the varied one | yes | e15 changed: ['remote_x'] |
+| remote_x0.5 | VGPMr3-2301 | sectors, sizes, requirements unchanged; salary and value follow remoteness | yes | regions urban/county/remote [4, 4, 4] -> [5, 5, 2]; seats [53, 46, 39] -> [62, 53, 23] |
+| remote_x0.5 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| remote_x2 | VGPMr3-2301 | graduate arrays | yes | changed: none |
+| remote_x2 | VGPMr3-2301 | position arrays | yes | changed: ['region', 'salary', 'value', 'remote', 'region_seats'] |
+| remote_x2 | VGPMr3-2301 | E15 parameters: only the varied one | yes | e15 changed: ['remote_x'] |
+| remote_x2 | VGPMr3-2301 | sectors, sizes, requirements unchanged; salary and value follow remoteness | yes | regions urban/county/remote [4, 4, 4] -> [2, 2, 8]; seats [53, 46, 39] -> [35, 25, 78] |
+| remote_x2 | VGPMr3-2301 | objective finite on 20 random solutions | yes |  |
+| b0-0.25 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| b0-0.25 | VGPMr3-2302 | position arrays | yes | changed: none |
+| b0-0.25 | VGPMr3-2302 | model parameters: only the varied one | yes | p changed: ['b0'] |
+| b0-0.25 | VGPMr3-2302 | fit and preference unchanged | yes |  |
+| b0-0.25 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| b0-1 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| b0-1 | VGPMr3-2302 | position arrays | yes | changed: none |
+| b0-1 | VGPMr3-2302 | model parameters: only the varied one | yes | p changed: ['b0'] |
+| b0-1 | VGPMr3-2302 | fit and preference unchanged | yes |  |
+| b0-1 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| b11 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| b11 | VGPMr3-2302 | position arrays | yes | changed: none |
+| b11 | VGPMr3-2302 | model parameters: only the varied one | yes | p changed: ['b1'] |
+| b11 | VGPMr3-2302 | fit and preference unchanged | yes |  |
+| b11 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| b14 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| b14 | VGPMr3-2302 | position arrays | yes | changed: none |
+| b14 | VGPMr3-2302 | model parameters: only the varied one | yes | p changed: ['b1'] |
+| b14 | VGPMr3-2302 | fit and preference unchanged | yes |  |
+| b14 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| b20.5 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| b20.5 | VGPMr3-2302 | position arrays | yes | changed: none |
+| b20.5 | VGPMr3-2302 | model parameters: only the varied one | yes | p changed: ['b2'] |
+| b20.5 | VGPMr3-2302 | fit and preference unchanged | yes |  |
+| b20.5 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| b22 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| b22 | VGPMr3-2302 | position arrays | yes | changed: none |
+| b22 | VGPMr3-2302 | model parameters: only the varied one | yes | p changed: ['b2'] |
+| b22 | VGPMr3-2302 | fit and preference unchanged | yes |  |
+| b22 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| b41.5 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| b41.5 | VGPMr3-2302 | position arrays | yes | changed: none |
+| b41.5 | VGPMr3-2302 | model parameters: only the varied one | yes | p changed: ['b4'] |
+| b41.5 | VGPMr3-2302 | fit and preference unchanged | yes |  |
+| b41.5 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| b46 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| b46 | VGPMr3-2302 | position arrays | yes | changed: none |
+| b46 | VGPMr3-2302 | model parameters: only the varied one | yes | p changed: ['b4'] |
+| b46 | VGPMr3-2302 | fit and preference unchanged | yes |  |
+| b46 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| v_prem0.5 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| v_prem0.5 | VGPMr3-2302 | position arrays | yes | changed: ['value'] |
+| v_prem0.5 | VGPMr3-2302 | E15 parameters: only the varied one | yes | e15 changed: ['v_prem'] |
+| v_prem0.5 | VGPMr3-2302 | urban values unchanged, others follow the rule | yes |  |
+| v_prem0.5 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| v_prem2 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| v_prem2 | VGPMr3-2302 | position arrays | yes | changed: ['value'] |
+| v_prem2 | VGPMr3-2302 | E15 parameters: only the varied one | yes | e15 changed: ['v_prem'] |
+| v_prem2 | VGPMr3-2302 | urban values unchanged, others follow the rule | yes |  |
+| v_prem2 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| pub_bonus0.075 | VGPMr3-2302 | graduate arrays | yes | changed: ['pref'] |
+| pub_bonus0.075 | VGPMr3-2302 | position arrays | yes | changed: none |
+| pub_bonus0.075 | VGPMr3-2302 | E15 parameters: only the varied one | yes | e15 changed: ['pub_bonus'] |
+| pub_bonus0.075 | VGPMr3-2302 | fit unchanged | yes |  |
+| pub_bonus0.075 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| pub_bonus0.3 | VGPMr3-2302 | graduate arrays | yes | changed: ['pref'] |
+| pub_bonus0.3 | VGPMr3-2302 | position arrays | yes | changed: none |
+| pub_bonus0.3 | VGPMr3-2302 | E15 parameters: only the varied one | yes | e15 changed: ['pub_bonus'] |
+| pub_bonus0.3 | VGPMr3-2302 | fit unchanged | yes |  |
+| pub_bonus0.3 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| seats_pg1 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| seats_pg1 | VGPMr3-2302 | position arrays | yes | changed: ['sector', 'region', 'cap', 'req', 'salary', 'value', 'M', 'region_seats'] |
+| seats_pg1 | VGPMr3-2302 | E15 parameters: only the varied one | yes | e15 changed: ['seats_pg'] |
+| seats_pg1 | VGPMr3-2302 | seats removed from default positions only | yes | seats 138 -> 120; positions 68 -> 66 |
+| seats_pg1 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| seats_pg1.3 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| seats_pg1.3 | VGPMr3-2302 | position arrays | yes | changed: ['sector', 'region', 'cap', 'req', 'salary', 'value', 'M', 'region_seats'] |
+| seats_pg1.3 | VGPMr3-2302 | E15 parameters: only the varied one | yes | e15 changed: ['seats_pg'] |
+| seats_pg1.3 | VGPMr3-2302 | default positions kept, positions appended | yes | seats 138 -> 156; positions 68 -> 78 |
+| seats_pg1.3 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| post_ag0.25 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| post_ag0.25 | VGPMr3-2302 | position arrays | yes | changed: ['sector', 'region', 'req', 'salary', 'value', 'region_seats'] |
+| post_ag0.25 | VGPMr3-2302 | E15 parameters: only the varied one | yes | e15 changed: ['post_ag'] |
+| post_ag0.25 | VGPMr3-2302 | positions keep their draws; a post whose sector changes follows the sector's rules | yes | seats by sector [66, 37, 22, 13] -> [45, 38, 34, 21] |
+| post_ag0.25 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| post_ag0.75 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| post_ag0.75 | VGPMr3-2302 | position arrays | yes | changed: ['sector', 'region', 'req', 'salary', 'value', 'region_seats'] |
+| post_ag0.75 | VGPMr3-2302 | E15 parameters: only the varied one | yes | e15 changed: ['post_ag'] |
+| post_ag0.75 | VGPMr3-2302 | positions keep their draws; a post whose sector changes follows the sector's rules | yes | seats by sector [66, 37, 22, 13] -> [114, 11, 1, 12] |
+| post_ag0.75 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| remote_x0.5 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| remote_x0.5 | VGPMr3-2302 | position arrays | yes | changed: ['region', 'salary', 'value', 'remote', 'region_seats'] |
+| remote_x0.5 | VGPMr3-2302 | E15 parameters: only the varied one | yes | e15 changed: ['remote_x'] |
+| remote_x0.5 | VGPMr3-2302 | sectors, sizes, requirements unchanged; salary and value follow remoteness | yes | regions urban/county/remote [4, 4, 4] -> [5, 5, 2]; seats [58, 51, 29] -> [64, 58, 16] |
+| remote_x0.5 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| remote_x2 | VGPMr3-2302 | graduate arrays | yes | changed: none |
+| remote_x2 | VGPMr3-2302 | position arrays | yes | changed: ['region', 'salary', 'value', 'remote', 'region_seats'] |
+| remote_x2 | VGPMr3-2302 | E15 parameters: only the varied one | yes | e15 changed: ['remote_x'] |
+| remote_x2 | VGPMr3-2302 | sectors, sizes, requirements unchanged; salary and value follow remoteness | yes | regions urban/county/remote [4, 4, 4] -> [2, 2, 8]; seats [58, 51, 29] -> [29, 37, 72] |
+| remote_x2 | VGPMr3-2302 | objective finite on 20 random solutions | yes |  |
+| b0-0.25 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| b0-0.25 | VGPMr3-2303 | position arrays | yes | changed: none |
+| b0-0.25 | VGPMr3-2303 | model parameters: only the varied one | yes | p changed: ['b0'] |
+| b0-0.25 | VGPMr3-2303 | fit and preference unchanged | yes |  |
+| b0-0.25 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| b0-1 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| b0-1 | VGPMr3-2303 | position arrays | yes | changed: none |
+| b0-1 | VGPMr3-2303 | model parameters: only the varied one | yes | p changed: ['b0'] |
+| b0-1 | VGPMr3-2303 | fit and preference unchanged | yes |  |
+| b0-1 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| b11 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| b11 | VGPMr3-2303 | position arrays | yes | changed: none |
+| b11 | VGPMr3-2303 | model parameters: only the varied one | yes | p changed: ['b1'] |
+| b11 | VGPMr3-2303 | fit and preference unchanged | yes |  |
+| b11 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| b14 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| b14 | VGPMr3-2303 | position arrays | yes | changed: none |
+| b14 | VGPMr3-2303 | model parameters: only the varied one | yes | p changed: ['b1'] |
+| b14 | VGPMr3-2303 | fit and preference unchanged | yes |  |
+| b14 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| b20.5 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| b20.5 | VGPMr3-2303 | position arrays | yes | changed: none |
+| b20.5 | VGPMr3-2303 | model parameters: only the varied one | yes | p changed: ['b2'] |
+| b20.5 | VGPMr3-2303 | fit and preference unchanged | yes |  |
+| b20.5 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| b22 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| b22 | VGPMr3-2303 | position arrays | yes | changed: none |
+| b22 | VGPMr3-2303 | model parameters: only the varied one | yes | p changed: ['b2'] |
+| b22 | VGPMr3-2303 | fit and preference unchanged | yes |  |
+| b22 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| b41.5 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| b41.5 | VGPMr3-2303 | position arrays | yes | changed: none |
+| b41.5 | VGPMr3-2303 | model parameters: only the varied one | yes | p changed: ['b4'] |
+| b41.5 | VGPMr3-2303 | fit and preference unchanged | yes |  |
+| b41.5 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| b46 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| b46 | VGPMr3-2303 | position arrays | yes | changed: none |
+| b46 | VGPMr3-2303 | model parameters: only the varied one | yes | p changed: ['b4'] |
+| b46 | VGPMr3-2303 | fit and preference unchanged | yes |  |
+| b46 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| v_prem0.5 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| v_prem0.5 | VGPMr3-2303 | position arrays | yes | changed: ['value'] |
+| v_prem0.5 | VGPMr3-2303 | E15 parameters: only the varied one | yes | e15 changed: ['v_prem'] |
+| v_prem0.5 | VGPMr3-2303 | urban values unchanged, others follow the rule | yes |  |
+| v_prem0.5 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| v_prem2 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| v_prem2 | VGPMr3-2303 | position arrays | yes | changed: ['value'] |
+| v_prem2 | VGPMr3-2303 | E15 parameters: only the varied one | yes | e15 changed: ['v_prem'] |
+| v_prem2 | VGPMr3-2303 | urban values unchanged, others follow the rule | yes |  |
+| v_prem2 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| pub_bonus0.075 | VGPMr3-2303 | graduate arrays | yes | changed: ['pref'] |
+| pub_bonus0.075 | VGPMr3-2303 | position arrays | yes | changed: none |
+| pub_bonus0.075 | VGPMr3-2303 | E15 parameters: only the varied one | yes | e15 changed: ['pub_bonus'] |
+| pub_bonus0.075 | VGPMr3-2303 | fit unchanged | yes |  |
+| pub_bonus0.075 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| pub_bonus0.3 | VGPMr3-2303 | graduate arrays | yes | changed: ['pref'] |
+| pub_bonus0.3 | VGPMr3-2303 | position arrays | yes | changed: none |
+| pub_bonus0.3 | VGPMr3-2303 | E15 parameters: only the varied one | yes | e15 changed: ['pub_bonus'] |
+| pub_bonus0.3 | VGPMr3-2303 | fit unchanged | yes |  |
+| pub_bonus0.3 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| seats_pg1 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| seats_pg1 | VGPMr3-2303 | position arrays | yes | changed: ['sector', 'region', 'cap', 'req', 'salary', 'value', 'M', 'region_seats'] |
+| seats_pg1 | VGPMr3-2303 | E15 parameters: only the varied one | yes | e15 changed: ['seats_pg'] |
+| seats_pg1 | VGPMr3-2303 | seats removed from default positions only | yes | seats 138 -> 120; positions 71 -> 69 |
+| seats_pg1 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| seats_pg1.3 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| seats_pg1.3 | VGPMr3-2303 | position arrays | yes | changed: ['sector', 'region', 'cap', 'req', 'salary', 'value', 'M', 'region_seats'] |
+| seats_pg1.3 | VGPMr3-2303 | E15 parameters: only the varied one | yes | e15 changed: ['seats_pg'] |
+| seats_pg1.3 | VGPMr3-2303 | default positions kept, positions appended | yes | seats 138 -> 156; positions 71 -> 81 |
+| seats_pg1.3 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| post_ag0.25 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| post_ag0.25 | VGPMr3-2303 | position arrays | yes | changed: ['sector', 'region', 'req', 'salary', 'value', 'region_seats'] |
+| post_ag0.25 | VGPMr3-2303 | E15 parameters: only the varied one | yes | e15 changed: ['post_ag'] |
+| post_ag0.25 | VGPMr3-2303 | positions keep their draws; a post whose sector changes follows the sector's rules | yes | seats by sector [72, 15, 25, 26] -> [46, 29, 28, 35] |
+| post_ag0.25 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| post_ag0.75 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| post_ag0.75 | VGPMr3-2303 | position arrays | yes | changed: ['sector', 'region', 'req', 'salary', 'value', 'region_seats'] |
+| post_ag0.75 | VGPMr3-2303 | E15 parameters: only the varied one | yes | e15 changed: ['post_ag'] |
+| post_ag0.75 | VGPMr3-2303 | positions keep their draws; a post whose sector changes follows the sector's rules | yes | seats by sector [72, 15, 25, 26] -> [97, 15, 12, 14] |
+| post_ag0.75 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| remote_x0.5 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| remote_x0.5 | VGPMr3-2303 | position arrays | yes | changed: ['region', 'salary', 'value', 'remote', 'region_seats'] |
+| remote_x0.5 | VGPMr3-2303 | E15 parameters: only the varied one | yes | e15 changed: ['remote_x'] |
+| remote_x0.5 | VGPMr3-2303 | sectors, sizes, requirements unchanged; salary and value follow remoteness | yes | regions urban/county/remote [4, 4, 4] -> [5, 5, 2]; seats [55, 41, 42] -> [64, 50, 24] |
+| remote_x0.5 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+| remote_x2 | VGPMr3-2303 | graduate arrays | yes | changed: none |
+| remote_x2 | VGPMr3-2303 | position arrays | yes | changed: ['region', 'salary', 'value', 'remote', 'region_seats'] |
+| remote_x2 | VGPMr3-2303 | E15 parameters: only the varied one | yes | e15 changed: ['remote_x'] |
+| remote_x2 | VGPMr3-2303 | sectors, sizes, requirements unchanged; salary and value follow remoteness | yes | regions urban/county/remote [4, 4, 4] -> [2, 2, 8]; seats [55, 41, 42] -> [32, 29, 77] |
+| remote_x2 | VGPMr3-2303 | objective finite on 20 random solutions | yes |  |
+
+Result: every check passes.

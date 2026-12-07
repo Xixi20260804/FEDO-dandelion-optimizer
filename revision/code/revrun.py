@@ -100,7 +100,7 @@ def job(j):
     if pdef[0] == "vgpm_seeded":
         warm = prob.meta["instance"].seed_z
     err, curve, secs, bx = run_one(mod, prob, fes, pop, seed, params, warm)
-    keep_x = pdef[0] in ("dps", "vgpm", "vgpm_seeded")
+    keep_x = pdef[0] in ("dps", "vgpm", "vgpm_seeded", "dps_e15", "vgpm_e15")
     return block, spec, cell, run_idx, seed, err, curve, secs, (bx if keep_x else None)
 
 

@@ -9,13 +9,12 @@ authors:
     given-names: Pinhan
   - family-names: Cai
     given-names: Xinyu
-version: 1.0.0
+version: 1.1.0
 date-released: "2026-12-07"
 license:
   - MIT
   - CC-BY-4.0
 repository-code: "https://github.com/Xixi20260804/FEDO-dandelion-optimizer"
-doi: 10.5281/zenodo.24910686
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24910686

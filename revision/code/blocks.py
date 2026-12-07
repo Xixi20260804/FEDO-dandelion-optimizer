@@ -264,6 +264,51 @@ def E8x():  # SBOA and CPO in the linked assessment's scheduling stage, E8 seeds
     return out
 
 
+# ---------------------------------------------------------------- E15: generator parameters and unvaried coefficients
+# One at a time, two levels each, on the three size-3 random instances of E7b, with the six optimisers and 10
+# runs of E7b. Problem builder: rev1/code/e15prob.py.
+E15_DPS = [("rho_rep", 0.35), ("rho_rep", 1.0), ("pk_min", 0.225), ("pk_min", 0.9), ("lr_pen", 0.25), ("lr_pen", 1.0),
+           ("g_scale", 0.5), ("g_scale", 1.5), ("u_half", 0.15), ("u_half", 0.6), ("cross_p", 0.15), ("cross_p", 0.6),
+           ("goal_ag", 0.25), ("goal_ag", 0.75), ("seat_scale", 0.5), ("seat_scale", 2.0), ("req_c", 0.5), ("req_c", 1.5)]
+E15_VGPM = [("b0", -0.25), ("b0", -1.0), ("b1", 1.0), ("b1", 4.0), ("b2", 0.5), ("b2", 2.0), ("b4", 1.5), ("b4", 6.0),
+            ("v_prem", 0.5), ("v_prem", 2.0), ("pub_bonus", 0.075), ("pub_bonus", 0.3), ("seats_pg", 1.0),
+            ("seats_pg", 1.3), ("post_ag", 0.25), ("post_ag", 0.75), ("remote_x", 0.5), ("remote_x", 2.0)]
+
+
+def e15_tag(par, val):
+    return f"{par}{val:g}"
+
+
+def e15_cell(base, par, val):
+    return f"{base}_{e15_tag(par, val)}"
+
+
+def dps15_def(name, n, seed, **kw):
+    return ("dps_e15", name, n, seed, tuple(sorted(kw.items())))
+
+
+def vgpm15_def(name, n, Q, seed, **kw):
+    return ("vgpm_e15", name, n, Q, seed, tuple(sorted(kw.items())))
+
+
+def E15():
+    out = []
+    for k in (1, 2, 3):
+        base, n, s = rand_dps(3, k)
+        for par, val in E15_DPS:
+            cell = e15_cell(base, par, val)
+            for spec in SIX:
+                for r in range(1, 11):
+                    out.append(("E15", spec, cell, dps15_def(cell, n, s, **{par: val}), r, app_seed(cell, r), FES, POP))
+        base, n, Q, s = rand_vgpm(3, k)
+        for par, val in E15_VGPM:
+            cell = e15_cell(base, par, val)
+            for spec in SIX:
+                for r in range(1, 11):
+                    out.append(("E15", spec, cell, vgpm15_def(cell, n, Q, s, **{par: val}), r, app_seed(cell, r), FES, POP))
+    return out
+
+
 # ---------------------------------------------------------------- E12: official CEC2014 (development suite)
 SWEEP7 = ["fedo_final", "fedo_final:p_hub=0.05", "fedo_final:p_hub=0.2", "fedo_final:p_hub=0.3",
           "fedo_final:share=0.2", "fedo_final:share=0.5", "fedo_final:share=0.9"]

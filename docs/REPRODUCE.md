@@ -55,11 +55,17 @@ PowerShell launchers use `$env:FEDO_PYTHON` if set, else `python`; bash chains u
    CEC2014 code; writes `done_e12.txt`); `powershell -File launch_after.ps1` (waits for both flags, then
    `link_rev.py` -> `revision/results/E8_link/` and `timing_rev.py` -> `revision/results/E10/`);
    `python prop1_positions.py`; then `powershell -File launch_r5.ps1` (E13a-E13e, E14 and E8x with
-   `revrun.py --workers 10`, then `link_rev_x.py` -> `E8_link/link_records_x.json`; writes `done_r5.txt`).
+   `revrun.py --workers 10`, then `link_rev_x.py` -> `E8_link/link_records_x.json`; writes `done_r5.txt`);
+   then `python e15_identity.py` (check of the E15 instances, no optimiser run) and `powershell -File launch_e15.ps1`
+   (E15 with `revrun.py --blocks E15 --workers 6`, then the references with `e15_exact.py --workers 6` ->
+   `revision/results/E15/reference/`; writes `done_e15.txt`). In the stored run the menu MILP of
+   `DPSr3-1303_goal_ag0.25` stopped its worker process, the launcher was stopped by hand and that cell's record was
+   written with `python e15_exact.py --rules_only DPSr3-1303_goal_ag0.25 --note "..."` (README, section 5.5).
 10. Read-outs: `python analyse_rev.py fac origin e3`, `python analyse_rev.py origin`, `python analyse_rev.py tables`,
     `python analyse_rev.py apps`, `python analyse_rev.py menus random`, `python analyse_rev.py e12`,
     `python analyse_rev.py link`, `python analyse_rev.py e10 time`, `python analyse_r5_runs.py`,
-    `python analyse_r5.py`, `python analyse_r6.py`; the helpers `python derived/<name>.py` (`derived/INDEX.md`);
+    `python analyse_r5.py`, `python analyse_r6.py`, `python analyse_r7.py` (E15), `python analyse_r7a.py`; the
+    helpers `python derived/<name>.py` (`derived/INDEX.md`);
     Figure 6: `python ../figures/make_fig6.py`.
 11. From the repository root with `PYTHONPATH=code`: blind second reading
     (`python revision/code/blind/run_blind_compare.py --group main|sens|paper|rwsoft|full`,
