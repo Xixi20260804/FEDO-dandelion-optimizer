@@ -15,7 +15,11 @@ license:
   - MIT
   - CC-BY-4.0
 repository-code: "https://github.com/Xixi20260804/FEDO-dandelion-optimizer"
+doi: 10.5281/zenodo.24913159
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24913159
+    description: "Zenodo archive of release v1.1.0, the version used for the paper"
   - type: doi
     value: 10.5281/zenodo.24910686
     description: "Zenodo archive of release v1.0.0"

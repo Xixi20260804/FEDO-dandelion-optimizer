@@ -453,3 +453,7 @@ denied"), which the console code page garbled.
 this file (introduction, sections 1, 4 and 5, this section), `revision/code/derived/INDEX.md` (the two helpers),
 `CITATION.cff` (`version` 1.1.0; the top-level `doi`, which named release v1.0.0, removed; both DOIs kept under
 `identifiers`), `.zenodo.json` (`version` 1.1.0) and `SHA256SUMS.txt` (regenerated).
+
+After the release was archived (Zenodo DOI 10.5281/zenodo.24913159), the default branch received the DOI in
+`README.md` (lines 4-6) and `CITATION.cff` (`doi` and a first entry under `identifiers`), this paragraph and a
+regenerated `SHA256SUMS.txt`; no other file differs from the tag v1.1.0.
